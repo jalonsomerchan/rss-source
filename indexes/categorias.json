@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T01:45:21.760Z",
+  "generado": "2026-12-02T02:14:55.199Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -10,6 +10,67 @@
         "fecha": "2206-11-26T21:13:00.000Z",
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La empresa que enfría los chips de la IA",
+        "url": "https://www.lavanguardia.com/dinero/20261202/11695987/ecolab-empresa-enfria-chips-ia.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b3440ba3d1.jpeg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "la-vanguardia-economia",
+        "fuenteTitle": "La Vanguardia - Economía",
+        "categorias": [
+          "economia",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La IA de Anthropic amenaza la seguridad del internet del futuro: «Debemos seguir observando»",
+        "url": "https://www.abc.es/tecnologia/ia-anthropic-amenaza-seguridad-internet-futuro-debemos-20261201140128-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/02/1517205289-Rq0NyHvucCzlCXIUW3qeazO-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-02T00:51:33.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Antón Lamazares, altísima pobreza",
+        "url": "https://www.abc.es/cultura/cultural/anton-lamazares-altisima-pobreza-20261201160823-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/01/EXPO%20NA%20CANELLA%20LAMAZARES%20(2)-RlcVSQYbrSZIiFpR2sHrZCI-1200x840@diario_abc.JPEG",
+        "fecha": "2026-12-02T00:50:49.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El secreto mejor guardado de Simeone contra la voracidad del Barcelona",
+        "url": "https://www.abc.es/deportes/atletico-madrid/secreto-mejor-guardado-simeone-voracidad-barcelona-20261202011046-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/1520988594-RYisPo58zeWElwQnjDQqP8L-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-02T00:49:08.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Pedro Piqueras desvela cómo fueron los seis meses que siguieron a su cese: \"No tienes ni ordenador ni nada\"",
+        "url": "https://www.20minutos.es/television/pedro-piqueras-desvela-como-fueron-los-seis-meses-que-siguieron-su-cese-no-tienes-ni-ordenador-ni-nada_7068453_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b0f6852177272-69636167.png",
+        "fecha": "2026-12-02T00:44:21.000Z",
+        "fuenteId": "20minutos",
+        "fuenteTitle": "20minutos",
         "categorias": [
           "actualidad"
         ],
@@ -179,68 +240,6 @@
         "url": "https://www.abc.es/sociedad/encuesta-saber-cumplen-inmersion-exige-docentes-identificarse-20261202012038-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/11/26/carlos-RavrZljRGf02jOOVVrKFiMI-1200x840@diario_abc.jpg",
         "fecha": "2026-12-02T00:20:38.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fujimori y Noboa afrontan lo que puede ser la mayor devastación por El Niño",
-        "url": "https://www.abc.es/internacional/fujimori-noboa-afrontan-puede-mayor-devastacion-nino-20261202012004-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/01/1520959453-RbT2EJ7mUJu3DHDNKp48JGJ-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:20:04.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Rusia cada vez más aislada de Europa tras el cierre de la frontera Estonia",
-        "url": "https://www.abc.es/internacional/balticos-blindan-fronteras-ante-incesante-amenaza-rusa-20261202011915-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/01/1521069187-RK9TXnbnONfRF3KqfBax73J-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-02T00:19:16.000Z",
-        "fuenteId": "abc-internacional",
-        "fuenteTitle": "ABC - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un hombre se atrinchera y mete fuego a su casa con una mujer y su hijo dentro al grito de «¡Alá es grande!»",
-        "url": "https://www.abc.es/espana/madrid/hombre-atrinchera-mete-fuego-casa-mujer-nino-20261202011804-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/e56d249c-7e5d-4570-9672-3c3f82d37a90_20261201122509-RlYwnh2e39hMoSzq79Y14QK-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:18:05.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La banca dispara las ofertas para nuevos clientes por sus ahorros frente a los de toda la vida",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/banca-amplia-brecha-maximos-ofrece-nuevos-clientes-20261202011729-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/02/banco-espanaok-RzdDgCJBtzLoUVQzk8CwNeL-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:17:29.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Julia Navarro, en el Club de Lectura ABC: la novela como testigo del paso del tiempo",
-        "url": "https://www.abc.es/cultura/julia-navarro-club-lectura-abc-novela-testigo-20261201011722-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/01/CL-julianavarro-NOTICIA-1200x840-RrR6BzbynjWYmmyCFfiEvuN-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:17:22.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -527,6 +526,47 @@
     ],
     "corazon": [
       {
+        "titulo": "Horóscopo de hoy, miércoles 2 de diciembre: \"Las relaciones más gratificantes se basan en el afecto, la lealtad y en que nos quieran tal y como somos\"",
+        "url": "https://www.hola.com/horoscopo/20261202937619/horoscopo-de-hoy-miercoles-2-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/126129678e0f-miercoes-h.jpg",
+        "fecha": "2026-12-02T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "David R. Hawkins, psiquiatra: \"Dejar ir implica ser consciente de un sentimiento, dejarlo crecer, permanecer en él y permitir que siga su curso\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/david-hawkins-psiquiatra-dejar-ir-1qrt_4475945/",
+        "imagen": "https://images.ecestaticos.com/pwE-N40WtJm0uplmrDwgRr1_97w=/0x0:2121x1414/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6ca%2F4cd%2Fe5b%2F6ca4cde5b825dd37468ef6fb539a05ca.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los arquitectos coinciden: \"Los burletes se colocan muy fácilmente para aislar las ventanas del frío\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/arquitectos-burletes-colocan-facilmente-aislar-ventanas-frio-1qrt_4475975/",
+        "imagen": "https://images.ecestaticos.com/mhjDLD32hy9iAH0su1AZaRXJBgA=/0x0:1254x836/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F24f%2Fcad%2Fb1b%2F24fcadb1b3d43d47915d783dd0205c5c.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Colas, lágrimas y una ceremonia budista: así despide Tailandia a la princesa Bha seis meses después de su muerte",
         "url": "https://www.elespanol.com/corazon/casas-reales/20261202/colas-lagrimas-ceremonia-budista-despide-tailandia-princesa-bha-meses-despues-muerte/1003744479198_0.html",
         "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415167.jpg?p=w:1706/h:960&h=pVp-8x20",
@@ -749,49 +789,105 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "José Ortega Cano escribe el libro de sus memorias y aclara si aparecerán Rocío Jurado y Ana María Aldón: \"Vamos para adelante, poco a poco\"",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74578698/jose-ortega-cano-libro-memorias-rocio-jurado-ana-maria-aldon/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/a4b1a791-dc0a-48a4-ae16-38e36732237f.jpeg",
-        "fecha": "2026-12-01T20:36:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "David Bisbal recuerda a su padre en el día de su cumpleaños, diez meses después de su muerte: \"Campeón\"",
-        "url": "https://www.hola.com/actualidad/20261201938420/david-bisbal-padre-fallecido-felicitacion-cupleanos/",
-        "imagen": "https://www.hola.com/horizon/landscape/f8fae860528e-saveclipapp936574957186570085810339304382663675454242976n.jpg",
-        "fecha": "2026-12-01T20:30:15.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Jordi Cruz, chef: \"No compréis muchos huevos, los justos que vais a utilizar y comprarlos muy a menudo\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-01/jordi-cruz-chef-no-compreis-muchos-huevos_4476360/",
-        "imagen": "https://images.ecestaticos.com/0zgvYV4tFyp7xPA5t69Ntx474BI=/0x0:453x340/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdf3%2Fd60%2F42d%2Fdf3d6042dfca6204320c0e5608148953.png",
-        "fecha": "2026-12-01T20:30:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "cultura": [
+      {
+        "titulo": "Juan Luis Cebrián o los lingüistas: ¿quién aspira a ocupar el trono de la RAE?",
+        "url": "https://www.elespanol.com/el-cultural/letras/20261202/juan-luis-cebrian-linguistas-aspira-ocupar-trono-rae/1003744479707_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415291.png?p=w:1706/h:960&h=vKcIzr8O",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rainer Maria Rilke en el Museo del Prado, un poeta enamorado del Greco",
+        "url": "https://www.elespanol.com/el-cultural/arte/20261202/rainer-maria-rilke-museo-prado-poeta-enamorado-greco/1003744475622_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11412646.jpg?p=w:1706/h:960&h=c7NaHI2I",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ramón Buenaventura: \"No me siento ignorado por la escena poética, más bien la he ignorado yo a ella\"",
+        "url": "https://www.elespanol.com/el-cultural/letras/20261202/ramon-buenaventura-no-siento-ignorado-escena-poetica-bien/1003744466965_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11407270.jpg?p=c:2270:1278:nowe:0:610/w:1706/h:960&h=H53fXOhY",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Un derecho que nadie cuestiona",
+        "url": "https://www.elespanol.com/el-cultural/opinion/minima_molestia_ignacio_echevarria/20261202/derecho-nadie-cuestiona/1003744478977_13.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414835.jpg?p=c:1823:1027:nowe:96:382/w:1706/h:960&h=lQN9uOAz",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Oviedo 2031: 'amabilidá' en tiempos de incertidumbre",
+        "url": "https://www.elespanol.com/el-cultural/20261202/oviedo-amabilida-tiempos-incertidumbre/1003744479812_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415350.jpg?p=c:1000:563:nowe:0:44/w:1706/h:960&h=pu32AO1a",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Cáceres sitúa la España interior en el centro de Europa con su candidatura a Capital Europea de la Cultura",
+        "url": "https://www.elespanol.com/el-cultural/20261202/caceres-situa-espana-interior-centro-europa-candidatura-capital-europea-cultura/1003744479581_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415207.jpg?p=c:3499:1971:nowe:0:343/w:1706/h:960&h=Q9592ZPd",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Granada 2031: una llave para abrir el futuro de Europa",
+        "url": "https://www.elespanol.com/el-cultural/20261202/granada-llave-abrir-futuro-europa/1003744479458_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415139.jpg?p=c:3600:2029:nowe:181:0/w:1706/h:960&h=6REKswwh",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Las Palmas de Gran Canaria: una 'rebelión' para convertirse en la primera ciudad canaria Capital Europea de la Cultura",
+        "url": "https://www.elespanol.com/el-cultural/20261202/palmas-gran-canaria-rebelion-convertirse-primera-ciudad-canaria-capital-europea-cultura/1003744479453_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415142.webp?p=w:1706/h:960&h=byvDcFhH",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "La victoria de Olivia Wilde, la actriz que también seduce al Oscar detrás de las cámaras",
         "url": "https://www.abc.es/cultura/redencion-olivia-wilde-icono-television-sedujo-cine-20261201011502-nt.html",
@@ -941,109 +1037,21 @@
           "cultura"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El precio de hacer justicia por Jana: una nueva muerte atormenta a Manuel y Curro en ‘La Promesa’, avance del capítulo 961 del miércoles 2 de diciembre",
-        "url": "https://www.culturaenserie.com/avance-la-promesa-capitulo-961-2-diciembre-video.html",
-        "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/11/manuel-curro-la-promesa.jpg",
-        "fecha": "2026-12-01T19:19:37.000Z",
-        "fuenteId": "cultura-en-serie",
-        "fuenteTitle": "Cultura en Serie",
-        "categorias": [
-          "entretenimiento",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ashe y ‘Flower in a Hurricane’ debutan en Singles España",
-        "url": "https://jenesaispop.com/2026/12/01/534741/ashe-lista-singles-espanola/",
-        "imagen": "",
-        "fecha": "2026-12-01T19:11:08.000Z",
-        "fuenteId": "jenesaipop",
-        "fuenteTitle": "Jenesaispop",
-        "categorias": [
-          "cultura",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los videojuegos que no debes perderte este diciembre",
-        "url": "https://www.lavanguardia.com/neo/20261201/11698395/videojuegos-debes-perderte-diciembre.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/01/6b0f171a3490f.r_d.1910-1338-0.jpeg",
-        "fecha": "2026-12-01T19:06:22.000Z",
-        "fuenteId": "la-vanguardia-cultura",
-        "fuenteTitle": "La Vanguardia - Cultura",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "De 'Alfie' a 'El truco final': las 10 mejores películas de Michael Caine",
-        "url": "https://www.lavanguardia.com/cultura/20261201/11698411/alfie-truco-final-10-mejores-peliculas-michael-caine.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2021/10/16/616ab10d57777.jpeg",
-        "fecha": "2026-12-01T19:06:19.000Z",
-        "fuenteId": "la-vanguardia-cultura",
-        "fuenteTitle": "La Vanguardia - Cultura",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ocho películas imprescindibles de Michael Caine, el hombre que pudo reinar (y reinó)",
-        "url": "https://www.elespanol.com/el-cultural/cine/20261201/peliculas-imprescindibles-michael-caine-hombre-pudo-reinar-reino/1003744479825_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415371.jpg?p=c:1643:926:nowe:106:0/w:1706/h:960&h=K36MHJo4",
-        "fecha": "2026-12-01T19:06:17.000Z",
-        "fuenteId": "el-cultural",
-        "fuenteTitle": "El Cultural",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las anécdotas más curiosas de Michael Caine, fallecido a los 93 años: del insólito consejo de John Wayne al susto con Heath Ledger",
-        "url": "https://www.elconfidencial.com/cultura/2026-12-01/anecdotas-muerto-michael-caine-consejo-john-wayne-susto-heath-ledger-1qrt_4476803/",
-        "imagen": "https://images.ecestaticos.com/U8csSMIFejjFRxVifsmMU7j__4k=/0x165:1000x727/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F01d%2F304%2Fe2f%2F01d304e2fb6edb1f9e9f4737648ce0db.jpg",
-        "fecha": "2026-12-01T18:59:00.000Z",
-        "fuenteId": "el-confidencial-cultura",
-        "fuenteTitle": "El Confidencial - Cultura",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Rosalía está loca? Rafael no confía en ella en ‘Valle Salvaje’, avance del capítulo 536 del miércoles 2 de diciembre",
-        "url": "https://www.culturaenserie.com/avance-valle-salvaje-capitulo-536-2-diciembre-video.html",
-        "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/08/rosalia-rafael-valle-salvaje.jpg",
-        "fecha": "2026-12-01T18:53:57.000Z",
-        "fuenteId": "cultura-en-serie",
-        "fuenteTitle": "Cultura en Serie",
-        "categorias": [
-          "entretenimiento",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una variante nueva de Legionella surgió en la red de agua de un edificio, donde la contaminación duró dos décadas pese al cloro, según el CSIC",
-        "url": "https://www.ecoticias.com/medio-ambiente/legionella-variante-nueva-red-agua-edificio-csic",
-        "imagen": "https://www.ecoticias.com/media/746-bacterias-legionella-pneumophila-vistas-microscopio-43.jpg",
-        "fecha": "2026-12-01T18:50:00.000Z",
-        "fuenteId": "ecoticias",
-        "fuenteTitle": "Ecoticias",
-        "categorias": [
-          "medio-ambiente",
-          "cultura"
-        ],
-        "idioma": "es"
       }
     ],
     "deportes": [
+      {
+        "titulo": "Morbo en Barcelona: Julián Álvarez pisa su querido Camp Nou",
+        "url": "https://www.abc.es/deportes/atletico-madrid/morbo-camp-nou-julian-alvarez-ante-pudo-20261202015930-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/1517626430-RrPW7MJeKLD6fSqU6U9kwhP-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-02T00:59:30.000Z",
+        "fuenteId": "abc-deportes",
+        "fuenteTitle": "ABC - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Sacrificar o no sacrificar a Vinicius",
         "url": "https://as.com/opinion/sacrificar-o-no-sacrificar-a-vinicius-f202612-n/",
@@ -1109,18 +1117,6 @@
         "url": "https://www.abc.es/deportes/mma/justin-gaethje-anticipa-proximo-reto-topuria-pelear-20261130011116-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/30/paddy-ilia-pelea-R9cJWzt1G7BJwtHxvmtwCcP-1200x840@diario_abc.PNG",
         "fecha": "2026-12-02T00:11:17.000Z",
-        "fuenteId": "abc-deportes",
-        "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El secreto mejor guardado de Simeone contra la voracidad del Barcelona",
-        "url": "https://www.abc.es/deportes/atletico-madrid/secreto-mejor-guardado-simeone-voracidad-barcelona-20261202011046-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/1520988594-RYisPo58zeWElwQnjDQqP8L-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:10:46.000Z",
         "fuenteId": "abc-deportes",
         "fuenteTitle": "ABC - Deportes",
         "categorias": [
@@ -1287,6 +1283,127 @@
     ],
     "economia": [
       {
+        "titulo": "El CFO de FuboTV vende acciones por 211.305 dólares para cubrir obligaciones fiscales",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-fubotv-vende-acciones-por-211305-dolares-para-cubrir-obligaciones-fiscales-93CH-3949224",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+        "fecha": "2026-12-02T01:17:15.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los futuros de las acciones en EE.UU. se estabilizan tras un sólido inicio de diciembre",
+        "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-en-eeuu-se-estabilizan-tras-un-solido-inicio-de-diciembre-3949222",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+        "fecha": "2026-12-02T01:10:28.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "ARK de Cathie Wood compra acciones de Alphabet y reduce Palantir",
+        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-alphabet-y-reduce-palantir-93CH-3949221",
+        "imagen": "",
+        "fecha": "2026-12-02T01:10:16.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director ejecutiva de Ceribell vende 100.050 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-ejecutiva-de-ceribell-vende-100050-dolares-en-acciones-93CH-3949220",
+        "imagen": "",
+        "fecha": "2026-12-02T01:02:17.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Ceribell, Scott Blumberg, vende 37.050 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ceribell-scott-blumberg-vende-37050-dolares-en-acciones-93CH-3949219",
+        "imagen": "",
+        "fecha": "2026-12-02T01:02:12.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La empresa que enfría los chips de la IA",
+        "url": "https://www.lavanguardia.com/dinero/20261202/11695987/ecolab-empresa-enfria-chips-ia.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b3440ba3d1.jpeg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "la-vanguardia-economia",
+        "fuenteTitle": "La Vanguardia - Economía",
+        "categorias": [
+          "economia",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Charles Schwab Neesha Hathi vende acciones por 472.138 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-charles-schwab-neesha-hathi-vende-acciones-por-472138-dolares-93CH-3949218",
+        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-02T00:47:24.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Docler Holding compra 872.901 dólares en acciones de Playboy",
+        "url": "https://es.investing.com/news/insider-trading-news/docler-holding-compra-872901-dolares-en-acciones-de-playboy-93CH-3949217",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
+        "fecha": "2026-12-02T00:47:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Epsilon Energy adquiere 179.114 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-epsilon-energy-adquiere-179114-dolares-en-acciones-93CH-3949216",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-02T00:46:54.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El crecimiento del PIB de Australia decepciona las previsiones mientras los hogares siguen siendo cautelosos",
+        "url": "https://es.investing.com/news/economic-indicators/el-pib-de-australia-decepciona-al-mercado-por-cautela-del-consumidor-3949214",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEDAF03A_M.jpg",
+        "fecha": "2026-12-02T00:44:43.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Warren Buffett: una leyenda que trasciende el mundo de la inversión",
         "url": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-leyenda-trasciende-mundo-inversion.html",
         "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961721826818.jpg",
@@ -1399,126 +1516,6 @@
         "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-braemar-hotels--resorts-compra-acciones-por-50024-dolares-93CH-3949203",
         "imagen": "",
         "fecha": "2026-12-02T00:17:04.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de CaliberCos compra acciones por valor de 8.073 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-calibercos-compra-acciones-por-valor-de-8073-dolares-93CH-3949202",
-        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM4510G_1200_L.jpg",
-        "fecha": "2026-12-02T00:16:49.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cambia el cálculo de las bajas médicas en España: cómo te afecta y cuánto vas a cobrar a partir de ahora",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/cambia-calculo-bajas-medicas-espana-afecta-vas-20261202011332-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/02/consulta-medica-k2RE-U40656491412WiH-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:13:33.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cinco errores graves durante una baja médica que pueden costarte mucho dinero",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/cinco-errores-graves-baja-medica-pueden-costarte-20261202011327-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/02/errores-baja-medica-cuestan-dinero-RkJoroZuc6ODu51PXI6M9FO-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:13:27.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Puede una persona con alzhéimer hacer testamento? Las seis claves para saberlo",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/puede-persona-alzheimer-testamento-seis-claves-saberlo-20261202011207-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/02/testamento-alzheimer-claves-RW16BCbT7ZZm8kkAKxxDUsJ-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-02T00:12:08.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Amplitude en la conferencia tecnológica de UBS: el enfoque empresarial impulsa el crecimiento",
-        "url": "https://es.investing.com/news/transcripts/amplitude-en-la-conferencia-tecnologica-de-ubs-el-enfoque-empresarial-impulsa-el-crecimiento-93CH-3949200",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg",
-        "fecha": "2026-12-02T00:07:52.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El oro y la plata pueden volver a brillar tras su desplome",
-        "url": "https://www.expansion.com/mercados/2026/12/02/oro-plata-volver-brillar-desplome.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961700049013.jpg",
-        "fecha": "2026-12-02T00:06:59.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ferrovial se salva de la exclusión del Nasdaq 100 y relega a CoreWeave",
-        "url": "https://www.expansion.com/mercados/2026/12/02/ferrovial-salva-exclusion-nasdaq-100-relega-coreweave.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699675202.jpg",
-        "fecha": "2026-12-02T00:06:08.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El valor del Ibex que rebota un 8% y tiene un recorrido adicional del 45%",
-        "url": "https://www.expansion.com/mercados/2026/12/02/valor-ibex-rebota-8-recorrido-adicional-45.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699561320.jpg",
-        "fecha": "2026-12-02T00:06:01.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Microchip en conferencia UBS: escisión y perspectivas mejoradas",
-        "url": "https://es.investing.com/news/transcripts/microchip-en-conferencia-ubs-escision-y-perspectivas-mejoradas-93CH-3949199",
-        "imagen": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg",
-        "fecha": "2026-12-02T00:05:42.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "WEX en la conferencia de Tecnología e IA de UBS: crecimiento, precios e IA",
-        "url": "https://es.investing.com/news/transcripts/wex-en-la-conferencia-de-tecnologia-e-ia-de-ubs-crecimiento-precios-e-ia-93CH-3949198",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB9M0BY_L.jpg",
-        "fecha": "2026-12-02T00:03:28.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -2032,6 +2029,34 @@
     ],
     "hogar": [
       {
+        "titulo": "David R. Hawkins, psiquiatra: \"Dejar ir implica ser consciente de un sentimiento, dejarlo crecer, permanecer en él y permitir que siga su curso\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/david-hawkins-psiquiatra-dejar-ir-1qrt_4475945/",
+        "imagen": "https://images.ecestaticos.com/pwE-N40WtJm0uplmrDwgRr1_97w=/0x0:2121x1414/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6ca%2F4cd%2Fe5b%2F6ca4cde5b825dd37468ef6fb539a05ca.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los arquitectos coinciden: \"Los burletes se colocan muy fácilmente para aislar las ventanas del frío\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/arquitectos-burletes-colocan-facilmente-aislar-ventanas-frio-1qrt_4475975/",
+        "imagen": "https://images.ecestaticos.com/mhjDLD32hy9iAH0su1AZaRXJBgA=/0x0:1254x836/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F24f%2Fcad%2Fb1b%2F24fcadb1b3d43d47915d783dd0205c5c.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Juan José López, cirujano de rodilla y médico de Alcaraz: \"El trabajo de fuerza para los glúteos es básico para la rodilla\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/juan-jose-lopez-cirujano-rodilla-medico-alcaraz-trabajo-fuerza-gluteos-1qrt_4475916/",
         "imagen": "https://images.ecestaticos.com/d_ACtxiQhQVPCDBJSkl8iut2-_k=/0x0:800x965/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F568%2F39e%2F2a0%2F56839e2a0b22925b995841db3df16556.jpg",
@@ -2266,34 +2291,6 @@
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-01/seneca-compra-lo-necesario-lo-superfluo-aunque-cueste-centimo-es-caro-1qrt_4474609/",
         "imagen": "https://images.ecestaticos.com/OztL_MPekPDjGlfh1Oca2wPlHIY=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdb5%2F1f6%2Fe96%2Fdb51f6e96be9623a5c4b9aff19139428.jpg",
         "fecha": "2026-12-01T13:45:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Mario Alonso Puig, doctor: \"Pensamos que el infarto y la hemorragia cerebral siempre le dan al otro. Por eso no nos cuidamos\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-01/1qrt-el-infarto-y-la-hemorragia-cerebral-siempre-le-dan-al-otro_4338772/",
-        "imagen": "https://images.ecestaticos.com/GURpTy_zV-Qg7ertOZ2Ts0mAS2U=/0x18:607x359/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Ffc5%2Fa32%2Fbdb%2Ffc5a32bdb9344c0a6c201efb514634dd.png",
-        "fecha": "2026-12-01T13:24:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Alfonso Navarro, psicólogo de adolescentes: \"Las madres con un perfil complaciente suelen tener hijos que no toleran bien la frustración\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-01/1qrt-aprender-a-gestionar-emociones-como-el-enfado_4459383/",
-        "imagen": "https://images.ecestaticos.com/8OD5r0U5-d-aPi2F2aoYlOmRWgk=/0x0:635x357/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fc68%2F93c%2F617%2Fc6893c617cd30c44f32b89328fc9f2f8.png",
-        "fecha": "2026-12-01T13:23:00.000Z",
         "fuenteId": "el-confidencial-alma-corazon-vida",
         "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
         "categorias": [
@@ -3068,6 +3065,19 @@
     ],
     "moda": [
       {
+        "titulo": "Horóscopo de hoy, miércoles 2 de diciembre: \"Las relaciones más gratificantes se basan en el afecto, la lealtad y en que nos quieran tal y como somos\"",
+        "url": "https://www.hola.com/horoscopo/20261202937619/horoscopo-de-hoy-miercoles-2-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/126129678e0f-miercoes-h.jpg",
+        "fecha": "2026-12-02T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El maquillaje burdeos es el nuevo neutro. Te explicamos cómo adaptarlo a tu estilo esta Navidad 2026",
         "url": "https://www.trendencias.com/belleza/maquillaje-burdeos-nuevo-neutro-te-explicamos-como-adaptarlo-a-tu-estilo-esta-navidad-2026",
         "imagen": "https://i.blogs.es/84cb3d/untitled-design-71-/1024_2000.jpeg",
@@ -3299,19 +3309,6 @@
         "url": "https://www.hola.com/actualidad/20261201938370/rocio-carrasco-rinde-homenaje-madre-album-mas-esperado/",
         "imagen": "https://www.hola.com/horizon/landscape/891c17d26344-a00029971004.jpg",
         "fecha": "2026-12-01T19:24:16.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Max, el hijo de Pau Gasol y Cat McDonnell, cumple cuatro años rodeado de familia y con Spiderman como protagonista",
-        "url": "https://www.hola.com/actualidad/20261201938390/pau-gasol-familia-cumpleanos-hijo-max/",
-        "imagen": "https://www.hola.com/horizon/landscape/bca20405adf7-captura-de-pantalla-2026-12-01-191957.png",
-        "fecha": "2026-12-01T19:23:26.000Z",
         "fuenteId": "hola",
         "fuenteTitle": "¡Hola!",
         "categorias": [
@@ -3585,6 +3582,34 @@
     ],
     "salud": [
       {
+        "titulo": "David R. Hawkins, psiquiatra: \"Dejar ir implica ser consciente de un sentimiento, dejarlo crecer, permanecer en él y permitir que siga su curso\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/david-hawkins-psiquiatra-dejar-ir-1qrt_4475945/",
+        "imagen": "https://images.ecestaticos.com/pwE-N40WtJm0uplmrDwgRr1_97w=/0x0:2121x1414/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6ca%2F4cd%2Fe5b%2F6ca4cde5b825dd37468ef6fb539a05ca.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los arquitectos coinciden: \"Los burletes se colocan muy fácilmente para aislar las ventanas del frío\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/arquitectos-burletes-colocan-facilmente-aislar-ventanas-frio-1qrt_4475975/",
+        "imagen": "https://images.ecestaticos.com/mhjDLD32hy9iAH0su1AZaRXJBgA=/0x0:1254x836/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F24f%2Fcad%2Fb1b%2F24fcadb1b3d43d47915d783dd0205c5c.jpg",
+        "fecha": "2026-12-02T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Juan José López, cirujano de rodilla y médico de Alcaraz: \"El trabajo de fuerza para los glúteos es básico para la rodilla\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-02/juan-jose-lopez-cirujano-rodilla-medico-alcaraz-trabajo-fuerza-gluteos-1qrt_4475916/",
         "imagen": "https://images.ecestaticos.com/d_ACtxiQhQVPCDBJSkl8iut2-_k=/0x0:800x965/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F568%2F39e%2F2a0%2F56839e2a0b22925b995841db3df16556.jpg",
@@ -3820,32 +3845,6 @@
           "salud",
           "hogar",
           "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Chelito, pescadera con 34 años de experiencia: \"Desde hoy y hasta el 5 de diciembre es el mejor momento para comprar pescado\"",
-        "url": "https://www.elespanol.com/ciencia/20261201/chelito-pescadera-anos-experiencia-hoy-diciembre-mejor-momento-comprar-pescado/1003744478596_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415227.jpg?p=w:1706/h:960&h=R87Aqg8s",
-        "fecha": "2026-12-01T16:15:55.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Diego Viñarro, pescadero: \"El pescado más rico para comer en otoño no es la merluza ni el salmonete, sino el gallo de Vigo o la pijota\"",
-        "url": "https://www.elespanol.com/ciencia/20261201/diego-vinarro-pescadero-pescado-rico-comer-otono-no-merluza-salmonete-gallo-vigo-pijota/1003744471498_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415213.jpg?p=w:1706/h:960&h=uES5jSJd",
-        "fecha": "2026-12-01T16:05:36.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
         ],
         "idioma": "es"
       }
