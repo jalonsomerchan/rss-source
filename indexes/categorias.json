@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T01:32:01.366Z",
+  "generado": "2026-12-04T01:52:34.846Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -10,6 +10,18 @@
         "fecha": "2206-11-26T21:13:00.000Z",
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El Tribunal Europeo obliga a reescribir la sentencia del caso ERE y rebajar penas a ex altos cargos condenados",
+        "url": "https://www.abc.es/espana/andalucia/falsa-tribunal-europeo-obliga-reescribir-sentencia-ere-20261203012329-nts.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/03/caso-U23746681705QRl-1200x630@diario_abc.jpg",
+        "fecha": "2026-12-04T01:13:53.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
         "categorias": [
           "actualidad"
         ],
@@ -84,6 +96,19 @@
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+        "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7d7/live/c9d87ea0-ef65-11f1-8d3a-df41663ad6e4.jpg",
+        "fecha": "2026-12-04T00:31:36.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -216,31 +241,6 @@
         "url": "https://www.abc.es/deportes/correr-doy-importancia-trabajo-20261204011944-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/17/maraton-valencia-efe-Rk3MznV4p8iyCZ3EAlr1nuJ-1200x840@diario_abc.jpg",
         "fecha": "2026-12-04T00:19:44.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una maniobra \"excepcional\" para salvar el Med Emre y su cargamento contaminante de 8 millones de euros",
-        "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963274228765.jpg",
-        "fecha": "2026-12-04T00:19:15.000Z",
-        "fuenteId": "el-mundo-espana",
-        "fuenteTitle": "El Mundo - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Jamais",
-        "url": "https://www.abc.es/play/television/criticas/jamais-20261203011909-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/03/blanca-romero-RcU0pPni1UYGixTr32tFAiM-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-04T00:19:09.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -1286,6 +1286,114 @@
     ],
     "economia": [
       {
+        "titulo": "El director ejecutivo de Airbnb, Brian Chesky, vende acciones por 44.200 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-airbnb-brian-chesky-vende-acciones-por-44200-millones-de-dolares-93CH-3952955",
+        "imagen": "https://content-media.investing.com/news/Airbnb_800x533_L_1604598528.jpg",
+        "fecha": "2026-12-04T01:17:25.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Presidente de Fulgent Genetics vende 52.771 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/presidente-de-fulgent-genetics-vende-52771-dolares-en-acciones-93CH-3952954",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-04T01:17:14.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Rapport Therapeutics vende 89.296 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-rapport-therapeutics-vende-89296-dolares-en-acciones-93CH-3952953",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-04T01:17:07.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "ARK de Cathie Wood vende acciones de Cloudflare y compra Coinbase",
+        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-cloudflare-y-compra-coinbase-93CH-3952952",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEH3G009-OCABS_L.jpg",
+        "fecha": "2026-12-04T01:16:31.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La directora financiera de Jack in the Box vende acciones por 10.110 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/la-directora-financiera-de-jack-in-the-box-vende-acciones-por-10110-dolares-93CH-3952951",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+        "fecha": "2026-12-04T01:16:24.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de indie Semiconductor vende 74.559 dólares en acciones de la empresa",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-indie-semiconductor-vende-74559-dolares-en-acciones-de-la-empresa-93CH-3952950",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+        "fecha": "2026-12-04T01:03:47.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director de I+D de Tango Therapeutics vende 262.365 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-id-de-tango-therapeutics-vende-262365-dolares-en-acciones-93CH-3952949",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-04T01:02:26.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de indie Semiconductor vende acciones por 47.712 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-indie-semiconductor-vende-acciones-por-47712-dolares-93CH-3952948",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-04T01:02:19.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El COO de indie Semiconductor vende acciones por 68.000 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-coo-de-indie-semiconductor-vende-acciones-por-68000-dolares-93CH-3952947",
+        "imagen": "",
+        "fecha": "2026-12-04T01:02:15.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El director ejecutivo de Agora, Bin Zhao, compra 400.024 dólares en acciones",
         "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-agora-bin-zhao-compra-400024-dolares-en-acciones-93CH-3952946",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
@@ -1417,117 +1525,21 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Santos vende permisos de gas en Queensland a Beach Energy por 150 millones de dólares",
-        "url": "https://es.investing.com/news/stock-market-news/santos-vende-permisos-de-gas-en-queensland-a-beach-energy-por-150-millones-de-dolares-93CH-3952939",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEBA206K_M.jpg",
-        "fecha": "2026-12-04T00:08:40.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de American Bitcoin compra 269.082 dólares en acciones ordinarias",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-american-bitcoin-compra-269082-dolares-en-acciones-ordinarias-93CH-3952937",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-04T00:02:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Twitch nombra al exdirectivo de Google y presidente de Discord, Gillett, como director ejecutivo",
-        "url": "https://es.investing.com/news/stock-market-news/twitch-nombra-al-exdirectivo-de-google-y-presidente-de-discord-gillett-como-director-ejecutivo-3952936",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB5S0BB_M.jpg",
-        "fecha": "2026-12-03T23:57:30.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Valores para apostar en Bolsa por la computación cuántica",
-        "url": "https://www.expansion.com/mercados/2026/12/04/valores-apostar-bolsa-computacion-cuantica.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421864028.jpg",
-        "fecha": "2026-12-03T23:56:31.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los cuatro países con más riesgo de contagio si estalla la crisis en Francia",
-        "url": "https://www.expansion.com/mercados/2026/12/04/cuatro-paises-riesgo-contagio-estalla-crisis-francia.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421679062.jpg",
-        "fecha": "2026-12-03T23:56:13.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La gestión activa gana la partida en renta fija, pero la pierde en acciones, según Pimco",
-        "url": "https://www.expansion.com/mercados/renta-fija/2026/12/04/gestion-activa-gana-partida-renta-fija-pierde-acciones-pimco.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421157129.jpg",
-        "fecha": "2026-12-03T23:55:27.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un ex-Banco de España crea un “banquero central de IA”",
-        "url": "https://www.expansion.com/mercados/2026/12/04/ex-banco-espana-crea-banquero-central-ia.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420521718.jpg",
-        "fecha": "2026-12-03T23:54:33.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
-        "url": "https://www.expansion.com/mercados/2026/12/04/inditex-convence-banca-wall-street-resultados.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420476682.jpg",
-        "fecha": "2026-12-03T23:54:14.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Universal Electronics Eric Singer vende acciones por 388.600 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-universal-electronics-eric-singer-vende-acciones-por-388600-dolares-93CH-3952934",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-03T23:46:50.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Terremoto en 'GH VIP 9' con su primera expulsión y \"la gran mentira\" de Belén Esteban a la luz: \"¡Qué tristeza de país!\"",
+        "url": "https://www.eldiario.es/vertele/noticias/terremoto-gh-vip-9-primera-expulsion-gran-mentira-belen-esteban-luz-tristeza-pais_1_13715756.html",
+        "imagen": "https://static.eldiario.es/clip/2dbb1005-0ff7-4297-9d03-4cec81178f4b_16-9-discover-aspect-ratio_default_0.jpg",
+        "fecha": "2026-12-04T01:01:25.000Z",
+        "fuenteId": "vertele",
+        "fuenteTitle": "Vertele",
+        "categorias": [
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Muere una persona en el incendio de una vivienda en Vila de Cruces (Pontevedra)",
         "url": "https://www.huffingtonpost.es/sociedad/muere-persona-incendio-vivienda-vila-cruces-pontevedra-f202612.html",
@@ -1759,19 +1771,6 @@
         "url": "https://www.nintenderos.com/nintendo-switch-2/mouse-pi-for-hire-confirma-mas-detalles-de-su-dlc-the-invincible-trio/",
         "imagen": "https://i.ytimg.com/vi/s7DqBuyIBAM/hqdefault.jpg",
         "fecha": "2026-12-03T21:34:17.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Alien Trilogy: Definitive Edition anunciado para Nintendo Switch y Nintendo Switch 2",
-        "url": "https://www.nintenderos.com/nintendo-switch-2/alien-trilogy-definitive-edition-anunciado-para-nintendo-switch-y-nintendo-switch-2/",
-        "imagen": "https://i.ytimg.com/vi/-0RHCrk9adU/hqdefault.jpg",
-        "fecha": "2026-12-03T21:31:04.000Z",
         "fuenteId": "nintenderos",
         "fuenteTitle": "Nintenderos",
         "categorias": [
@@ -2310,6 +2309,32 @@
     ],
     "internacional": [
       {
+        "titulo": "Carney rechaza fijar plazos para alcanzar acuerdo comercial con EE.UU.",
+        "url": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-ee-uu/a-80137119?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-04T01:13:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Quién es Xavier Jordán, el señalado como autor intelectual del asesinato de Fernando Villavicencio?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-qui%C3%A9n-es-xavier-jord%C3%A1n-el-se%C3%B1alado-como-autor-intelectual-del-asesinato-de-fernando-villavicencio",
+        "imagen": "https://s.france24.com/media/display/e19190c6-ef7a-11f1-af94-6f4f4903fd92/w:1024/p:16x9/Xavier-Jordan.jpg",
+        "fecha": "2026-12-04T01:12:09.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Líder demócrata en el Senado transmite \"preocupación\" por ICE a Trump",
         "url": "https://www.dw.com/es/líder-demócrata-en-el-senado-transmite-preocupación-por-ice-a-trump/a-80137107?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -2319,6 +2344,19 @@
         "categorias": [
           "internacional",
           "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+        "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7d7/live/c9d87ea0-ef65-11f1-8d3a-df41663ad6e4.jpg",
+        "fecha": "2026-12-04T00:31:36.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
+          "actualidad"
         ],
         "idioma": "es"
       },
@@ -2519,45 +2557,6 @@
         "url": "https://www.france24.com/es/programas/en-foco/20261203-est%C3%A1-malasia-dejando-de-ser-un-refugio-seguro-para-los-rohingyas",
         "imagen": "https://s.france24.com/media/display/a4133a2c-e441-11f1-beda-e56ab3dc0809/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-MALAYSIA-ROHIGNYA-RACISM-BAIN-Lauren.jpg",
         "fecha": "2026-12-03T20:57:10.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Brasil frente a la crisis del sobreendeudamiento",
-        "url": "https://www.france24.com/es/programas/en-foco/20261203-brasil-frente-a-la-crisis-del-sobreendeudamiento",
-        "imagen": "https://s.france24.com/media/display/498c645c-6efa-11ea-b8f2-005056a964fe/w:1024/p:16x9/Senora%20favela.jpg",
-        "fecha": "2026-12-03T20:43:55.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Le Pen promete revocar el reconocimiento francés del Estado palestino",
-        "url": "https://www.dw.com/es/le-pen-promete-revocar-el-reconocimiento-francés-del-estado-palestino/a-80136870?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-03T20:42:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cézanne, el pintor que abrió la puerta al arte moderno",
-        "url": "https://www.france24.com/es/programas/carrusel-de-las-artes/20261203-c%C3%A9zanne-el-pintor-que-abri%C3%B3-la-puerta-al-arte-moderno",
-        "imagen": "https://s.france24.com/media/display/0f518eec-ef55-11f1-b68d-abf6b28f8633/w:1024/p:16x9/Carrusel-ARtes.jpeg",
-        "fecha": "2026-12-03T20:39:11.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
         "categorias": [
@@ -3322,6 +3321,32 @@
     ],
     "politica": [
       {
+        "titulo": "Carney rechaza fijar plazos para alcanzar acuerdo comercial con EE.UU.",
+        "url": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-ee-uu/a-80137119?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-04T01:13:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Quién es Xavier Jordán, el señalado como autor intelectual del asesinato de Fernando Villavicencio?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-qui%C3%A9n-es-xavier-jord%C3%A1n-el-se%C3%B1alado-como-autor-intelectual-del-asesinato-de-fernando-villavicencio",
+        "imagen": "https://s.france24.com/media/display/e19190c6-ef7a-11f1-af94-6f4f4903fd92/w:1024/p:16x9/Xavier-Jordan.jpg",
+        "fecha": "2026-12-04T01:12:09.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Líder demócrata en el Senado transmite \"preocupación\" por ICE a Trump",
         "url": "https://www.dw.com/es/líder-demócrata-en-el-senado-transmite-preocupación-por-ice-a-trump/a-80137107?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -3547,32 +3572,6 @@
         "url": "https://theobjective.com/sociedad/suceso/2026-12-03/hierro-284-bordo-dos-cayucos/",
         "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/inmigrantes-el-hierro-469x317.jpg",
         "fecha": "2026-12-03T22:18:01.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Trump promulga una ley que reduce controles ambientales para acelerar proyectos de energía",
-        "url": "https://theobjective.com/internacional/2026-12-03/trump-promulga-ley-reduce-controles-ambientales-acelerar-proyectos-energia/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/donald-trump-469x317.jpg",
-        "fecha": "2026-12-03T21:51:00.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Junqueras apuesta por un frente soberanista de 25 diputados ante la mayoría de PP y Vox",
-        "url": "https://theobjective.com/espana/politica/2026-12-03/junqueras-frente-soberanista-25-diputados-pp-vox/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/11/junqueras-y-portavoz-erc-sin-469x317.jpg",
-        "fecha": "2026-12-03T21:49:01.000Z",
         "fuenteId": "the-objective",
         "fuenteTitle": "The Objective",
         "categorias": [
