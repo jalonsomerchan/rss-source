@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T03:56:48.640Z",
+  "generado": "2026-12-04T04:02:10.143Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -34,6 +34,19 @@
         "fecha": "2026-12-04T02:41:27.000Z",
         "fuenteId": "bbc-mundo",
         "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "California aguarda más lluvias tras la poderosa tormenta que dejó al menos un muerto",
+        "url": "https://www.20minutos.es/internacional/california-aguarda-mas-lluvias-tras-poderosa-tormenta-que-dejo-menos-un-muerto_7069540_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b12238554ad94-05454009.jpeg",
+        "fecha": "2026-12-04T02:28:08.000Z",
+        "fuenteId": "20minutos-internacional",
+        "fuenteTitle": "20minutos - Internacional",
         "categorias": [
           "internacional",
           "actualidad"
@@ -236,18 +249,6 @@
         "fuenteTitle": "ABC - España",
         "categorias": [
           "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "PP y Vox blindan las negociaciones con el objetivo de tener avanzado un acuerdo en 20 días",
-        "url": "https://www.abc.es/espana/pp-vox-convierten-negociacion-bunker-blindan-reuniones-20261204012536-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/1486285007-R5h21imFXkX9UmzqIZxo86I-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-04T00:26:44.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
           "actualidad"
         ],
         "idioma": "es"
@@ -1295,6 +1296,126 @@
     ],
     "economia": [
       {
+        "titulo": "El director ejecutivo de Spyre Therapeutics vende acciones por 3,13 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-spyre-therapeutics-vende-acciones-por-313-millones-de-dolares-93CH-3953002",
+        "imagen": "",
+        "fecha": "2026-12-04T03:32:39.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "MiniMax se dispara tras el lanzamiento de su nuevo modelo de IA M4",
+        "url": "https://es.investing.com/news/stock-market-news/minimax-se-dispara-tras-el-lanzamiento-de-su-nuevo-modelo-de-ia-m4-3953003",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB6208D_M.jpg",
+        "fecha": "2026-12-04T03:31:49.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Woolworths engañó a clientes con promociones de ’Precios Rebajados’, según tribunal",
+        "url": "https://es.investing.com/news/stock-market-news/woolworths-engano-a-clientes-con-promociones-de-precios-rebajados-segun-tribunal-3952999",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEA8I09H_M.jpg",
+        "fecha": "2026-12-04T03:18:00.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El COO de Liftoff Mobile, Andre G. Tutundjian, vende acciones por 197.716 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-coo-de-liftoff-mobile-andre-g-tutundjian-vende-acciones-por-197716-dolares-93CH-3952997",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T03:17:27.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Streamex vende acciones por valor de 17.574 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-streamex-vende-acciones-por-valor-de-17574-dolares-93CH-3952996",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T03:16:53.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Acciones asiáticas de ciberseguridad suben por temores al cifrado con IA",
+        "url": "https://es.investing.com/news/stock-market-news/acciones-asiaticas-de-ciberseguridad-suben-por-temores-al-cifrado-con-ia-3952995",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg",
+        "fecha": "2026-12-04T03:07:37.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Spyre Therapeutics vende 1,56 millones de dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-spyre-therapeutics-vende-156-millones-de-dolares-en-acciones-93CH-3952993",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-04T03:05:53.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directiva de Spyre Therapeutics vende acciones por 1,95 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directiva-de-spyre-therapeutics-vende-acciones-por-195-millones-de-dolares-93CH-3952991",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-04T03:02:20.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Fold Holdings vende acciones por 464 dólares para cubrir impuestos",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-fold-holdings-vende-acciones-por-464-dolares-para-cubrir-impuestos-93CH-3952990",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-04T03:01:54.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CTO de Fold Holdings, Thomas J. Dickman, vende 2 dólares en acciones para cubrir impuestos",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cto-de-fold-holdings-thomas-j-dickman-vende-2-dolares-en-acciones-para-cubrir-impuestos-93CH-3952989",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+        "fecha": "2026-12-04T03:01:37.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El petróleo se encamina a su mayor ganancia semanal desde octubre por tensiones en Ormuz",
         "url": "https://es.investing.com/news/commodities-news/el-petroleo-se-encamina-a-su-mayor-ganancia-semanal-desde-octubre-por-tensiones-en-ormuz-3952987",
         "imagen": "https://content-media.investing.com/news/LYNXMPEA601YK_M.jpg",
@@ -1407,126 +1528,6 @@
         "url": "https://es.investing.com/news/insider-trading-news/director-de-better-home--finance-nicholas-calamari-vende-28465-dolares-en-acciones-93CH-3952975",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
         "fecha": "2026-12-04T02:32:31.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director ejecutivo de Liftoff Mobile vende 697.170 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-liftoff-mobile-vende-697170-dolares-en-acciones-93CH-3952969",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-04T02:17:25.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El CFO de Liftoff Mobile vende acciones por 472.676 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-liftoff-mobile-vende-acciones-por-472676-dolares-93CH-3952968",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-04T02:17:24.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Por qué cae hoy la acción de Monash IVF?",
-        "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-monash-ivf-93CH-3952967",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg",
-        "fecha": "2026-12-04T02:15:42.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "+41% desde su selección, +10% en 3 días: las apuestas tecnológicas de la IA se benefician del rebote de los chips",
-        "url": "https://es.investing.com/news/stock-market-news/41-desde-su-seleccion-10-en-3-dias-las-apuestas-tecnologicas-de-la-ia-se-benefician-del-rebote-de-los-chips-3952966",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB66095_M.jpg",
-        "fecha": "2026-12-04T02:09:28.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los futuros de las acciones en EE.UU. planos ante riesgos de ciberseguridad y tipos de interés",
-        "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-en-eeuu-planos-ante-riesgos-de-ciberseguridad-y-tipos-de-interes-3952964",
-        "imagen": "",
-        "fecha": "2026-12-04T02:01:00.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Luis Alberto Fabra, economista: “En aquel momento hubo burbuja inmobiliaria y burbuja financiera. Ahora no hay burbuja financiera. Los niveles de deuda de los ciudadanos son mucho más razonables”",
-        "url": "https://www.elconfidencial.com/economia/2026-12-04/luis-alberto-fabra-economista_4478209/",
-        "imagen": "https://images.ecestaticos.com/_vvsAE-YAIlujxFQYuBdR4PEzDk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffbd%2F086%2Ffee%2Ffbd086fee65dfa89d27cef086d87c48e.jpg",
-        "fecha": "2026-12-04T02:00:00.000Z",
-        "fuenteId": "el-confidencial-economia",
-        "fuenteTitle": "El Confidencial - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Anthropic se une al Nasdaq-100 bajo la regla de entrada rápida",
-        "url": "https://es.investing.com/news/stock-market-news/anthropic-se-une-al-nasdaq100-bajo-la-regla-de-entrada-rapida-3952962",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB66095_M.jpg",
-        "fecha": "2026-12-04T01:48:01.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La consejera general de Better Home & Finance vende 24.715 dólares en acciones de la empresa",
-        "url": "https://es.investing.com/news/insider-trading-news/la-consejera-general-de-better-home--finance-vende-24715-dolares-en-acciones-de-la-empresa-93CH-3952961",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-04T01:46:50.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directora de Palantir Lauren Stat vende 250.020 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/directora-de-palantir-lauren-stat-vende-250020-dolares-en-acciones-93CH-3952960",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEGB61KW-OCATC_L.jpg",
-        "fecha": "2026-12-04T01:31:56.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Palantir Shyam Sankar vende acciones por 20.200 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-palantir-shyam-sankar-vende-acciones-por-20200-millones-de-dolares-93CH-3952959",
-        "imagen": "https://content-media.investing.com/news/PalantirTechnologies_800x533_L_1599055554.jpg",
-        "fecha": "2026-12-04T01:31:52.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -2323,6 +2324,32 @@
     ],
     "internacional": [
       {
+        "titulo": "Trump indulta a 63 personas, varias condenadas por faltas ambientales",
+        "url": "https://www.dw.com/es/trump-indulta-a-63-personas-varias-condenadas-por-faltas-ambientales/a-80137293?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-04T03:26:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"",
+        "url": "https://www.france24.com/es/programas/econom%C3%ADa/20261204-jensen-huang-admiti%C3%B3-contrabando-de-chips-de-nvidia-a-china-probablemente-llegaron-all%C3%A1",
+        "imagen": "https://s.france24.com/media/display/a3d7b870-ef41-11f1-94d1-bb901a9e300d/w:1024/p:16x9/2026-12-03T152347Z-442663432-RC2F0PAYA47T-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg",
+        "fecha": "2026-12-04T02:54:48.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Operación Enjambre: el dispositivo de seguridad que ha dejado cuatro alcaldes detenidos en México",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-operaci%C3%B3n-enjambre-el-dispositivo-de-seguridad-que-ha-dejado-cuatro-alcaldes-detenidos-en-m%C3%A9xico",
         "imagen": "https://s.france24.com/media/display/98daf830-e7ab-11f1-b377-ebb478925cf0/w:1024/p:16x9/000-D8EP9T6.jpg",
@@ -2358,6 +2385,19 @@
         "categorias": [
           "internacional",
           "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "California aguarda más lluvias tras la poderosa tormenta que dejó al menos un muerto",
+        "url": "https://www.20minutos.es/internacional/california-aguarda-mas-lluvias-tras-poderosa-tormenta-que-dejo-menos-un-muerto_7069540_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b12238554ad94-05454009.jpeg",
+        "fecha": "2026-12-04T02:28:08.000Z",
+        "fuenteId": "20minutos-internacional",
+        "fuenteTitle": "20minutos - Internacional",
+        "categorias": [
+          "internacional",
+          "actualidad"
         ],
         "idioma": "es"
       },
@@ -2537,44 +2577,6 @@
         "fecha": "2026-12-04T00:01:00.000Z",
         "fuenteId": "dw-espanol",
         "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Inundaciones en Gaza dejan miles de familias sin refugio y agravan la crisis humanitaria",
-        "url": "https://es.euronews.com/video/2026/12/04/inundaciones-en-gaza-dejan-miles-de-familias-sin-refugio-y-agravan-la-crisis-humanitaria",
-        "imagen": "",
-        "fecha": "2026-12-03T23:15:09.000Z",
-        "fuenteId": "euronews-espanol",
-        "fuenteTitle": "Euronews Español",
-        "categorias": [
-          "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los soldados de élite que persiguen a los capos más peligrosos de los cárteles mexicanos",
-        "url": "https://www.elmundo.es/internacional/2026/12/04/6b116c2de4d4d8ed148b45a6.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963042082836.jpg",
-        "fecha": "2026-12-03T23:04:00.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Así fue la rebelión interna contra Bennett en plena formación de Gobierno en Israel",
-        "url": "https://www.elmundo.es/internacional/2026/12/04/6b11b73fe85ece165b8b45d4.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963237477894.jpg",
-        "fecha": "2026-12-03T23:03:55.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
         "categorias": [
           "internacional",
           "politica"
@@ -3337,6 +3339,32 @@
     ],
     "politica": [
       {
+        "titulo": "Trump indulta a 63 personas, varias condenadas por faltas ambientales",
+        "url": "https://www.dw.com/es/trump-indulta-a-63-personas-varias-condenadas-por-faltas-ambientales/a-80137293?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-04T03:26:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"",
+        "url": "https://www.france24.com/es/programas/econom%C3%ADa/20261204-jensen-huang-admiti%C3%B3-contrabando-de-chips-de-nvidia-a-china-probablemente-llegaron-all%C3%A1",
+        "imagen": "https://s.france24.com/media/display/a3d7b870-ef41-11f1-94d1-bb901a9e300d/w:1024/p:16x9/2026-12-03T152347Z-442663432-RC2F0PAYA47T-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg",
+        "fecha": "2026-12-04T02:54:48.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Operación Enjambre: el dispositivo de seguridad que ha dejado cuatro alcaldes detenidos en México",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-operaci%C3%B3n-enjambre-el-dispositivo-de-seguridad-que-ha-dejado-cuatro-alcaldes-detenidos-en-m%C3%A9xico",
         "imagen": "https://s.france24.com/media/display/98daf830-e7ab-11f1-b377-ebb478925cf0/w:1024/p:16x9/000-D8EP9T6.jpg",
@@ -3564,32 +3592,6 @@
         "fecha": "2026-12-04T00:23:02.000Z",
         "fuenteId": "abc-espana",
         "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una maniobra \"excepcional\" para salvar el Med Emre y su cargamento contaminante de 8 millones de euros",
-        "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963274228765.jpg",
-        "fecha": "2026-12-04T00:19:15.000Z",
-        "fuenteId": "el-mundo-espana",
-        "fuenteTitle": "El Mundo - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Pioz, el ariete de Vox en el reino de Page: \"El barbecho que ha dejado Sánchez, ¡la madre que lo parió!\"",
-        "url": "https://www.elmundo.es/espana/2026/12/04/6b11b88fe85ece6d228b45db.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963235930996.jpg",
-        "fecha": "2026-12-04T00:18:06.000Z",
-        "fuenteId": "el-mundo-espana",
-        "fuenteTitle": "El Mundo - España",
         "categorias": [
           "politica",
           "actualidad"
@@ -4136,6 +4138,18 @@
     ],
     "tecnologia": [
       {
+        "titulo": "RTX 3050: overclocker usa inteligencia artificial para romper límites de energía",
+        "url": "https://www.profesionalreview.com/2026/12/04/rtx-3050-overclocker-ia-limites-energia/",
+        "imagen": "https://www.youtube.com/embed/VeM4xjszIMc",
+        "fecha": "2026-12-04T03:31:09.000Z",
+        "fuenteId": "profesional-review",
+        "fuenteTitle": "Profesional Review",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Mario Paint esconde un modo secreto para deshacer errores fácilmente con el ratón",
         "url": "https://www.nintenderos.com/2026/12/mario-paint-esconde-un-modo-secreto-para-deshacer-errores-facilmente-con-el-raton/",
         "imagen": "",
@@ -4373,19 +4387,6 @@
         "url": "https://www.elmundo.es/yodona/moda/2026/12/04/6b11609ae9cf4a1b538b45ac.html",
         "imagen": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml",
         "fecha": "2026-12-03T23:05:21.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Feijóo dormirá sobre un cocodrilo",
-        "url": "https://www.elmundo.es/espana/2026/12/04/6b11a58ae9cf4a30388b456d.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963189967450.jpg",
-        "fecha": "2026-12-03T23:02:25.000Z",
         "fuenteId": "el-mundo",
         "fuenteTitle": "El Mundo",
         "categorias": [
