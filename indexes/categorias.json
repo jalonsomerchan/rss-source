@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T00:15:06.068Z",
+  "generado": "2026-12-04T00:27:11.683Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -33,10 +33,9 @@
         "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521170356-km6F-U40709452124dBF-1200x840@diario_abc.jpg",
         "fecha": "2026-12-03T23:19:54.000Z",
-        "fuenteId": "abc-internacional",
-        "fuenteTitle": "ABC - Internacional",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
         "categorias": [
-          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -542,6 +541,20 @@
     ],
     "corazon": [
       {
+        "titulo": "María del Mar, monja ermitaña: \"Me proporcionan la casa y tengo que buscarme mi propio medio de subsistencia\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/maria-del-mar-monja-ermitana-casa-busco-mi-propio-medio-subsistencia-1qrt_4477514/",
+        "imagen": "https://images.ecestaticos.com/INUq1i1WT1bagfDvrQlENloHEFY=/0x0:487x421/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffc0%2F415%2F9b6%2Ffc04159b63fee40c2357e20232b27ef3.jpg",
+        "fecha": "2026-12-04T00:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Sibi Montes, madre por segunda vez: amplía con una niña la familia que ha formado al lado de Mateo Ibáñez",
         "url": "https://www.hola.com/actualidad/20261203930221/sibi-montes-nace-hija-mateo-ibanez/",
         "imagen": "https://www.hola.com/horizon/landscape/c180a6d10727-europapress7133089mateoibanezpachecosibimontessalidaiglesiasantaana28.jpg",
@@ -790,22 +803,21 @@
           "moda"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "No tiene nada que envidiarle a las películas de suspense de Antena 3: este thriller estadounidense me ha enganchado desde el primer minuto",
-        "url": "https://www.cosmopolitan.com/es/entretenimiento-cultura/a70140619/filmin-pelicula-suspense-thriller-el-club-del-odio/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/28534bd3-f01d-4d6e-a5ed-0fd4e7d2a1b8.jpg",
-        "fecha": "2026-12-03T20:02:00.000Z",
-        "fuenteId": "cosmopolitan-espana",
-        "fuenteTitle": "Cosmopolitan España",
-        "categorias": [
-          "moda",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "cultura": [
+      {
+        "titulo": "Cavalleria rusticana",
+        "url": "https://www.lavanguardia.com/cultura/20261204/11700604/cavalleria-rusticana.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b11f9545dd7e.r_d.1329-821-0.jpeg",
+        "fecha": "2026-12-03T23:21:15.000Z",
+        "fuenteId": "la-vanguardia-cultura",
+        "fuenteTitle": "La Vanguardia - Cultura",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El último francófilo",
         "url": "https://www.lavanguardia.com/cultura/20261203/11700526/ultimo-francofilo.html",
@@ -1047,21 +1059,33 @@
           "cultura"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Supercremalleras lanza “Quién te ha hecho daño” con Querido",
-        "url": "https://www.mondosonoro.com/noticias-actualidad-musical/supercremalleras-quien-te-ha-hecho-dano/",
-        "imagen": "",
-        "fecha": "2026-12-03T18:11:20.000Z",
-        "fuenteId": "mondosonoro",
-        "fuenteTitle": "MondoSonoro",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
       }
     ],
     "deportes": [
+      {
+        "titulo": "Carlos Ortega: \"Estoy muy satisfecho, había mucha presión, incluso rozando la hostilidad\"",
+        "url": "https://www.mundodeportivo.com/balonmano/20261204/1004259000/carlos-ortega-apagar-barca-caldera-sporting-satisfecho-habia-presion-rozando-hostilidad.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b11fb20e6717.r_d.1500-1000-0.jpeg",
+        "fecha": "2026-12-03T23:35:51.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Así paga la MLS a sus estrellas",
+        "url": "https://as.com/futbol/fotorrelato/asi-paga-la-mls-a-sus-estrellas-f202612-f/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/IYVI3HW7KJET5IPCC2RGIK4OYM.jpg?auth=b8ef647b3ea278d6f34881ddc3f14e6fd7d70488161319e0d3d16dcf1528508b",
+        "fecha": "2026-12-03T23:15:32.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Crítica unánime sobre la miniserie de siete episodios que acaba de llegar a Netflix",
         "url": "https://www.mundodeportivo.com/elotromundo/television/20261203/1004258963/criticos-coinciden-critica-unanime-sobre-miniserie-siete-episodios-acaba-llegar-netflix-top-1-espana-tvp-dct.html",
@@ -1277,33 +1301,117 @@
           "deportes"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Arbeloa se queda corto",
-        "url": "https://as.com/futbol/internacional/otro-reves-para-arbeloa-f202612-n/",
-        "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261203/1245961_220942_video_1200.mp4",
-        "fecha": "2026-12-03T22:04:56.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "2-1: La Juventus resiste ante el Sassuolo y se mete en cuartos",
-        "url": "https://www.mundodeportivo.com/futbol/internacional/20261203/1004258944/2-1-juventus-resiste-sassuolo-mete-cuartos.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b11e6da6d49f.jpeg",
-        "fecha": "2026-12-03T22:04:35.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
       }
     ],
     "economia": [
+      {
+        "titulo": "Un ex-Banco de España crea un “banquero central de IA”",
+        "url": "https://www.expansion.com/mercados/2026/12/04/ex-banco-espana-crea-banquero-central-ia.html",
+        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420521718.jpg",
+        "fecha": "2026-12-03T23:54:33.000Z",
+        "fuenteId": "expansion-mercados",
+        "fuenteTitle": "Expansión - Mercados",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
+        "url": "https://www.expansion.com/mercados/2026/12/04/inditex-convence-banca-wall-street-resultados.html",
+        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420476682.jpg",
+        "fecha": "2026-12-03T23:54:14.000Z",
+        "fuenteId": "expansion-mercados",
+        "fuenteTitle": "Expansión - Mercados",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "IBC Advanced Alloys en conferencia de metales preciosos: la recuperación se acelera",
+        "url": "https://es.investing.com/news/transcripts/ibc-advanced-alloys-en-conferencia-de-metales-preciosos-la-recuperacion-se-acelera-93CH-3952932",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB5S0BT_M.jpg",
+        "fecha": "2026-12-03T23:39:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Dianthus Therapeutics vende 2,27 millones de dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-dianthus-therapeutics-vende-227-millones-de-dolares-en-acciones-93CH-3952929",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-03T23:31:41.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director de Primis Financial, Jason Brock Saunders, compra 20.815 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-primis-financial-jason-brock-saunders-compra-20815-dolares-en-acciones-93CH-3952928",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-03T23:31:38.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El acuerdo DoorDash-Instacart viola las leyes antimonopolio, según legisladores",
+        "url": "https://es.investing.com/news/stock-market-news/el-acuerdo-doordashinstacart-viola-las-leyes-antimonopolio-segun-legisladores-3952930",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB1Q06W_M.jpg",
+        "fecha": "2026-12-03T23:31:17.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Saba Capital vende 1,09 millones de dólares del fondo PDX de PIMCO",
+        "url": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-109-millones-de-dolares-del-fondo-pdx-de-pimco-93CH-3952927",
+        "imagen": "",
+        "fecha": "2026-12-03T23:31:12.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Depósitos bancarios de diciembre frente a la decisión del BCE: ¿contratar ya o esperar?",
+        "url": "https://www.abc.es/economia/guia-financiera/depositos-bancarios-diciembre-frente-decision-bce-20261202002937-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/02/Dep%c3%b3sitos%20bancarios%20diciembre%202026%20ABC-Rpa5zBsel3KPB9qYtD7rpVM-1200x840@diario_abc.png",
+        "fecha": "2026-12-03T23:30:31.000Z",
+        "fuenteId": "abc-economia",
+        "fuenteTitle": "ABC - Economía",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Altiplano Metals planea una colocación privada de hasta 1.000.000 C$ a C$0,01 por acción",
+        "url": "https://es.investing.com/news/company-news/altiplano-metals-planea-una-colocacion-privada-de-hasta-1000000-c-a-c001-por-accion-93CH-3952926",
+        "imagen": "",
+        "fecha": "2026-12-03T23:29:02.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Cabify prepara un ERE en España que podría afectar hasta a 130 empleados, cerca del 10 % de su plantilla en España",
         "url": "https://www.elmundo.es/economia/empresas/2026/12/04/6b11f7b2e4d4d84c618b458f.html",
@@ -1436,122 +1544,34 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Partagas Serie D No. 4 el habano más vendido cumple medio siglo",
-        "url": "https://www.elmundo.es/economia/empresas/2026/12/04/6b096fa1fdddff4e6e8b4580.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958573382778.jpg",
-        "fecha": "2026-12-03T23:03:04.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Telefónica se refuerza en seguridad tras ganar el macrocontrato de la Administración del Estado tras dos años de concurso y disputas legales",
-        "url": "https://www.elmundo.es/economia/empresas/2026/12/04/6b11b08921efa07e648b4583.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/02/17909338949626.jpg",
-        "fecha": "2026-12-03T23:02:59.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La obsesión de los ultrarricos por encontrar la 'fórmula' de la vida eterna",
-        "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b115ed1fdddffae718b4584.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963241274385.jpg",
-        "fecha": "2026-12-03T23:02:58.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Tribunal de Cuentas recomienda a las comunidades impulsar cambios para que la vivienda protegida no pase al mercado libre",
-        "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b118564e9cf4a01708b459a.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/18/17950298174209.jpg",
-        "fecha": "2026-12-03T23:02:57.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El déficit de vivienda frena el crecimiento de la economía hasta el 2% en 2028: solo 145.000 pisos al año para 215.000 nuevos hogares",
-        "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b1192d121efa0ad5b8b45b2.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963135261062.jpg",
-        "fecha": "2026-12-03T23:02:56.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Templeton Dragon Fund modifica sus estatutos con efecto desde el 1 de diciembre",
-        "url": "https://es.investing.com/news/sec-filings/templeton-dragon-fund-modifica-sus-estatutos-con-efecto-desde-el-1-de-diciembre-93CH-3952892",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-03T22:39:59.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "BlueFlare será excluida de Nasdaq tras activarse la regla de acciones de bajo precio",
-        "url": "https://es.investing.com/news/sec-filings/blueflare-sera-excluida-de-nasdaq-tras-activarse-la-regla-de-acciones-de-bajo-precio-93CH-3952889",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
-        "fecha": "2026-12-03T22:36:58.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las acciones de Via Transporte caen tras el anuncio de salida de la CFO Clara Fain",
-        "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-via-transporte-caen-tras-el-anuncio-de-salida-de-la-cfo-clara-fain-3952890",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg",
-        "fecha": "2026-12-03T22:36:53.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Lionsgate Studios amplía los contratos del CFO y COO hasta 2029",
-        "url": "https://es.investing.com/news/sec-filings/lionsgate-studios-amplia-los-contratos-del-cfo-y-coo-hasta-2029-93CH-3952887",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-03T22:31:44.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Assassin’s Creed destaca en vídeo el traje de Naoe para Barbara incluido en Rayman Legends Retold",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/assassins-creed-destaca-en-video-el-traje-de-naoe-para-barbara-incluido-en-rayman-legends-retold/",
+        "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f91d.png",
+        "fecha": "2026-12-03T23:50:49.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "'El perro andaluz' vuelve tras las elecciones \"convertido\" en 'El toro español' con José Manuel Soto y \"sin Manu Sánchez\"",
+        "url": "https://www.eldiario.es/vertele/noticias/perro-andaluz-vuelve-elecciones-toro-espanol-presentado-jose-manuel-soto-manu-sanchez_1_13715755.html",
+        "imagen": "https://static.eldiario.es/clip/0bd0ffe0-9237-4603-9353-684b68f502ce_16-9-discover-aspect-ratio_default_0.jpg",
+        "fecha": "2026-12-03T23:42:14.000Z",
+        "fuenteId": "vertele",
+        "fuenteTitle": "Vertele",
+        "categorias": [
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Manu Sánchez se ofrece a Feijóo como \"el rojo que dejen en Televisión Española\" en su primer monólogo tras el 29-N",
         "url": "https://www.huffingtonpost.es/virales/manu-sanchez-ofrece-feijoo-el-rojo-dejen-television-espanola-primer-monologo-29n-f202612.html",
@@ -1561,6 +1581,18 @@
         "fuenteTitle": "HuffPost España",
         "categorias": [
           "actualidad",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Marc Márquez se sincera sobre los motivos que le han llevado a retirarse: “Es un riesgo que he aceptado, pero cuando ya te pasa todos los años...”",
+        "url": "https://www.lavanguardia.com/television/20261204/11700602/marc-marquez-sincera-sobre-motivos-le-han-llevado-retirarse-riesgo-he-aceptado-te-pasa-todos-anos.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/04/6b11f6287e24b.jpeg",
+        "fecha": "2026-12-03T23:10:22.000Z",
+        "fuenteId": "lavanguardia-television",
+        "fuenteTitle": "La Vanguardia - Televisión",
+        "categorias": [
           "entretenimiento"
         ],
         "idioma": "es"
@@ -1761,45 +1793,6 @@
         "fecha": "2026-12-03T20:57:19.000Z",
         "fuenteId": "adslzone",
         "fuenteTitle": "ADSLZone",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "A.O.T. 3 (Attack on Titan 3)",
-        "url": "https://areajugones.sport.es/videojuegos/a-o-t-3-attack-on-titan-3/",
-        "imagen": "https://areajugones.sport.es/wp-content/uploads/2026/12/aot-3-1024x576.jpg",
-        "fecha": "2026-12-03T20:54:37.000Z",
-        "fuenteId": "areajugones",
-        "fuenteTitle": "Areajugones",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Glòria Serra, de baja médica, no presentará 'Equipo de investigación': los motivos y su sustituta",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74604384/gloria-serra-de-baja-medica-no-presentara-equipo-de-investigacion-los-motivos-y-su-sustituta/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/gloria-serra-equipo-de-investigacion-1612439990.jpg",
-        "fecha": "2026-12-03T20:53:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los despidos masivos en Skydance pueden llevarse por delante varios de sus juegos, incluyendo Marvel 1943 Rise of Hydra",
-        "url": "https://www.hobbyconsolas.com/videojuegos/los-despidos-masivos-skydance-pueden-llevarse-por-delante-varios-sus-juegos-incluyendo-marvel-1943-rise-of-hydra_7069535_0.html",
-        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11d5239519e2-90880166.jpeg",
-        "fecha": "2026-12-03T20:52:56.000Z",
-        "fuenteId": "hobby-consolas",
-        "fuenteTitle": "Hobby Consolas",
         "categorias": [
           "tecnologia",
           "entretenimiento"
@@ -2064,6 +2057,20 @@
     ],
     "hogar": [
       {
+        "titulo": "María del Mar, monja ermitaña: \"Me proporcionan la casa y tengo que buscarme mi propio medio de subsistencia\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/maria-del-mar-monja-ermitana-casa-busco-mi-propio-medio-subsistencia-1qrt_4477514/",
+        "imagen": "https://images.ecestaticos.com/INUq1i1WT1bagfDvrQlENloHEFY=/0x0:487x421/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffc0%2F415%2F9b6%2Ffc04159b63fee40c2357e20232b27ef3.jpg",
+        "fecha": "2026-12-04T00:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Ezcaray, el pueblo riojano que llaman \"la Toscana española\": palacios del siglo XVIII, una Real Fábrica de Paños de 1752 y una estación de esquí a 17 kilómetros",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-03/el-pueblo-riojano-que-llaman-la-toscana-espanola_4475237/",
         "imagen": "https://images.ecestaticos.com/AfguqEIl5BMODWGnyCiyshgqn60=/0x0:660x488/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F25a%2F4cf%2Fd95%2F25a4cfd95563a73fc7fe44458d68a716.jpg",
@@ -2315,36 +2322,9 @@
           "hogar"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Los expertos en calefacción coinciden: \"Pon paneles reflectantes detrás de los radiadores y evitarás que parte del calor se escape por la pared\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-03/expertos-en-calefaccion-coinciden_4476920/",
-        "imagen": "https://images.ecestaticos.com/c18holPWwGvtTpK0A-gYTlzg_n4=/0x0:2000x1333/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F563%2Fba3%2Fa71%2F563ba3a712eb4d50d2f52477bcafd616.jpg",
-        "fecha": "2026-12-03T10:21:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
-      {
-        "titulo": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
-        "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521170356-km6F-U40709452124dBF-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-03T23:19:54.000Z",
-        "fuenteId": "abc-internacional",
-        "fuenteTitle": "ABC - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
       {
         "titulo": "Inundaciones en Gaza dejan miles de familias sin refugio y agravan la crisis humanitaria",
         "url": "https://es.euronews.com/video/2026/12/04/inundaciones-en-gaza-dejan-miles-de-familias-sin-refugio-y-agravan-la-crisis-humanitaria",
@@ -2585,6 +2565,19 @@
         "fuenteTitle": "Euronews Español",
         "categorias": [
           "internacional"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Meloni reclama a Von der Leyen un reparto \"equitativo\" de los recursos en el futuro presupuesto de la UE",
+        "url": "https://www.20minutos.es/internacional/meloni-reclama-von-der-leyen-un-reparto-equitativo-los-recursos-futuro-presupuesto-ue_7069534_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11ce89162b87-72221455.jpeg",
+        "fecha": "2026-12-03T20:33:40.000Z",
+        "fuenteId": "20minutos-internacional",
+        "fuenteTitle": "20minutos - Internacional",
+        "categorias": [
+          "internacional",
+          "actualidad"
         ],
         "idioma": "es"
       }
@@ -3606,6 +3599,20 @@
     ],
     "salud": [
       {
+        "titulo": "María del Mar, monja ermitaña: \"Me proporcionan la casa y tengo que buscarme mi propio medio de subsistencia\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/maria-del-mar-monja-ermitana-casa-busco-mi-propio-medio-subsistencia-1qrt_4477514/",
+        "imagen": "https://images.ecestaticos.com/INUq1i1WT1bagfDvrQlENloHEFY=/0x0:487x421/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffc0%2F415%2F9b6%2Ffc04159b63fee40c2357e20232b27ef3.jpg",
+        "fecha": "2026-12-04T00:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Ezcaray, el pueblo riojano que llaman \"la Toscana española\": palacios del siglo XVIII, una Real Fábrica de Paños de 1752 y una estación de esquí a 17 kilómetros",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-03/el-pueblo-riojano-que-llaman-la-toscana-espanola_4475237/",
         "imagen": "https://images.ecestaticos.com/AfguqEIl5BMODWGnyCiyshgqn60=/0x0:660x488/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F25a%2F4cf%2Fd95%2F25a4cfd95563a73fc7fe44458d68a716.jpg",
@@ -3851,20 +3858,6 @@
         "fuenteTitle": "Vitónica",
         "categorias": [
           "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Iván Terrón, asesor energético: “Puedes ver la televisión durante horas. No consume prácticamente nada”",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-03/asesor-energetico-puedes-ver-television-durante-horas-1qrt_4476599/",
-        "imagen": "https://images.ecestaticos.com/LCgzKclB00KliNqe4hxb23JbxAQ=/0x0:484x370/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff32%2Fb2f%2F5cb%2Ff32b2f5cbcdf47ec3f22d27e96ae9bdc.jpg",
-        "fecha": "2026-12-03T16:00:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
         ],
         "idioma": "es"
       }
@@ -4133,6 +4126,19 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Assassin’s Creed destaca en vídeo el traje de Naoe para Barbara incluido en Rayman Legends Retold",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/assassins-creed-destaca-en-video-el-traje-de-naoe-para-barbara-incluido-en-rayman-legends-retold/",
+        "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f91d.png",
+        "fecha": "2026-12-03T23:50:49.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "XMG Evo: Modelos incorporan hasta 128 GB de memoria RAM",
         "url": "https://www.profesionalreview.com/2026/12/04/xmg-evo-actualizadas-ryzen-ai-9/",
         "imagen": "https://www.profesionalreview.com/wp-content/uploads/2026/12/XMG-Evo_-Portatiles-actualizados-con-Ryzen-AI-9-y-128-GB-RAM-003.jpg",
@@ -4374,18 +4380,6 @@
           "actualidad",
           "tecnologia",
           "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Elon Musk alerta sobre la seguridad del cifrado y Bitcoin acusa el golpe: \"Vuestros BTC están a salvo… por ahora\"",
-        "url": "https://computerhoy.20minutos.es/tecnologia/elon-musk-alerta-sobre-seguridad-cifrado-bitcoin-acusa-golpe-vuestros-btc-estan-salvo-por-ahora_7069348_0.html",
-        "imagen": "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11d482ccc202-74703317.jpeg",
-        "fecha": "2026-12-03T20:46:15.000Z",
-        "fuenteId": "computer-hoy",
-        "fuenteTitle": "Computer Hoy",
-        "categorias": [
-          "tecnologia"
         ],
         "idioma": "es"
       }
