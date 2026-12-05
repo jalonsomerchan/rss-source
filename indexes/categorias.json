@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T00:05:00.291Z",
+  "generado": "2026-12-05T00:07:00.556Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -25,6 +25,32 @@
         "categorias": [
           "internacional",
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Adiós a los “arrumacos” entre Orriols y Vox?",
+        "url": "https://www.lavanguardia.com/politica/20261205/11701295/adios-arrumacos-orriols-vox.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1302694b89f.r_d.1017-908-0.jpeg",
+        "fecha": "2026-12-04T23:05:00.000Z",
+        "fuenteId": "la-vanguardia-politica",
+        "fuenteTitle": "La Vanguardia - Política",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El buque naufragado con 7.000 toneladas de gasóleo llega a Cartagena sin fugas",
+        "url": "https://www.lavanguardia.com/vida/20261205/11701401/buque-naufragado-7-000-toneladas-gasoleo-llega-cartagena-fugas.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b133ea23331f.r_d.818-627-0.jpeg",
+        "fecha": "2026-12-04T23:05:00.000Z",
+        "fuenteId": "la-vanguardia-vida",
+        "fuenteTitle": "La Vanguardia - Vida",
+        "categorias": [
+          "actualidad",
+          "salud"
         ],
         "idioma": "es"
       },
@@ -230,32 +256,6 @@
         "fuenteTitle": "El Mundo - España",
         "categorias": [
           "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
-        "url": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
-        "imagen": "https://images.ecestaticos.com/lCpWOt0A1xLbLpLA4HktE-U38HU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa62%2F228%2F3be%2Fa622283be21af2da32d96f60d9aa29b6.jpg",
-        "fecha": "2026-12-04T21:45:00.000Z",
-        "fuenteId": "el-confidencial-espana",
-        "fuenteTitle": "El Confidencial - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Trump presiona para evitar que Huang pierda el mando en Nvidia",
-        "url": "https://www.lavanguardia.com/economia/20261204/11701397/trump-presiona-evitar-huang-pierda-mando-nvidia.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/04/6b1332ef78f28.jpeg",
-        "fecha": "2026-12-04T21:44:53.000Z",
-        "fuenteId": "la-vanguardia-economia",
-        "fuenteTitle": "La Vanguardia - Economía",
-        "categorias": [
-          "economia",
           "actualidad"
         ],
         "idioma": "es"
@@ -806,6 +806,31 @@
     ],
     "cultura": [
       {
+        "titulo": "Del vivero de Montjuïc a la Meridiana: así se estudia cuáles de los 240.000 árboles de Barcelona aguantan la sequía",
+        "url": "https://www.ecoticias.com/cambio-climatico/barcelona-arboles-sequia-sensores-creaf-arsec-documental-aleman",
+        "imagen": "https://www.ecoticias.com/media/984-hilera-arboles-junto-carriles-avenida-meridiana-barcelona-43.jpg",
+        "fecha": "2026-12-04T23:12:00.000Z",
+        "fuenteId": "ecoticias",
+        "fuenteTitle": "Ecoticias",
+        "categorias": [
+          "medio-ambiente",
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Literatura de hospital",
+        "url": "https://www.lavanguardia.com/cultura/20261205/11701539/literatura-hospital.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+        "fecha": "2026-12-04T23:11:27.000Z",
+        "fuenteId": "la-vanguardia-cultura",
+        "fuenteTitle": "La Vanguardia - Cultura",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "En los murciélagos congelados del Field Museum de Chicago aparecen 16 secuencias de coronavirus de Angola y el Congo",
         "url": "https://www.ecoticias.com/naturaleza/murcielagos-congelados-museo-chicago-coronavirus-cambridge-angola-congo",
         "imagen": "https://www.ecoticias.com/media/977-fachada-columnas-field-museum-historia-natural-chicago-vista-43.jpg",
@@ -1032,33 +1057,81 @@
           "cultura"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "“Sería triste tirar por la borda 28 años de carrera por un plato de lentejas”",
-        "url": "https://www.mondosonoro.com/entrevistas/audience-periferia/",
-        "imagen": "",
-        "fecha": "2026-12-04T18:19:01.000Z",
-        "fuenteId": "mondosonoro",
-        "fuenteTitle": "MondoSonoro",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ethan Iverson & Liceu Big Band, saber a poco (★★★✩✩)",
-        "url": "https://www.lavanguardia.com/cultura/20261204/11701294/ethan-iverson-liceu-big-band-poco.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b13031f4eb65.r_d.1000-1047-0.jpeg",
-        "fecha": "2026-12-04T18:16:12.000Z",
-        "fuenteId": "la-vanguardia-cultura",
-        "fuenteTitle": "La Vanguardia - Cultura",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
       }
     ],
     "deportes": [
+      {
+        "titulo": "El “no nos alcanza” de Messi, en versión Simeone",
+        "url": "https://as.com/opinion/el-no-nos-alcanza-de-messi-en-version-simeone-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/MTHBG3ZBS5J6FKDPJOMPQTMU4M.jpg?auth=c20a5d66702193c17de624b9df218361197b585ae06e0d531026b4341a0ade62",
+        "fecha": "2026-12-04T23:44:17.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Eder Sarabia: \"Lo de Moscardo tiene mala pinta, veremos\"",
+        "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261205/1004259387/eder-sarabia.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b1325b0609c5.jpeg",
+        "fecha": "2026-12-04T23:13:30.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El entrenador trumpista",
+        "url": "https://www.lavanguardia.com/deportes/20261205/11701554/entrenador-trumpista.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+        "fecha": "2026-12-04T23:12:07.000Z",
+        "fuenteId": "la-vanguardia-deportes",
+        "fuenteTitle": "La Vanguardia - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La gallina de los huevos de oro",
+        "url": "https://www.lavanguardia.com/deportes/20261205/11701550/gallina-huevos-oro.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+        "fecha": "2026-12-04T23:11:56.000Z",
+        "fuenteId": "la-vanguardia-deportes",
+        "fuenteTitle": "La Vanguardia - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Quique Sánchez Flores: \"El VAR está justo para que no te adelantes\"",
+        "url": "https://www.mundodeportivo.com/futbol/alaves/20261205/1004259389/quique-sanchez-flores-var-justo-no-te-adelantes.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b1325aa3e7c9.jpeg",
+        "fecha": "2026-12-04T23:11:19.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Claudia Pina: \"Hay que poner siempre el listón muy alto\"",
+        "url": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261205/1004259358/claudia-pina-hay-poner-siempre-liston-alto.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b13474c4ce16.jpeg",
+        "fecha": "2026-12-04T23:09:30.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "España despide el año con una goleada a Venezuela en A Coruña",
         "url": "https://www.lavanguardia.com/deportes/futbol/20261205/11701403/espana-despide-ano-goleada-venezuela-coruna.html",
@@ -1066,6 +1139,30 @@
         "fecha": "2026-12-04T23:05:57.000Z",
         "fuenteId": "la-vanguardia-deportes",
         "fuenteTitle": "La Vanguardia - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jugadores que han defendido la camiseta del Barcelona y el Celta de Vigo",
+        "url": "https://as.com/futbol/fotorrelato/jugadores-que-han-defendido-la-camiseta-del-barcelona-y-el-celta-de-vigo-f202612-f/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/T35CKKLET5AOJFI3POB4SDSW2Y.jpg?auth=ce92ca339e55aa8b8a883c6476a322cd2176be28f6daced33bf26ba6db75ac84",
+        "fecha": "2026-12-04T22:58:01.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los 10 jugadores con más goles en liga antes de los 20 años",
+        "url": "https://as.com/futbol/fotorrelato/los-10-jugadores-con-mas-goles-en-liga-antes-de-los-20-anos-f202612-f/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/QIXQOM4O5RFGVEEX6RFXNWHXU4.jpg?auth=f8a8a0c6ed96d49bbfcb52c33e7461dc664f37b32a78dbf0fcaedf343a9f376a",
+        "fecha": "2026-12-04T22:57:51.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
         "categorias": [
           "deportes"
         ],
@@ -1202,105 +1299,129 @@
           "deportes"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Ferran ha vuelto",
-        "url": "https://as.com/futbol/internacional/ferran-ha-vuelto-f202612-n/",
-        "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261204/1246400_215301_video_1200.mp4",
-        "fecha": "2026-12-04T22:14:17.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El vacile de Cristiano a Nacho por su look según le vio en el túnel: le salió del alma",
-        "url": "https://as.com/futbol/videos/el-vacile-de-cristiano-a-nacho-por-su-look-segun-le-vio-en-el-tunel-le-salio-del-alma-f202612-v/",
-        "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261204/1246365_195540_video_1200.mp4",
-        "fecha": "2026-12-04T22:03:56.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "De vendaval en vendaval",
-        "url": "https://as.com/futbol/femenino/de-vendaval-en-vendaval-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3MEMRAXDZFTTKKOPEWV4QR4OU.jpg?auth=541ce073fc8a8b4a2f74dc3351ea373797803c9ce127c4f2dbebee573e434ca5",
-        "fecha": "2026-12-04T21:55:20.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "1-0: El Bolonia acaba con el invicto del Roma",
-        "url": "https://www.mundodeportivo.com/futbol/serie-a/20261204/1004259337/bolonia-acaba-invicto-roma.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b13367347ada.jpeg",
-        "fecha": "2026-12-04T21:54:09.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "5-2: España despide el año con otra goleada y sigue volando hacia el Mundial",
-        "url": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261204/1004259322/espana-acaba-ano-venezuela-festival-goles.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b132b783db13.jpeg",
-        "fecha": "2026-12-04T21:52:09.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Así queda el cuadro de la Champions de fútbol sala con Barça y ElPozo en cuartos",
-        "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259331/asi-queda-cuadro-champions-futbol-sala-barca-elpozo-cuartos.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b132f3c5376d.jpeg",
-        "fecha": "2026-12-04T21:50:07.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ulreich es el héroe",
-        "url": "https://as.com/futbol/ulreich-es-el-heroe-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/4EZOHI7MM5NJBIKLHJ7PTV2JPA.jpg?auth=6b437b88ad8282b125ad274528ce1721f0a1bdfacb99590ea9fe121c9a8fc2ad",
-        "fecha": "2026-12-04T21:42:57.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "0-2: El PSG cumple con Ferran como protagonista y cada vez es más líder",
-        "url": "https://www.mundodeportivo.com/futbol/ligue-1/20261204/1004259300/cronica-toulouse-psg.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b1320c5283d7.jpeg",
-        "fecha": "2026-12-04T21:38:43.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
       }
     ],
     "economia": [
+      {
+        "titulo": "Starfighters Space nombra a Piercarlo Ciacchi director de operaciones",
+        "url": "https://es.investing.com/news/sec-filings/starfighters-space-nombra-a-piercarlo-ciacchi-director-de-operaciones-93CH-3954418",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T23:39:39.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Rush Street Interactive, Kyle Sauers, vende 276.000 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-rush-street-interactive-kyle-sauers-vende-276000-dolares-en-acciones-93CH-3954417",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-04T23:35:39.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "X-Energy anuncia la dimisión de un consejero y modifica su estructura de acciones autorizadas",
+        "url": "https://es.investing.com/news/sec-filings/xenergy-anuncia-la-dimision-de-un-consejero-y-modifica-su-estructura-de-acciones-autorizadas-93CH-3954416",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-04T23:34:33.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Porch Group Maurice Tulloch vende 2,18 millones de dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-porch-group-maurice-tulloch-vende-218-millones-de-dolares-en-acciones-93CH-3954415",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T23:31:52.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de StubHub vende acciones por 2,19 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-stubhub-vende-acciones-por-219-millones-de-dolares-93CH-3954414",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T23:31:43.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directiva de Ross Stores vende acciones por valor de 733.710 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directiva-de-ross-stores-vende-acciones-por-valor-de-733710-dolares-93CH-3954413",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-04T23:31:34.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Porch Group, Shawn Tabak, vende 85.624 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-porch-group-shawn-tabak-vende-85624-dolares-en-acciones-93CH-3954412",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-04T23:31:33.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La FTC aprueba la terminación anticipada del período de espera para la fusión de ADT con Abode Parent",
+        "url": "https://es.investing.com/news/sec-filings/la-ftc-aprueba-la-terminacion-anticipada-del-periodo-de-espera-para-la-fusion-de-adt-con-abode-parent-93CH-3954411",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-04T23:31:17.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Bristol Myers Squibb nombra a Cristian Massacesi vicepresidente de I+D",
+        "url": "https://es.investing.com/news/sec-filings/bristol-myers-squibb-nombra-a-cristian-massacesi-vicepresidente-de-id-93CH-3954409",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEE6P1NM_M.jpg",
+        "fecha": "2026-12-04T23:27:27.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Caza estadounidense F-16 se estrella cerca del Estrecho de Ormuz",
+        "url": "https://es.investing.com/news/economy-news/caza-estadounidense-f16-se-estrella-cerca-del-estrecho-de-ormuz-3954410",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB3K0UT_M.jpg",
+        "fecha": "2026-12-04T23:26:11.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "La amenaza cuántica pone en jaque al Bitcoin, rey de las criptomonedas",
         "url": "https://www.expansion.com/mercados/2026/12/05/amenaza-cuantica-pone-jaque-bitcoin-rey-criptomonedas.html",
@@ -1421,129 +1542,21 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El copresidente de Carlyle Group vende 1,03 millones de dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-copresidente-de-carlyle-group-vende-103-millones-de-dolares-en-acciones-93CH-3954389",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-04T22:46:33.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director de Six Flags, Rehan Jaffer, compra 1,84 millones de dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-six-flags-rehan-jaffer-compra-184-millones-de-dolares-en-acciones-93CH-3954388",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
-        "fecha": "2026-12-04T22:46:31.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director ejecutivo de CoastalSouth Bancshares vende 167.000 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-coastalsouth-bancshares-vende-167000-dolares-en-acciones-93CH-3954387",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-04T22:46:19.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Charles River Laboratories enmienda su acuerdo de crédito y aumenta sus compromisos rotativos",
-        "url": "https://es.investing.com/news/sec-filings/charles-river-laboratories-enmienda-su-acuerdo-de-credito-y-aumenta-sus-compromisos-rotativos-93CH-3954386",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-        "fecha": "2026-12-04T22:45:46.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fitch confirma la calificación ’BB’ de Costa de Marfil con perspectiva estable",
-        "url": "https://es.investing.com/news/world-news/fitch-confirma-la-calificacion-bb-de-costa-de-marfil-con-perspectiva-estable-3954382",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB0508S_M.jpg",
-        "fecha": "2026-12-04T22:38:54.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Innventure será excluida de Nasdaq tras presentar quiebra bajo el Capítulo 11",
-        "url": "https://es.investing.com/news/sec-filings/innventure-sera-excluida-de-nasdaq-tras-presentar-quiebra-bajo-el-capitulo-11-93CH-3954380",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-04T22:37:51.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fitch confirma la calificación ’BBB-’ de Azerbaiyán con perspectiva estable",
-        "url": "https://es.investing.com/news/world-news/fitch-confirma-la-calificacion-bbb-de-azerbaiyan-con-perspectiva-estable-3954379",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg",
-        "fecha": "2026-12-04T22:36:24.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fitch confirma la calificación ’AA’ de Austria con perspectiva estable",
-        "url": "https://es.investing.com/news/world-news/fitch-confirma-la-calificacion-aa-de-austria-con-perspectiva-estable-3954377",
-        "imagen": "https://content-media.investing.com/news/LYNXMPED780LT_M.jpg",
-        "fecha": "2026-12-04T22:33:02.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Restaurant Brands vende acciones por 5,86 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-restaurant-brands-vende-acciones-por-586-millones-de-dolares-93CH-3954376",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-04T22:32:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "IGC Pharma obtiene 749.500 dólares en nueva financiación mediante pagarés",
-        "url": "https://es.investing.com/news/sec-filings/igc-pharma-obtiene-749500-dolares-en-nueva-financiacion-mediante-pagares-93CH-3954375",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-        "fecha": "2026-12-04T22:31:52.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Cuando reír no es fácil",
+        "url": "https://www.lavanguardia.com/television/20261205/11701526/reir-facil.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+        "fecha": "2026-12-04T23:09:43.000Z",
+        "fuenteId": "lavanguardia-television",
+        "fuenteTitle": "La Vanguardia - Televisión",
+        "categorias": [
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Tomoya Asano explica el origen de HD-2D y adelanta cómo afrontará Square Enix el futuro de Octopath, Bravely y Triangle Strategy",
         "url": "https://www.nintenderos.com/2026/12/tomoya-asano-explica-el-origen-de-hd-2d-y-adelanta-como-afrontara-square-enix-el-futuro-de-octopath-bravely-y-triangle-strategy/",
@@ -1785,18 +1798,6 @@
         "fuenteTitle": "HuffPost España",
         "categorias": [
           "actualidad",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Diego Martín ensalza el legado de 'Aquí no hay quien viva' 20 años después y la unión con sus compañeros: \"No se irá\"",
-        "url": "https://www.eldiario.es/vertele/noticias/diego-martin-ensalza-legado-aqui-no-hay-quien-viva-20-anos-despues-union-companeros_1_13718387.html",
-        "imagen": "https://static.eldiario.es/clip/ff416f69-1e46-4b63-ac30-2d3b4fdaa7bc_16-9-discover-aspect-ratio_default_0.jpg",
-        "fecha": "2026-12-04T19:22:10.000Z",
-        "fuenteId": "vertele",
-        "fuenteTitle": "Vertele",
-        "categorias": [
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2330,6 +2331,19 @@
     ],
     "internacional": [
       {
+        "titulo": "Claves del caso de Nidal Hasan, el exmilitar de EE. UU. que será fusilado este 5 de diciembre",
+        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-claves-del-caso-de-nidal-hasan-el-exmilitar-de-ee-uu-que-ser%C3%A1-fusilado-este-5-de-diciembre",
+        "imagen": "https://s.france24.com/media/display/5e0483ba-c15a-11f1-865c-b942c38e4bd7/w:1024/p:16x9/526622e0580a6bd24397a4a3db4e6408b2df0f6a.jpg",
+        "fecha": "2026-12-04T23:31:23.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El papel de Franco en la primera gran brecha criptográfica",
         "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261205/11701398/papel-franco-primera-gran-brecha-criptografica.html",
         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2018/11/20/5fa446958c83c.jpeg",
@@ -2349,6 +2363,19 @@
         "fecha": "2026-12-04T23:02:06.000Z",
         "fuenteId": "el-mundo-internacional",
         "fuenteTitle": "El Mundo - Internacional",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Del fútbol a las crisis: el cubrimiento de France 24 en Argentina",
+        "url": "https://www.france24.com/es/video/20261204-del-f%C3%BAtbol-a-las-crisis-el-cubrimiento-de-france-24-en-argentina",
+        "imagen": "https://s.france24.com/media/display/7ba2bbee-f030-11f1-bab8-3d6b480227b1/w:1024/p:16x9/ARGENTIA.png",
+        "fecha": "2026-12-04T22:37:39.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
         "categorias": [
           "internacional",
           "politica"
@@ -2555,32 +2582,6 @@
         "url": "https://www.lavanguardia.com/internacional/20261204/11701332/juez-permite-centro-kennedy-cierre-dos-anos-polemica-reforma-trump.html",
         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/06/13/6a2cddd1c970b.jpeg",
         "fecha": "2026-12-04T19:22:35.000Z",
-        "fuenteId": "la-vanguardia-internacional",
-        "fuenteTitle": "La Vanguardia - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Christine Lagarde es elegida presidenta del Foro Económico Mundial",
-        "url": "https://www.dw.com/es/christine-lagarde-es-elegida-presidenta-del-foro-económico-mundial/a-80146711?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-04T19:12:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cuarenta países acuerdan aumentar la presión sobre la ‘flota fantasma’ rusa",
-        "url": "https://www.lavanguardia.com/internacional/20261204/11701311/cuarenta-paises-acuerdan-aumentar-presion-sobre-flota-fantasma-rusa.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b130a794cdf5.r_d.796-251-0.jpeg",
-        "fecha": "2026-12-04T19:03:15.000Z",
         "fuenteId": "la-vanguardia-internacional",
         "fuenteTitle": "La Vanguardia - Internacional",
         "categorias": [
@@ -2834,6 +2835,19 @@
     ],
     "medio-ambiente": [
       {
+        "titulo": "Del vivero de Montjuïc a la Meridiana: así se estudia cuáles de los 240.000 árboles de Barcelona aguantan la sequía",
+        "url": "https://www.ecoticias.com/cambio-climatico/barcelona-arboles-sequia-sensores-creaf-arsec-documental-aleman",
+        "imagen": "https://www.ecoticias.com/media/984-hilera-arboles-junto-carriles-avenida-meridiana-barcelona-43.jpg",
+        "fecha": "2026-12-04T23:12:00.000Z",
+        "fuenteId": "ecoticias",
+        "fuenteTitle": "Ecoticias",
+        "categorias": [
+          "medio-ambiente",
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "En los murciélagos congelados del Field Museum de Chicago aparecen 16 secuencias de coronavirus de Angola y el Congo",
         "url": "https://www.ecoticias.com/naturaleza/murcielagos-congelados-museo-chicago-coronavirus-cambridge-angola-congo",
         "imagen": "https://www.ecoticias.com/media/977-fachada-columnas-field-museum-historia-natural-chicago-vista-43.jpg",
@@ -3073,18 +3087,6 @@
           "medio-ambiente"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Circularidad en la empresa: primeros pasos para planear 2027",
-        "url": "https://www.ambientum.com/ambientum/economia-circular/economia-circular-pymes-mexico.asp",
-        "imagen": "",
-        "fecha": "2026-12-04T13:28:51.000Z",
-        "fuenteId": "ambientum",
-        "fuenteTitle": "Ambientum",
-        "categorias": [
-          "medio-ambiente"
-        ],
-        "idioma": "es"
       }
     ],
     "moda": [
@@ -3116,6 +3118,18 @@
       {
         "titulo": "Paula Echevarría tiene la combinación boho que nos hace olvidarnos de los vaqueros este invierno (y la hemos fichado en Slowlove)",
         "url": "https://www.elle.com/es/star-style/el-estilo-de/a74615810/paula-echevarria-formula-boho-invierno-vestido-camisero-largo-botas-ante/",
+        "imagen": "https://hips.hearstapps.com/hmg-prod/images/b59e0acb-eae7-476d-b8ec-becbfedea3da.jpg",
+        "fecha": "2026-12-04T21:46:00.000Z",
+        "fuenteId": "elle-espana",
+        "fuenteTitle": "Elle España",
+        "categorias": [
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Paula Echevarría recupera el estilo boho en invierno con vestido largo estampado y botas de ante",
+        "url": "https://www.elle.com/es/star-style/el-estilo-de/a74615810/paula-echevarria-vestido-camisero-largo-botas-ante/",
         "imagen": "https://hips.hearstapps.com/hmg-prod/images/b59e0acb-eae7-476d-b8ec-becbfedea3da.jpg",
         "fecha": "2026-12-04T21:46:00.000Z",
         "fuenteId": "elle-espana",
@@ -3327,22 +3341,35 @@
           "moda"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Dos veterinarias explican el tierno motivo por el que los golden retriever te reciben siempre con un juguete en la boca: \"Puede ser una forma de canalizar la alegría\"",
-        "url": "https://www.hola.com/estar-bien/20261204938990/razon-golden-retriever-juguete-en-la-boca-cuando-llegas-a-casa-alegria/",
-        "imagen": "https://www.hola.com/horizon/landscape/d86990e9855f-gettyimages-2274596883.jpg",
-        "fecha": "2026-12-04T19:01:00.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
       }
     ],
     "politica": [
+      {
+        "titulo": "Claves del caso de Nidal Hasan, el exmilitar de EE. UU. que será fusilado este 5 de diciembre",
+        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-claves-del-caso-de-nidal-hasan-el-exmilitar-de-ee-uu-que-ser%C3%A1-fusilado-este-5-de-diciembre",
+        "imagen": "https://s.france24.com/media/display/5e0483ba-c15a-11f1-865c-b942c38e4bd7/w:1024/p:16x9/526622e0580a6bd24397a4a3db4e6408b2df0f6a.jpg",
+        "fecha": "2026-12-04T23:31:23.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Adiós a los “arrumacos” entre Orriols y Vox?",
+        "url": "https://www.lavanguardia.com/politica/20261205/11701295/adios-arrumacos-orriols-vox.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1302694b89f.r_d.1017-908-0.jpeg",
+        "fecha": "2026-12-04T23:05:00.000Z",
+        "fuenteId": "la-vanguardia-politica",
+        "fuenteTitle": "La Vanguardia - Política",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El Golfo, metáfora de los tiempos",
         "url": "https://www.elmundo.es/internacional/2026/12/05/6b12c15221efa072538b4587.html",
@@ -3378,6 +3405,19 @@
         "fuenteTitle": "The Objective",
         "categorias": [
           "actualidad",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Del fútbol a las crisis: el cubrimiento de France 24 en Argentina",
+        "url": "https://www.france24.com/es/video/20261204-del-f%C3%BAtbol-a-las-crisis-el-cubrimiento-de-france-24-en-argentina",
+        "imagen": "https://s.france24.com/media/display/7ba2bbee-f030-11f1-bab8-3d6b480227b1/w:1024/p:16x9/ARGENTIA.png",
+        "fecha": "2026-12-04T22:37:39.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
           "politica"
         ],
         "idioma": "es"
@@ -3563,48 +3603,22 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El PSOE arrebata un escaño al BNG en La Coruña gracias al voto CERA",
-        "url": "https://theobjective.com/espana/politica/2026-12-04/psoe-arrebata-bng-escano-coruna/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/plugins/electoral-panel/assets/img/theobjective.png",
-        "fecha": "2026-12-04T21:31:45.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El contralmirante Manuel Alvargonzález asume el mando de la ‘operación Atalanta’ de la UE",
-        "url": "https://theobjective.com/espana/2026-12-04/manuel-alvargonzalez-mando-operacion-atalanta-ue/",
-        "imagen": "https://theobjective.com/wp-content/uploads/2026/12/armada-ue.jpg",
-        "fecha": "2026-12-04T21:29:04.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El PP registra de nuevo su queja a la Junta Electoral de Melilla por «anomalías» el 29-N",
-        "url": "https://theobjective.com/espana/politica/2026-12-04/pp-registra-nuevo-intento-queja-junta-electoral-melilla-anomalias/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/urnas-electorales-de-europa-press-sin-469x317.jpg",
-        "fecha": "2026-12-04T21:23:27.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "El buque naufragado con 7.000 toneladas de gasóleo llega a Cartagena sin fugas",
+        "url": "https://www.lavanguardia.com/vida/20261205/11701401/buque-naufragado-7-000-toneladas-gasoleo-llega-cartagena-fugas.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b133ea23331f.r_d.818-627-0.jpeg",
+        "fecha": "2026-12-04T23:05:00.000Z",
+        "fuenteId": "la-vanguardia-vida",
+        "fuenteTitle": "La Vanguardia - Vida",
+        "categorias": [
+          "actualidad",
+          "salud"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Zora Neale Hurston, escritora: “Hay años que hacen preguntas y hay años que dan respuestas”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/zora-neale-hurston-escritora_4469894/",
@@ -3850,20 +3864,6 @@
         "fuenteTitle": "Bebés y más",
         "categorias": [
           "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El voluntariado corporativo refuerza el sentido de pertenencia de más del 40% de los empleados",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/voluntariado-corporativo-refuerza-pertenencia-empresa-1hms-1svm_4479016/",
-        "imagen": "https://images.ecestaticos.com/AN4qrp2tR9pGQl28_6K1o3SjQ_Q=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F702%2F50a%2Ffc2%2F70250afc2ff1ca09f0b1854b4c25e3b4.jpg",
-        "fecha": "2026-12-04T13:44:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
         ],
         "idioma": "es"
       }
