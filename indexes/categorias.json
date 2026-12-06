@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T01:42:06.744Z",
+  "generado": "2026-12-06T02:01:34.728Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -10,6 +10,30 @@
         "fecha": "2206-11-26T21:13:00.000Z",
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "De profesión, funcionario: los puestos más demandados en España",
+        "url": "https://www.abc.es/economia/cuentas-corrientes/profesion-funcionario-plazas-disparan-age-renueva-puestos-20261205013637-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/04/1200x840.jpg",
+        "fecha": "2026-12-06T01:17:34.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El erial",
+        "url": "https://www.abc.es/opinion/angel-exposito-erial-20261205184618-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/05/DAMBin%20-%202026-12-05T173618.409-RNhXGVDX786wvUbrufh49HL-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-06T01:10:36.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
         "categorias": [
           "actualidad"
         ],
@@ -217,30 +241,6 @@
         "fuenteTitle": "ABC - España",
         "categorias": [
           "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Jon Echeverría, acosado en su tierra y protegido en la Carlos III: «Ya no matan, pero la violencia sigue»",
-        "url": "https://www.abc.es/espana/jon-echeverria-vuelve-clase-convertido-heroe-pais-20261206011803-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/06/1521218699-U201161302300WqC-RCl2WVhCRMXFp6N1ZP8wjcI-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-06T00:19:28.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una nueva legislatura: es tiempo de cumplir con la Policía Nacional",
-        "url": "https://www.abc.es/espana/carlos-prieto-conesa-nueva-legislatura-tiempo-cumplir-policia-nacional-20261206011621-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/07/WhatsApp%20Image%202026-12-04%20at%2010.02.46%20(1)-RDRFi5T0IpeUoOyMBPRNVcI-1200x840@diario_abc.jpeg",
-        "fecha": "2026-12-06T00:19:14.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
           "actualidad"
         ],
         "idioma": "es"
@@ -525,6 +525,33 @@
     ],
     "corazon": [
       {
+        "titulo": "Christopher Kerr, médico pionero en cuidados paliativos: \"Perdimos el rumbo con la muerte. Antes ocurría en comunidad, ahora se ha institucionalizado\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-06/1qrt-perdimos-el-rumbo-con-la-muerte-antes-ocurria-en-comunidad_4476669/",
+        "imagen": "https://images.ecestaticos.com/tSxiRJabTVFXzkIo-qllXMmCsGA=/0x0:1585x892/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8d7%2F58e%2F2b7%2F8d758e2b7f7531c487fee607dd8d599e.jpg",
+        "fecha": "2026-12-06T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Horóscopo de hoy, domingo 6 de diciembre: \"Entre el brillo, el ajetreo y las exigencias, diciembre podría ser el comienzo de algo extraordinario\"",
+        "url": "https://www.hola.com/horoscopo/20261206936833/horoscopo-de-hoy-domingo-6-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/3d687e6fbf39-jorge1.jpg",
+        "fecha": "2026-12-06T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Los 100 días más difíciles de Haakon VIII: \"Está haciendo su labor de rey sin que los escándalos parezcan afectarle\"",
         "url": "https://www.elespanol.com/corazon/casas-reales/20261206/dias-dificiles-haakon-viii-haciendo-labor-rey-sin-escandalos-parezcan-afectarle/1003744483913_0.html",
         "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11418257.jpg?p=c:594:334:nowe:0:36/w:1706/h:960&h=IjnsJqzo",
@@ -752,32 +779,6 @@
         "url": "https://www.cotilleo.es/2026/12/05/nicole-kidman-granja-alpacas-538819/",
         "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/nicole-kidman-granja-alpacas-portada-scaled.webp",
         "fecha": "2026-12-05T19:14:51.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Blanca Romero vuelve a ‘De Viernes’ y estalla contra las que la critican: «¡Brujas! Envidiosas»",
-        "url": "https://www.cotilleo.es/2026/12/05/blanca-romero-de-viernes-brujas-538839/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Blanca-Romero.webp",
-        "fecha": "2026-12-05T19:09:51.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La Infanta Elena, espontánea en la hípica de Madrid junto a Luis Astolfi tras su diagnóstico de ELA",
-        "url": "https://www.cotilleo.es/2026/12/05/infanta-elena-hipica-madrid-horse-week-538840/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2022/06/DL_u512278_024.jpg",
-        "fecha": "2026-12-05T19:04:51.000Z",
         "fuenteId": "cotilleo",
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
@@ -1039,6 +1040,126 @@
     ],
     "deportes": [
       {
+        "titulo": "Bellingham vuelve a ser el centro de todo",
+        "url": "https://as.com/futbol/bellingham-vuelve-a-ser-el-centro-de-todo-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DIHWRTPKVGJTPL5JHBR4JNSO4.JPG?auth=e3c25a0cd86d7d0ff4176786c363a2f6ca2a6508669e1acdefa54cce0871b3fd",
+        "fecha": "2026-12-06T01:24:17.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El arquitecto de M.O.D.A.",
+        "url": "https://as.com/futbol/el-arquitecto-de-moda-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/F6KYDG5TKBBX5OPS4USQE7J6VI.jpeg?auth=b1821ba593c2d10520832c673000ea7c14ff5742830f8e9f5160c82916fdcb70",
+        "fecha": "2026-12-06T01:22:35.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Canales: “No busco acercarme al Peio del Racing, quiero crear el Peio del Athletic”",
+        "url": "https://as.com/futbol/primera/canales-no-busco-acercarme-al-peio-del-racing-quiero-crear-el-peio-del-athletic-f202612-n/",
+        "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261204/1246245_160534_video_1200.mp4",
+        "fecha": "2026-12-06T01:21:37.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Domingos Duarte, el valor de los que ya no están",
+        "url": "https://as.com/futbol/primera/domingos-duarte-el-valor-de-los-que-ya-no-estan-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/QTMN6OKL2BO6ZOXVBTJMA46CWE.jpg?auth=944568a65de7ffb08df7edb29b8d04575e47a3e72d18da5e06756e9fbd74b447",
+        "fecha": "2026-12-06T01:19:31.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El algoritmo contra los millones: dos revoluciones extranjeras se citan en Castalia",
+        "url": "https://as.com/futbol/segunda/el-algoritmo-contra-los-millones-dos-revoluciones-extranjeras-se-citan-en-castalia-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/473HJCIA4XP2NZZWRS3PLP33MA.jpg?auth=60cc51127c7a6a5582f20446f1b062cfca4ad4cb1aa5e8c1dda3fb7797de5073",
+        "fecha": "2026-12-06T01:17:51.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El eterno legado de Jesús de Miguel",
+        "url": "https://as.com/futbol/el-eterno-legado-de-jesus-de-miguel-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/YW4NLBHFKZOFXO4ECRGPGZXUI4.jpg?auth=79d9fe9f83ffe1f8305a1d86bb53719166c15ab50249b9ab7ec926c67645498a",
+        "fecha": "2026-12-06T01:16:57.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Cómo funciona el sorteo de la fase de clasificación de la Eurocopa 2028: condicionantes, normas y qué equipos participan",
+        "url": "https://as.com/futbol/internacional/como-funciona-el-sorteo-de-la-fase-de-clasificacion-de-la-eurocopa-2028-condicionantes-normas-y-que-equipos-participan-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/G6YCXJJLDFCKBAGJFHQ4HOVIC4.jpg?auth=68f2698ebe39ab7c7e28dbfc5810d7a1110687413a75b71f0343e0865bb71203",
+        "fecha": "2026-12-06T01:14:28.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ïu Martínez, el socio tapado de Tunkara",
+        "url": "https://as.com/futbol/seleccion/iu-martinez-el-socio-tapado-de-tunkara-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/BUZWEBLPZ5DAZFZVDOE5TSY2PA.png?auth=e08c80b4f5bce6a3aaec1ba2c7f74826733f29a9d70dbffaecf6bffefb08d768",
+        "fecha": "2026-12-06T01:11:13.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Fran Anera y el nuevo Real Jaén: “Solamente creo en las personas”",
+        "url": "https://as.com/futbol/primera-rfef/fran-anera-y-el-nuevo-real-jaen-solamente-creo-en-las-personas-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/NDAZH7GAJZJRDCG7F5XTKAH4R4.jpg?auth=b277d0a538f29303c93df52b731398603cdfeeac2da620f8a1d907c699f3818a",
+        "fecha": "2026-12-06T01:09:50.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Pogacar: el llanero solitario",
+        "url": "https://as.com/ciclismo/pogacar-el-llanero-solitario-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/JRUJUZBNNNNJPIAIQGWVZGHT3U.jpg?auth=4ee1080c08c6d61942022d2cd6f9c02b807600785dab8a4313bd86572b821501",
+        "fecha": "2026-12-06T01:07:17.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El azar también tiene reglas",
         "url": "https://as.com/opinion/el-azar-tambien-tiene-reglas-f202612-n/",
         "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZUGGABFKNJ5DKAL4SQJD42YJY.jpg?auth=be0a37d72ee6c1b0a14c0135054c50653d5ec03df9057f25b6ffc9efe6685914",
@@ -1153,126 +1274,6 @@
         "fecha": "2026-12-05T23:36:10.000Z",
         "fuenteId": "abc-deportes",
         "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una leyenda de la UFC justifica que Gaethje no acepte la pelea con Topuria: «Ilia podría vencerlo las próximas nueve veces»",
-        "url": "https://www.abc.es/deportes/mma/leyenda-ufc-justifica-gaethje-acepte-pelea-topuria-20261203003551-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/03/PORTADA%20NOTICIAS-RPsixuv0P7oDDOhwO2inKvM-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-05T23:35:52.000Z",
-        "fuenteId": "abc-deportes",
-        "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Terzic elogia a Mou mientras busca recuperar la regularidad del Athletic",
-        "url": "https://www.abc.es/deportes/futbol/athletic-terzic-busca-regularidad-ante-verdugo-champions-20261206003537-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/06/1521031405-RRwBRhEG4pf6qyqR4mnHbpO-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-05T23:35:38.000Z",
-        "fuenteId": "abc-deportes",
-        "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Miguel Ríos: «Veía a Mourinho como un ser tóxico, pero el equipo está funcionando»",
-        "url": "https://www.abc.es/deportes/miguel-rios-veia-mourinho-toxico-equipo-funcionando-20261206003506-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/06/rios-RrVY0ZJu3IzrG3tywdu7UsL-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-05T23:35:07.000Z",
-        "fuenteId": "abc-deportes",
-        "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Gavi-Adeyemi, reivindicación a toda pastilla",
-        "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259737/gavi-adeyemi-reivindicacion-toda-pastilla.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b14989e36de9.jpeg",
-        "fecha": "2026-12-05T23:29:36.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Marc Márquez, gran protagonista de la gala de premios FIM 2026 en Málaga",
-        "url": "https://www.mundodeportivo.com/motor/motogp/20261206/1004259738/marc-marquez-gran-protagonista-gala-premios-fim-2026-malaga.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b149d90df715.jpeg",
-        "fecha": "2026-12-05T23:28:56.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Rodri libera y Gavi impacta",
-        "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259735/rodri-libera-gavi-impacta.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/images/default.jpg",
-        "fecha": "2026-12-05T23:23:01.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Insaciable Flick: “Queremos más”",
-        "url": "https://as.com/futbol/primera/insaciable-flick-queremos-mas-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/A36WQMSVWZKZNAM2SAUYL3KYIM.jpg?auth=d8c1cfa9c3b93c56e4dc13f0506ab9bb7672bd007c5858c85bf05b0b1937275c",
-        "fecha": "2026-12-05T23:20:05.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los ‘indomables’ del fútbol",
-        "url": "https://as.com/futbol/fotorrelato/los-indomables-del-futbol-f202612-f/",
-        "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/GTJM5DZYPJKSBGSBFTFLKBZPFE.jpg",
-        "fecha": "2026-12-05T23:18:12.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "\"Marcamos tantos goles porque tenemos hambre de goles\"",
-        "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259615/marcamos-tantos-goles-hambre-goles.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b149c65a38fd.jpeg",
-        "fecha": "2026-12-05T23:07:08.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Flick: “Desde mi primer día en el Barça vi que Raphinha era un jugador especial”",
-        "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11701891/flick-mi-primer-dia-barca-vi-raphinha-jugador-especial.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b14926f3eb01.jpeg",
-        "fecha": "2026-12-05T23:02:17.000Z",
-        "fuenteId": "la-vanguardia-deportes",
-        "fuenteTitle": "La Vanguardia - Deportes",
         "categorias": [
           "deportes"
         ],
@@ -2036,6 +2037,20 @@
     ],
     "hogar": [
       {
+        "titulo": "Christopher Kerr, médico pionero en cuidados paliativos: \"Perdimos el rumbo con la muerte. Antes ocurría en comunidad, ahora se ha institucionalizado\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-06/1qrt-perdimos-el-rumbo-con-la-muerte-antes-ocurria-en-comunidad_4476669/",
+        "imagen": "https://images.ecestaticos.com/tSxiRJabTVFXzkIo-qllXMmCsGA=/0x0:1585x892/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8d7%2F58e%2F2b7%2F8d758e2b7f7531c487fee607dd8d599e.jpg",
+        "fecha": "2026-12-06T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "James Lawrence, experto de la Royal Horticultural Society: “Mi planta de interior favorita para el invierno es el cactus de Navidad por su abundancia de flores y porque es muy fácil de reproducir”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-05/james-lawrence-experto-de-la-royal-horticultural-society_4470088/",
         "imagen": "https://images.ecestaticos.com/p4cDPQrHWvvtA4hWP_IEqwLMYnk=/0x0:1599x1030/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5f2%2F539%2Fe0d%2F5f2539e0dcd3a537e373d40c847c57b3.jpg",
@@ -2291,22 +2306,35 @@
           "corazon"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Veinte juegos de mesa para olvidarnos del móvil durante las sobremesas de Navidad",
-        "url": "https://www.compradiccion.com/juguetes/veinte-juegos-mesa-para-olvidarnos-movil-durante-sobremesas-navidad",
-        "imagen": "https://i.blogs.es/eb30ae/b0gxb97jzl.pt02/1024_2000.jpeg",
-        "fecha": "2026-12-05T08:00:29.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "De la ira a la redención: Manchester United vuelve a ganar tras la protesta de sus aficionados",
+        "url": "https://www.france24.com/es/deportes/20261206-deportes-manchester-united-inglaterra-premier",
+        "imagen": "https://s.france24.com/media/display/dde627f4-f112-11f1-914e-39135063a4e7/w:1024/p:16x9/AP26339545210790.jpg",
+        "fecha": "2026-12-06T01:31:34.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
+        "url": "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
+        "imagen": "https://s.france24.com/media/display/eb7ae728-f10e-11f1-98a2-39135063a4e7/w:1024/p:16x9/ES-20261205-180839-181025-CS.jpg",
+        "fecha": "2026-12-06T01:26:19.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Guatemala: ¿por qué la embajada de Estado Unidos advierte sobre posibles ataques de la MS-13?",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
@@ -2535,32 +2563,6 @@
         "fecha": "2026-12-05T19:08:24.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las dudas persisten sobre la misión de El Salvador en Haití: ¿golpe de imagen de Bukele o progreso real?",
-        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-las-dudas-persisten-sobre-la-misi%C3%B3n-de-el-salvador-en-hait%C3%AD-golpe-de-imagen-de-bukele-o-progreso-real",
-        "imagen": "https://s.france24.com/media/display/262caa6c-ef22-11f1-9a99-3d6b480227b1/w:1024/p:16x9/AP26331702501659.jpg",
-        "fecha": "2026-12-05T18:57:20.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un grupo insurgente baluchí mata a ocho personas y toma decenas de rehenes en una mina en Pakistán",
-        "url": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/FRPLNF47T5KXHGX3F4JV6DQAHU.jpg?auth=6d475695853c971d1309988cde1c4779297985ce61728edd0151db9a477653b0",
-        "fecha": "2026-12-05T18:46:42.000Z",
-        "fuenteId": "el-pais-internacional",
-        "fuenteTitle": "El País - Internacional",
         "categorias": [
           "internacional",
           "politica"
@@ -3072,6 +3074,19 @@
     ],
     "moda": [
       {
+        "titulo": "Horóscopo de hoy, domingo 6 de diciembre: \"Entre el brillo, el ajetreo y las exigencias, diciembre podría ser el comienzo de algo extraordinario\"",
+        "url": "https://www.hola.com/horoscopo/20261206936833/horoscopo-de-hoy-domingo-6-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/3d687e6fbf39-jorge1.jpg",
+        "fecha": "2026-12-06T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "María Pedraza y el tierno detalle de su novio Jason Fernández que demuestra lo unido que está a su familia",
         "url": "https://www.hola.com/actualidad/20261205939276/maria-pedraza-tierno-detalle-novio-jason-fernandez-unido-familia/",
         "imagen": "https://www.hola.com/horizon/landscape/328cfaf41214-dlu556646018.jpg",
@@ -3309,21 +3324,35 @@
           "moda"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Los expertos coinciden: \"El aceite de oliva aplicado antes del champú ayuda a mejorar el crecimiento del pelo y combate la caída\"",
-        "url": "https://www.trendencias.com/belleza/expertos-coinciden-aceite-oliva-aplicado-antes-champu-ayuda-a-mejorar-crecimiento-pelo-combate-caida",
-        "imagen": "https://i.blogs.es/0748c9/untitled-design-74-/1024_2000.jpeg",
-        "fecha": "2026-12-05T17:00:27.000Z",
-        "fuenteId": "trendencias",
-        "fuenteTitle": "Trendencias",
-        "categorias": [
-          "moda"
-        ],
-        "idioma": "es"
       }
     ],
     "politica": [
+      {
+        "titulo": "De la ira a la redención: Manchester United vuelve a ganar tras la protesta de sus aficionados",
+        "url": "https://www.france24.com/es/deportes/20261206-deportes-manchester-united-inglaterra-premier",
+        "imagen": "https://s.france24.com/media/display/dde627f4-f112-11f1-914e-39135063a4e7/w:1024/p:16x9/AP26339545210790.jpg",
+        "fecha": "2026-12-06T01:31:34.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
+        "url": "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
+        "imagen": "https://s.france24.com/media/display/eb7ae728-f10e-11f1-98a2-39135063a4e7/w:1024/p:16x9/ES-20261205-180839-181025-CS.jpg",
+        "fecha": "2026-12-06T01:26:19.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Guatemala: ¿por qué la embajada de Estado Unidos advierte sobre posibles ataques de la MS-13?",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
@@ -3557,35 +3586,23 @@
           "politica"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El Barça golea al Celta con doblete de Raphinha y mete más presión al Real Madrid y Atlético",
-        "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-05/barca-golea-celta-presion-real-madrid-atletico/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/copia-de-copia-de-copia-de-copia-de-imagen-redes-2-469x317.jpg",
-        "fecha": "2026-12-05T22:13:12.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Med Emre será acercado al muelle para garantizar la descarga de combustible",
-        "url": "https://theobjective.com/espana/2026-12-05/med-emre-muelle-descarga-combustible/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/buque-cartagena-469x317.png",
-        "fecha": "2026-12-05T21:56:50.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Christopher Kerr, médico pionero en cuidados paliativos: \"Perdimos el rumbo con la muerte. Antes ocurría en comunidad, ahora se ha institucionalizado\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-06/1qrt-perdimos-el-rumbo-con-la-muerte-antes-ocurria-en-comunidad_4476669/",
+        "imagen": "https://images.ecestaticos.com/tSxiRJabTVFXzkIo-qllXMmCsGA=/0x0:1585x892/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8d7%2F58e%2F2b7%2F8d758e2b7f7531c487fee607dd8d599e.jpg",
+        "fecha": "2026-12-06T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Operarse de los párpados caídos o de las bolsas bajo los ojos: en qué consiste la blefaroplastia y a qué edad se recomienda",
         "url": "https://cuidateplus.marca.com/belleza-y-piel/cuidados-faciales/2026/12/06/operarse-parpados-caidos-o-bolsas-ojos-consiste-blefaroplastia-edad-recomienda-185939.html",
@@ -3830,19 +3847,6 @@
           "salud",
           "hogar",
           "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Lara Ferreiro, psicóloga: \"El gran peligro de Abascal si llega a vicepresidente con 5 hijos es ser un padre emocionalmente ausente\"",
-        "url": "https://www.elespanol.com/ciencia/20261205/lara-ferreiro-psicologa-gran-peligro-abascal-llega-vicepresidente-hijos-padre-emocionalmente-ausente/1003744482627_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414390.jpg?p=c:1727:975:nowe:115:70/w:1706/h:960&h=cxgIKEZG",
-        "fecha": "2026-12-05T13:29:42.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
         ],
         "idioma": "es"
       }
