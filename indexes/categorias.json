@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T01:07:02.835Z",
+  "generado": "2026-12-09T01:27:53.920Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,20 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+        "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/WRZGJADVS5CKLD77RJOSGBHOLI.jpeg?auth=dd7525afc980c0763d58fed06feaeab72f59912cd32fae7e9d4690432f74bd1f",
+        "fecha": "2026-12-09T00:48:03.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
         ],
         "idioma": "es"
       },
@@ -233,22 +247,23 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
-        "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963840246872.jpg",
-        "fecha": "2026-12-08T23:57:29.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+        "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/WRZGJADVS5CKLD77RJOSGBHOLI.jpeg?auth=dd7525afc980c0763d58fed06feaeab72f59912cd32fae7e9d4690432f74bd1f",
+        "fecha": "2026-12-09T00:48:03.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Los números aleatorios que no son tan aleatorios, aunque científicamente sí que hay una solución última",
         "url": "http://www.microsiervos.com/archivo/azar/numeros-pseudoaleatorios-solucion-ultima.html",
@@ -508,22 +523,37 @@
           "salud"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Los meteorólogos avisan: \"La Navidad podría llegar con temperaturas más altas de lo habitual y lluvias atlánticas\"",
-        "url": "https://www.elespanol.com/ciencia/20261208/meteorologos-avisan-navidad-podria-llegar-temperaturas-altas-habitual-lluvias-atlanticas/1003744480821_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11417157.png?p=w:1706/h:960&h=53Okg3TE",
-        "fecha": "2026-12-08T18:23:02.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
-        ],
-        "idioma": "es"
       }
     ],
     "corazon": [
+      {
+        "titulo": "Heather Stoven, horticultora: “Hay muy poco que hacer una vez que una planta desarrolla pudrición de raíces”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/heather-stoven-horticultora_4474845/",
+        "imagen": "https://images.ecestaticos.com/P-jT9Nm419wihDXc_7kalGVYgdk=/0x0:1500x998/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F433%2F6f7%2F532%2F4336f7532cf50365b480116114776e2a.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rachel Busman, psicóloga clínica: “Como padres marcamos el tono de comportamiento de nuestros hijos”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/rachel-busman-psicologa-clinica_4470304/",
+        "imagen": "https://images.ecestaticos.com/uUV7tnYSORIhwddBKll83LhBmKs=/0x0:1600x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F810%2Faaf%2F738%2F810aaf73884a90582ab3b5b72edac6ff.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Georgina Rodríguez se examina del carnet de conducir en la autoescuela de los famosos de Cuenca",
         "url": "https://www.elespanol.com/corazon/famosos/20261209/georgina-rodriguez-examina-carnet-conducir-autoescuela-famosos-cuenca/1003744486840_0.html",
@@ -763,35 +793,69 @@
           "entretenimiento"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Joaquín Sánchez, 45 años: \"Desayuno una tostada empapada de aceite, jamón de bellota y un huevo frito\"",
-        "url": "https://www.elespanol.com/corazon/20261208/joaquin-sanchez-anos-desayuno-tostada-empapada-aceite-jamon-bellota-huevo-frito/1003744482234_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11416851.jpg?p=c:1918:1079:nowe:0:71/w:1706/h:960&h=RgEDvSQc",
-        "fecha": "2026-12-08T18:35:40.000Z",
-        "fuenteId": "jaleos",
-        "fuenteTitle": "Jaleos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El homenaje más necesario: el rey Haakon recuerda a su tía Astrid, pilar de la realeza noruega y cuya muerte pasó casi inadvertida",
-        "url": "https://www.hola.com/realeza/casa_noruega/20261208938571/haakon-noruega-homenaje-princesa-astrid/",
-        "imagen": "https://www.hola.com/horizon/landscape/c2209605c88c-saveclipapp950022780184968507251292972841112152211910277n.jpg",
-        "fecha": "2026-12-08T18:34:42.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
       }
     ],
     "cultura": [
+      {
+        "titulo": "El diario inédito y 'éxtimo' de Benedetti, el poeta del amor y del exilio",
+        "url": "https://www.elespanol.com/el-cultural/letras/20261209/diario-inedito-extimo-benedetti-poeta-amor-exilio/1003744486800_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419739.jpg?p=w:1706/h:960&h=s0hXawsK",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "100 libros para regalar y regalarse esta Navidad",
+        "url": "https://www.elespanol.com/el-cultural/letras/20261209/libros-regalar-regalarse-navidad/1003744476711_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11418262.jpg?p=w:1706/h:960&h=pGAsyj88",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Anish Kapoor, Leandro Erlich y Núria Güell: el arte de engañar a los sentidos para despertar la conciencia",
+        "url": "https://www.elespanol.com/el-cultural/arte/20261209/anish-kapoor-leandro-erlich-nuria-guell-arte-enganar-sentidos-despertar-conciencia/1003744473889_0.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411554.jpg?p=w:1706/h:960&h=znLfTZaG",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La caída de la Casa Sánchez",
+        "url": "https://www.elespanol.com/el-cultural/blogs/a_la_intemperie/20261209/caida-casa-sanchez/1003744486822_12.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419748.jpg?p=w:1706/h:960&h=uGhBjNYx",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Una ética de la marginalidad",
+        "url": "https://www.elespanol.com/el-cultural/opinion/minima_molestia_ignacio_echevarria/20261209/etica-marginalidad/1003744484464_13.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11418255.jpg?p=w:1706/h:960&h=xNYh854z",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-cultural",
+        "fuenteTitle": "El Cultural",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Miguel Ríos se despide en Madrid: del \"bienvenidos\" al \"no pasarán\"",
         "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
@@ -978,71 +1042,6 @@
         "fuenteTitle": "El Mundo - Cultura",
         "categorias": [
           "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Piscis hoy: predicciones en amor, trabajo, salud y dinero miércoles, 9 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261208/11697063/horoscopo-diario-hoy-piscis-miercoles-9-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abed9537f27.jpeg",
-        "fecha": "2026-12-08T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Acuario hoy: predicciones en amor, trabajo, salud y dinero miércoles, 9 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261208/11697055/horoscopo-diario-hoy-acuario-miercoles-9-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abeaae87c4e.jpeg",
-        "fecha": "2026-12-08T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Capricornio hoy: predicciones en amor, trabajo, salud y dinero miércoles, 9 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261208/11697048/horoscopo-diario-hoy-capricornio-miercoles-9-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abebf72679c.jpeg",
-        "fecha": "2026-12-08T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Sagitario hoy: predicciones en amor, trabajo, salud y dinero miércoles, 9 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261208/11697041/horoscopo-diario-hoy-sagitario-miercoles-9-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abedd8152b0.jpeg",
-        "fecha": "2026-12-08T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Escorpio hoy: predicciones en amor, trabajo, salud y dinero miércoles, 9 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261208/11697034/horoscopo-diario-hoy-escorpio-miercoles-9-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abec4e4f9bc.jpeg",
-        "fecha": "2026-12-08T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
@@ -1291,6 +1290,126 @@
     ],
     "economia": [
       {
+        "titulo": "El vicepresidente de Illumina Jakob Wedel Christensen vende 144.179 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-illumina-jakob-wedel-christensen-vende-144179-dolares-en-acciones-93CH-3958277",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-09T00:46:45.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Coastal Financial compra acciones por 119.268 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-coastal-financial-compra-acciones-por-119268-dolares-93CH-3958276",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-09T00:46:43.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directora de Lensar Elizabeth G. O’Farrell vende 57.649 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directora-de-lensar-elizabeth-g-ofarrell-vende-57649-dolares-en-acciones-93CH-3958275",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-09T00:46:36.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+        "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-antes-de-la-decision-de-la-fed-y-el-caso-nvidia-3958278",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB5S0BB_M.jpg",
+        "fecha": "2026-12-09T00:38:59.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Opaleye compra acciones de Grace Therapeutics por 128.383 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/opaleye-compra-acciones-de-grace-therapeutics-por-128383-dolares-93CH-3958273",
+        "imagen": "",
+        "fecha": "2026-12-09T00:36:30.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Vyome Holdings compra acciones por 14.414 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-vyome-holdings-compra-acciones-por-14414-dolares-93CH-3958272",
+        "imagen": "",
+        "fecha": "2026-12-09T00:36:23.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Ameriprise Robert Sharpe vende 1,25 millones de dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-ameriprise-robert-sharpe-vende-125-millones-de-dolares-en-acciones-93CH-3958271",
+        "imagen": "",
+        "fecha": "2026-12-09T00:36:18.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Recursion Pharmaceuticals vende 54.684 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-recursion-pharmaceuticals-vende-54684-dolares-en-acciones-93CH-3958270",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-09T00:36:13.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Virtuix Holdings compra 15.132 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-virtuix-holdings-compra-15132-dolares-en-acciones-93CH-3958266",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-09T00:32:10.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Riskified Eyal Kishon vende acciones por 4,5 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-riskified-eyal-kishon-vende-acciones-por-45-millones-de-dolares-93CH-3958267",
+        "imagen": "https://content-media.investing.com/news/EidoGalco-FounderCEOofRiskified_800x533_L_1625476794.jpg",
+        "fecha": "2026-12-09T00:32:10.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Microsoft en la Cumbre TMT de Wells Fargo: la IA transforma la ciberdefensa",
         "url": "https://es.investing.com/news/transcripts/microsoft-en-la-cumbre-tmt-de-wells-fargo-la-ia-transforma-la-ciberdefensa-93CH-3958264",
         "imagen": "",
@@ -1405,126 +1524,6 @@
         "fecha": "2026-12-09T00:01:45.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "MaxLinear en la Cumbre TMT de Wells Fargo: el crecimiento óptico se acelera",
-        "url": "https://es.investing.com/news/transcripts/maxlinear-en-la-cumbre-tmt-de-wells-fargo-el-crecimiento-optico-se-acelera-93CH-3958250",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_L.jpg",
-        "fecha": "2026-12-09T00:00:22.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un directivo cobra hasta un 40% menos por despido improcedente",
-        "url": "https://www.abc.es/economia/directivo-cobra-despido-improcedente-20261209005614-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/1490891834-R0MeBltCSo5frmD69ves2YL-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-08T23:56:14.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Pasarela al RETA: el Gobierno deja en el aire el traspaso del ahorro de los mutualistas",
-        "url": "https://www.abc.es/economia/pasarela-reta-reglamento-queda-cajon-traspaso-ahorros-20261209005546-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/1492831610-RTJcdqzkpmmnFSSA3YypqHK-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-08T23:55:47.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El final del escudo antiopas tumba la puerta de entrada de la SEPI en las empresas estratégicas",
-        "url": "https://www.abc.es/economia/final-escudo-antiopas-tumba-puerta-entrada-sepi-20261209005441-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/1478809840-RxV7ZGkb9efUGWwsVz8k83J-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-08T23:54:41.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Five Below vende acciones por 619.440 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-five-below-vende-acciones-por-619440-dolares-93CH-3958249",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-        "fecha": "2026-12-08T23:47:15.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directora de Five Below vende acciones por valor de 306.221 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directora-de-five-below-vende-acciones-por-valor-de-306221-dolares-93CH-3958248",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-08T23:47:01.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director ejecutivo de Park Dental Partners vende 80.374 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-park-dental-partners-vende-80374-dolares-en-acciones-93CH-3958247",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-08T23:46:50.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La directora de Happen Erin Selleck vende 29.841 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/la-directora-de-happen-erin-selleck-vende-29841-dolares-en-acciones-93CH-3958246",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-08T23:46:29.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Zara ha cambiado tu manera de comprar sin darte cuenta: así funciona la tecnología de Inditex",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/zara-cambiado-manera-comprar-darte-cuenta-funciona-20261209003906-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/tecnologia-zara-k6DF-U40720888196FuE-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-08T23:39:06.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Nueva subasta de Letras del Tesoro: esta es la rentabilidad a tres y nueve meses",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/nueva-subasta-letras-tesoro-rentabilidad-tres-nueve-20261209003808-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/04/be--758x531.PNG",
-        "fecha": "2026-12-08T23:38:08.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
         "categorias": [
           "economia"
         ],
@@ -2040,6 +2039,34 @@
     ],
     "hogar": [
       {
+        "titulo": "Heather Stoven, horticultora: “Hay muy poco que hacer una vez que una planta desarrolla pudrición de raíces”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/heather-stoven-horticultora_4474845/",
+        "imagen": "https://images.ecestaticos.com/P-jT9Nm419wihDXc_7kalGVYgdk=/0x0:1500x998/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F433%2F6f7%2F532%2F4336f7532cf50365b480116114776e2a.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rachel Busman, psicóloga clínica: “Como padres marcamos el tono de comportamiento de nuestros hijos”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/rachel-busman-psicologa-clinica_4470304/",
+        "imagen": "https://images.ecestaticos.com/uUV7tnYSORIhwddBKll83LhBmKs=/0x0:1600x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F810%2Faaf%2F738%2F810aaf73884a90582ab3b5b72edac6ff.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Epicuro, filósofo: “Nada es suficiente para quien considera poco lo suficiente, porque el deseo sin medida nunca encuentra un punto de llegada”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/epicuro-filosofo_4474976/",
         "imagen": "https://images.ecestaticos.com/aXCTFwDG-InlOPrN5ENPCQxmWiE=/0x0:706x530/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F66e%2F269%2F927%2F66e269927e49231efd4132ecbe7cdab0.jpg",
@@ -2284,37 +2311,35 @@
           "corazon"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Action vende un pijama de terciopelo para el frío: en 3 colores y cuesta menos de 11 euros",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-08/action-vende-un-pijama-de-terciopelo_4475229/",
-        "imagen": "https://images.ecestaticos.com/Q4T6ZQfHDbPRi7VcGChrh8c6Bx8=/0x0:783x591/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4a9%2F2d5%2F8a1%2F4a92d58a14e5c52cc1d12898e8c2b6be.jpg",
-        "fecha": "2026-12-08T13:18:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Júlia Farré, nutricionista: \"Si estás comiendo avellanas o almendras crudas, no estás aprovechando todos sus nutrientes”",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-08/nutricionista-comiendo-avellanas-almendras-crudas-nutrientes_4226809/",
-        "imagen": "https://images.ecestaticos.com/QzyrpIo9gCpkkYNV2p3XGhNgAeE=/0x0:1205x730/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F13f%2Fd7e%2F2fa%2F13fd7e2fada97a91fe52b8e7d19d31f6.jpg",
-        "fecha": "2026-12-08T12:30:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "Polémico jefe de Comunicaciones de la Casa Blanca deja el cargo",
+        "url": "https://www.dw.com/es/polémico-jefe-de-comunicaciones-de-la-casa-blanca-deja-el-cargo/a-80174184?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-09T00:45:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador",
+        "imagen": "https://s.france24.com/media/display/77f4470c-f368-11f1-bee5-7347ce762d59/w:1024/p:16x9/8022130581001w.jpg",
+        "fecha": "2026-12-09T00:42:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Hezbolá intensifica protestas en Líbano y afirma que continuarán",
         "url": "https://www.dw.com/es/hezbolá-intensifica-protestas-en-líbano-y-afirma-que-continuarán/a-80174176?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -2361,6 +2386,32 @@
         "fecha": "2026-12-08T23:50:00.000Z",
         "fuenteId": "dw-espanol",
         "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Pinochet, 20 años después: una figura que sigue dividiendo a Chile",
+        "url": "https://www.france24.com/es/video/20261208-pinochet-20-a%C3%B1os-despu%C3%A9s-una-figura-que-sigue-dividiendo-a-chile",
+        "imagen": "https://s.france24.com/media/display/4867c51a-f35c-11f1-ae1a-7347ce762d59/w:1024/p:16x9/ES-20261208-131143-131332-CS.jpg",
+        "fecha": "2026-12-08T23:36:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Israel: la exención militar de los ultraortodoxos, tema que complica la formación de gobierno",
+        "url": "https://www.france24.com/es/video/20261208-israel-la-exenci%C3%B3n-militar-de-los-ultraortodoxos-tema-que-complica-la-formaci%C3%B3n-de-gobierno",
+        "imagen": "https://s.france24.com/media/display/afe7ab26-f35a-11f1-9a4b-bb901a9e300d/w:1024/p:16x9/ES-20261208-130849-131011-CS.jpg",
+        "fecha": "2026-12-08T23:32:51.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
         "categorias": [
           "internacional",
           "politica"
@@ -2518,57 +2569,6 @@
         "fuenteTitle": "Euronews Español",
         "categorias": [
           "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cae uno de los delincuentes más buscados de Venezuela en una zona minera",
-        "url": "https://es.euronews.com/2026/12/08/cae-delincuente-mas-buscados-venezuela-zona-minera",
-        "imagen": "",
-        "fecha": "2026-12-08T21:15:08.000Z",
-        "fuenteId": "euronews-espanol",
-        "fuenteTitle": "Euronews Español",
-        "categorias": [
-          "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-        "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
-        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/512c/live/e65db8a0-f349-11f1-85b3-b3e77eab7443.jpg",
-        "fecha": "2026-12-08T21:10:21.000Z",
-        "fuenteId": "bbc-mundo",
-        "fuenteTitle": "BBC News Mundo",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Legisladores de EEUU se oponen al plan que refuerza cooperación con Israel",
-        "url": "https://www.elconfidencial.com/mundo/2026-12-08/oposicion-ley-defensa-israel-eeuu-1tps_4480317/",
-        "imagen": "https://images.ecestaticos.com/8QXPAH8-Ku3rl14ADs6DpIF5Z1I=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe18%2Fec4%2F563%2Fe18ec45633c876292921dc0ff8c10622.jpg",
-        "fecha": "2026-12-08T20:52:00.000Z",
-        "fuenteId": "el-confidencial-mundo",
-        "fuenteTitle": "El Confidencial - Mundo",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
-        "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-08T20:46:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
         ],
         "idioma": "es"
       }
@@ -3327,6 +3327,32 @@
     ],
     "politica": [
       {
+        "titulo": "Polémico jefe de Comunicaciones de la Casa Blanca deja el cargo",
+        "url": "https://www.dw.com/es/polémico-jefe-de-comunicaciones-de-la-casa-blanca-deja-el-cargo/a-80174184?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-09T00:45:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador",
+        "imagen": "https://s.france24.com/media/display/77f4470c-f368-11f1-bee5-7347ce762d59/w:1024/p:16x9/8022130581001w.jpg",
+        "fecha": "2026-12-09T00:42:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El próximo fiscal general heredará una cúpula blindada por Peramato durante cinco años",
         "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/1503974710-RTeScQAd83m2rwOaTAGr6AL-1200x840@diario_abc.JPG",
@@ -3470,6 +3496,32 @@
         "idioma": "es"
       },
       {
+        "titulo": "Pinochet, 20 años después: una figura que sigue dividiendo a Chile",
+        "url": "https://www.france24.com/es/video/20261208-pinochet-20-a%C3%B1os-despu%C3%A9s-una-figura-que-sigue-dividiendo-a-chile",
+        "imagen": "https://s.france24.com/media/display/4867c51a-f35c-11f1-ae1a-7347ce762d59/w:1024/p:16x9/ES-20261208-131143-131332-CS.jpg",
+        "fecha": "2026-12-08T23:36:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Israel: la exención militar de los ultraortodoxos, tema que complica la formación de gobierno",
+        "url": "https://www.france24.com/es/video/20261208-israel-la-exenci%C3%B3n-militar-de-los-ultraortodoxos-tema-que-complica-la-formaci%C3%B3n-de-gobierno",
+        "imagen": "https://s.france24.com/media/display/afe7ab26-f35a-11f1-9a4b-bb901a9e300d/w:1024/p:16x9/ES-20261208-130849-131011-CS.jpg",
+        "fecha": "2026-12-08T23:32:51.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El avión de Gran Canaria a Córdoba, obligado a aterrizar de emergencia a los pocos minutos de despegar de Las Palmas",
         "url": "https://www.abc.es/espana/andalucia/cordoba/vuelo-gran-canaria-cordoba-aterriza-emergencia-pocos-20261208235940-nts.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/1494622002-RgMF2A72vDN04FYgJc7rdSJ-1200x840@diario_abc.jpg",
@@ -3533,61 +3585,37 @@
           "politica"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El Barça tumba al City con un gol de Raphinha y da un golpe sobre la mesa en Champions",
-        "url": "https://theobjective.com/deportes/futbol/champions-league/2026-12-08/barca-tumba-city-gol-raphinha-golpe-mesa-champions/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/fc-barcelona-469x317.jpg",
-        "fecha": "2026-12-08T22:40:59.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Somalia: los combates en Baidoa agravan la crisis y ponen a prueba el sistema federal",
-        "url": "https://www.france24.com/es/video/20261208-somalia-los-combates-en-baidoa-agravan-la-crisis-ante-el-auge-secesionista",
-        "imagen": "https://s.france24.com/media/display/58e6e740-f34d-11f1-bbe6-39135063a4e7/w:1024/p:16x9/ES-20261208-121241-121421-CS.jpg",
-        "fecha": "2026-12-08T22:34:56.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Siria, dos años después de la caída de Bashar al-Assad: entre la celebración y la reconstrucción",
-        "url": "https://www.france24.com/es/video/20261208-siria-dos-a%C3%B1os-despu%C3%A9s-de-la-ca%C3%ADda-de-bashar-al-assad-entre-la-celebraci%C3%B3n-y-la-reconstrucci%C3%B3n",
-        "imagen": "https://s.france24.com/media/display/5b701c54-f34b-11f1-a44e-dbc46eed09f8/w:1024/p:16x9/ES-20261208-120628-120756-CS.jpg",
-        "fecha": "2026-12-08T22:29:18.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
-        "url": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
-        "imagen": "https://s.france24.com/media/display/33aa0a04-e298-11f1-ba28-1ba7ddfab527/w:1024/p:16x9/AP26321504671499.jpg",
-        "fecha": "2026-12-08T22:09:01.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Heather Stoven, horticultora: “Hay muy poco que hacer una vez que una planta desarrolla pudrición de raíces”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/heather-stoven-horticultora_4474845/",
+        "imagen": "https://images.ecestaticos.com/P-jT9Nm419wihDXc_7kalGVYgdk=/0x0:1500x998/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F433%2F6f7%2F532%2F4336f7532cf50365b480116114776e2a.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rachel Busman, psicóloga clínica: “Como padres marcamos el tono de comportamiento de nuestros hijos”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/rachel-busman-psicologa-clinica_4470304/",
+        "imagen": "https://images.ecestaticos.com/uUV7tnYSORIhwddBKll83LhBmKs=/0x0:1600x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F810%2Faaf%2F738%2F810aaf73884a90582ab3b5b72edac6ff.jpg",
+        "fecha": "2026-12-09T01:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Epicuro, filósofo: “Nada es suficiente para quien considera poco lo suficiente, porque el deseo sin medida nunca encuentra un punto de llegada”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-09/epicuro-filosofo_4474976/",
@@ -3827,33 +3855,6 @@
           "salud",
           "hogar",
           "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Vladan Nikolic, experto en plantas: “Puedes colocar el esqueje cerca de una ventana y desarrollará nuevas raíces en tres o seis semanas”",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-08/vladan-nikolic-experto-en-plantas_4474843/",
-        "imagen": "https://images.ecestaticos.com/wu_6EtZuEyMRbLTBaQkRfhDUscE=/0x0:2272x2741/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcb7%2F34f%2F247%2Fcb734f247c4a7604ca7f2fbea3a1f49a.jpg",
-        "fecha": "2026-12-08T16:30:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Madera de kilómetro cero para construir casas y combatir el fuego",
-        "url": "https://www.lavanguardia.com/local/catalunya/20261208/11700200/madera-kilometro-cero-construir-casas-combatir-fuego.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11998f3a143.r_d.2012-1208-0.jpeg",
-        "fecha": "2026-12-08T16:19:56.000Z",
-        "fuenteId": "la-vanguardia-vida",
-        "fuenteTitle": "La Vanguardia - Vida",
-        "categorias": [
-          "actualidad",
-          "salud"
         ],
         "idioma": "es"
       }
@@ -4134,6 +4135,20 @@
         "idioma": "es"
       },
       {
+        "titulo": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+        "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/WRZGJADVS5CKLD77RJOSGBHOLI.jpeg?auth=dd7525afc980c0763d58fed06feaeab72f59912cd32fae7e9d4690432f74bd1f",
+        "fecha": "2026-12-09T00:48:03.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Tomb Raider: ¿Cómo jugar viejos videojuegos de esta serie sobre Linux y Windows en 2027?",
         "url": "https://ubunlog.com/tomb-raider-jugar-linux-windows-2027/",
         "imagen": "https://ubunlog.com/wp-content/uploads/2026/12/tomb-raider-jugar-linux-windows-2027-imagen-destacada-blog-ubunlog.jpg",
@@ -4365,19 +4380,6 @@
         "categorias": [
           "actualidad",
           "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ningún juego de Nintendo entra en la lista de candidatos a Mejor Juego de los BAFTA 2027",
-        "url": "https://www.nintenderos.com/2026/12/ningun-juego-de-nintendo-entra-en-la-lista-de-candidatos-a-mejor-juego-de-los-bafta-2027/",
-        "imagen": "",
-        "fecha": "2026-12-08T22:04:53.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
