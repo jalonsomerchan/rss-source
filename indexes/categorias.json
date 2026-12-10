@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T02:40:40.289Z",
+  "generado": "2026-12-10T03:10:15.212Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Parece una pequeña ciudad del siglo XVIII, pero es un belén que puedes visitar gratis en el Palacio Real de Madrid",
+        "url": "https://www.elconfidencial.com/espana/madrid/2026-12-10/belen-gratis-palacio-real-madrid-ciudad-siglo-xviii_4480486/",
+        "imagen": "https://images.ecestaticos.com/xHQyfIVpFr4uae0b1NQNbNZhlWk=/0x0:2272x1622/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fabd%2F1ad%2F825%2Fabd1ad825dbf079ca409df250f5c11f1.jpg",
+        "fecha": "2026-12-10T02:00:00.000Z",
+        "fuenteId": "el-confidencial-espana",
+        "fuenteTitle": "El Confidencial - España",
+        "categorias": [
+          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -231,19 +244,6 @@
         "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968394187977.jpg",
         "fecha": "2026-12-10T00:19:26.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Serbia tras Vucic: un despertar democrático, pero aún no una transformación europea",
-        "url": "https://www.elmundo.es/internacional/2026/12/10/6b19a6c5e4d4d87b018b457d.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/29/17932903971149.jpg",
-        "fecha": "2026-12-10T00:19:24.000Z",
         "fuenteId": "el-mundo",
         "fuenteTitle": "El Mundo",
         "categorias": [
@@ -1290,6 +1290,54 @@
     ],
     "economia": [
       {
+        "titulo": "El director de negocio de Remitly Global vende 125.000 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-negocio-de-remitly-global-vende-125000-dolares-en-acciones-93CH-3960049",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-10T02:02:07.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Venu Holding compra acciones por 10.900 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-venu-holding-compra-acciones-por-10900-dolares-93CH-3960048",
+        "imagen": "",
+        "fecha": "2026-12-10T02:01:48.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Remitly Ryno Blignaut vende 25.000 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-remitly-ryno-blignaut-vende-25000-dolares-en-acciones-93CH-3960047",
+        "imagen": "",
+        "fecha": "2026-12-10T02:01:46.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "TD Cowen elige una acción de metales como mejor idea para 2027",
+        "url": "https://es.investing.com/news/stock-market-news/td-cowen-elige-una-accion-de-metales-como-mejor-idea-para-2027-3960046",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEM4L1MC_150x108_S.jpg",
+        "fecha": "2026-12-10T01:58:57.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Director de Klaviyo Ed Hallen vende acciones por 2,29 millones de dólares",
         "url": "https://es.investing.com/news/insider-trading-news/director-de-klaviyo-ed-hallen-vende-acciones-por-229-millones-de-dolares-93CH-3960044",
         "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM4510G_1200_L.jpg",
@@ -1328,7 +1376,7 @@
       {
         "titulo": "Director ejecutiva de Metagenomi vende acciones por 30.747 dólares para cubrir obligaciones fiscales",
         "url": "https://es.investing.com/news/insider-trading-news/director-ejecutiva-de-metagenomi-vende-acciones-por-30747-dolares-para-cubrir-obligaciones-fiscales-93CH-3960041",
-        "imagen": "",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
         "fecha": "2026-12-10T01:32:29.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
@@ -1340,7 +1388,7 @@
       {
         "titulo": "La directora de Quanterix Karen Flynn compra acciones por 272.899 dólares",
         "url": "https://es.investing.com/news/insider-trading-news/la-directora-de-quanterix-karen-flynn-compra-acciones-por-272899-dolares-93CH-3960040",
-        "imagen": "",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
         "fecha": "2026-12-10T01:31:52.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
@@ -1476,54 +1524,6 @@
         "fecha": "2026-12-10T00:49:49.000Z",
         "fuenteId": "expansion-mercados",
         "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Warsh supera la prueba de independencia, ahora afronta la de la pericia",
-        "url": "https://www.expansion.com/mercados/2026/12/10/warsh-supera-prueba-independencia-afronta-pericia.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637270677.jpg",
-        "fecha": "2026-12-10T00:48:50.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los inversores se refugian en la deuda de EEUU y el dólar se debilita frente al euro",
-        "url": "https://www.expansion.com/mercados/2026/12/10/inversores-refugian-deuda-eeuu-dolar-debilita-frente-euro.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636525253.jpg",
-        "fecha": "2026-12-10T00:47:44.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ejecutiva de HP Anneliese Olson vende acciones por 972.187 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-hp-anneliese-olson-vende-acciones-por-972187-dolares-93CH-3960030",
-        "imagen": "",
-        "fecha": "2026-12-10T00:47:30.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El CFO de Ring Energy compra 142.240 dólares en acciones de la empresa",
-        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ring-energy-compra-142240-dolares-en-acciones-de-la-empresa-93CH-3960029",
-        "imagen": "",
-        "fecha": "2026-12-10T00:46:49.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
           "economia"
         ],
@@ -2310,6 +2310,32 @@
     ],
     "internacional": [
       {
+        "titulo": "Informe desde Washington: la Fed vuelve a subir las tasas y desata críticas de Trump",
+        "url": "https://www.france24.com/es/video/20261210-informe-desde-washington-la-fed-vuelve-a-subir-las-tasas-y-desata-cr%C3%ADticas-de-trump",
+        "imagen": "https://s.france24.com/media/display/f39106a8-f439-11f1-9a9d-f11af202405b/w:1024/p:16x9/ES-20261209-191148-191525-CS.jpg",
+        "fecha": "2026-12-10T01:55:40.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Puede el documental 'Naza' cambiar la percepción internacional sobre la guerra en Gaza?",
+        "url": "https://www.france24.com/es/video/20261210-puede-el-documental-naza-cambiar-la-percepci%C3%B3n-internacional-sobre-la-guerra-en-gaza",
+        "imagen": "https://s.france24.com/media/display/c6a5a006-f437-11f1-983e-efe0e62d6892/w:1024/p:16x9/ES-20261209-190447-190949-CS.jpg",
+        "fecha": "2026-12-10T01:54:11.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Qué esconde el “vestido de la venganza” de la princesa Diana, subastado ahora en 7,2 millones de dólares",
         "url": "https://www.france24.com/es/cultura/20261210-qu%C3%A9-esconde-el-vestido-de-la-venganza-de-la-princesa-diana-subastado-ahora-en-7-2-millones-de-d%C3%B3lares",
         "imagen": "https://s.france24.com/media/display/9694ce36-f438-11f1-9a5e-efe0e62d6892/w:1024/p:16x9/2026-12-09T144120Z-450917055-RC2LLNAIM5VI-RTRMADP-3-AUCTION-DIANA-DRESS.jpg",
@@ -2538,32 +2564,6 @@
         "fuenteTitle": "Euronews Español",
         "categorias": [
           "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Fin de la era Netanyahu? Eisenkot sella alianza con partido ultraortodoxo",
-        "url": "https://www.france24.com/es/video/20261209-fin-de-la-era-netanyahu-eisenkot-sella-alianza-con-partido-ultraortodoxo",
-        "imagen": "https://s.france24.com/media/display/15e8ed20-f40c-11f1-bc2a-af8654021c81/w:1024/p:16x9/ES-20261209-140136-140319-CS.jpg",
-        "fecha": "2026-12-09T21:01:07.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
-        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
-        "imagen": "https://s.france24.com/media/display/f0cf04ca-ca58-11f1-a756-6313a763b466/w:1024/p:16x9/FOTO-PORTADA-COLOMBIA-DE-LA-ESPRIELLA-CULTURA.jpg",
-        "fecha": "2026-12-09T20:57:30.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
         ],
         "idioma": "es"
       }
@@ -3327,6 +3327,45 @@
     ],
     "politica": [
       {
+        "titulo": "Parece una pequeña ciudad del siglo XVIII, pero es un belén que puedes visitar gratis en el Palacio Real de Madrid",
+        "url": "https://www.elconfidencial.com/espana/madrid/2026-12-10/belen-gratis-palacio-real-madrid-ciudad-siglo-xviii_4480486/",
+        "imagen": "https://images.ecestaticos.com/xHQyfIVpFr4uae0b1NQNbNZhlWk=/0x0:2272x1622/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fabd%2F1ad%2F825%2Fabd1ad825dbf079ca409df250f5c11f1.jpg",
+        "fecha": "2026-12-10T02:00:00.000Z",
+        "fuenteId": "el-confidencial-espana",
+        "fuenteTitle": "El Confidencial - España",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Informe desde Washington: la Fed vuelve a subir las tasas y desata críticas de Trump",
+        "url": "https://www.france24.com/es/video/20261210-informe-desde-washington-la-fed-vuelve-a-subir-las-tasas-y-desata-cr%C3%ADticas-de-trump",
+        "imagen": "https://s.france24.com/media/display/f39106a8-f439-11f1-9a9d-f11af202405b/w:1024/p:16x9/ES-20261209-191148-191525-CS.jpg",
+        "fecha": "2026-12-10T01:55:40.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Puede el documental 'Naza' cambiar la percepción internacional sobre la guerra en Gaza?",
+        "url": "https://www.france24.com/es/video/20261210-puede-el-documental-naza-cambiar-la-percepci%C3%B3n-internacional-sobre-la-guerra-en-gaza",
+        "imagen": "https://s.france24.com/media/display/c6a5a006-f437-11f1-983e-efe0e62d6892/w:1024/p:16x9/ES-20261209-190447-190949-CS.jpg",
+        "fecha": "2026-12-10T01:54:11.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "De la Espriella denuncia un intento de atentado en su contra",
         "url": "https://theobjective.com/internacional/2026-12-10/de-la-espriella-intento-atentado/",
         "imagen": "https://theobjective.com/wp-content/uploads/2026/11/el-presidente-colombiano-abelardo-de-la-espriella.jpg",
@@ -3544,45 +3583,6 @@
         "categorias": [
           "actualidad",
           "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La juez Beatriz Biedma denuncia amenazas de muerte: \"Qué pena que no te hayan matado, tendrían que matar a tus hijos delante tuya\"",
-        "url": "https://www.elmundo.es/espana/2026/12/09/6b19c2bcfdddffbd2e8b4594.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968503311077.jpg",
-        "fecha": "2026-12-09T21:58:22.000Z",
-        "fuenteId": "el-mundo-espana",
-        "fuenteTitle": "El Mundo - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Antes o después de las municipales: cómo influye la fecha de la sucesión de Sánchez en las estrategias orgánicas del PSOE",
-        "url": "https://www.eldiario.es/politica/despues-municipales-influye-fecha-sucesion-sanchez-estrategias-organicas-psoe_1_13725344.html",
-        "imagen": "https://static.eldiario.es/clip/81ec0e6b-1709-454b-932e-a2a850bb548d_16-9-discover-aspect-ratio_default_0.jpg",
-        "fecha": "2026-12-09T21:51:54.000Z",
-        "fuenteId": "eldiario-politica",
-        "fuenteTitle": "elDiario.es - Política",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Estado mental de la derecha tras su victoria en las urnas? La misma furia de siempre",
-        "url": "https://www.eldiario.es/politica/mental-derecha-victoria-urnas-furia_129_13724605.html",
-        "imagen": "https://static.eldiario.es/clip/adf803c1-19e2-478f-a9ee-62051978a094_16-9-discover-aspect-ratio_default_1157506.jpg",
-        "fecha": "2026-12-09T21:51:54.000Z",
-        "fuenteId": "eldiario-politica",
-        "fuenteTitle": "elDiario.es - Política",
-        "categorias": [
-          "politica",
-          "actualidad"
         ],
         "idioma": "es"
       }
