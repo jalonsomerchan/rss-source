@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T23:15:23.893Z",
+  "generado": "2026-12-11T23:22:36.599Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,32 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "150 personas marchan en Ceuta bajo el lema: «No a la violencia contra los musulmanes»",
+        "url": "https://theobjective.com/sociedad/2026-12-11/150-personas-marchan-ceutamusulmanes/",
+        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/09/el-presidente-del-partido-popular-alberto-nu-n-ez-feijo-o-469x317.jpg",
+        "fecha": "2026-12-11T22:52:54.000Z",
+        "fuenteId": "the-objective",
+        "fuenteTitle": "The Objective",
+        "categorias": [
+          "actualidad",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "3-3: Partido de infarto del Albacete Balompié en Almería",
+        "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/partido-infarto-albacete-balompie-almeria-20261211234635-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/9d11e3e4bcd4ac6fb88c2e7c99624bad-RwH3F1hJoPmDN7cpweWEc4H-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-11T22:46:36.000Z",
+        "fuenteId": "abc-espana",
+        "fuenteTitle": "ABC - España",
+        "categorias": [
+          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -229,32 +255,6 @@
         "fuenteId": "20minutos",
         "fuenteTitle": "20minutos",
         "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un tiroteo cerca de un centro islámico de Milwaukee (EEUU) deja \"múltiples víctimas\"",
-        "url": "https://www.huffingtonpost.es/global/un-tiroteo-cerca-centro-islamico-milwaukee-eeuu-deja-multiples-victimas-f202612.html",
-        "imagen": "",
-        "fecha": "2026-12-11T21:09:09.000Z",
-        "fuenteId": "huffpost-espana",
-        "fuenteTitle": "HuffPost España",
-        "categorias": [
-          "actualidad",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "María Auxiliadora de Córdoba recuperará la estética anterior a la última y polémica restauración",
-        "url": "https://www.abc.es/espana/andalucia/cordoba/semana-santa/maria-auxiliadora-cordoba-recuperara-estetica-anterior-ultima-20261211220907-nts.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/restitucion-maria-auxiliadora-RUY9EpkAbEpoXDlr8xNWVEL-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-11T21:09:08.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -800,6 +800,19 @@
     ],
     "cultura": [
       {
+        "titulo": "Día Internacional del Lince Ibérico 2026: los atropellos amenazan una recuperación histórica",
+        "url": "https://www.ecoticias.com/naturaleza/dia-internacional-lince-iberico-2026-atropellos-amenazan",
+        "imagen": "https://www.ecoticias.com/media/39-lince-iberico-habitat-mediterraneo-ilustrar-dia-43.jpg",
+        "fecha": "2026-12-11T23:01:00.000Z",
+        "fuenteId": "ecoticias",
+        "fuenteTitle": "Ecoticias",
+        "categorias": [
+          "medio-ambiente",
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Boran secuestra a Alya y Deniz con la complicidad de Sadakat para llevárselos del país en ‘En tierra lejana’ (14 y 15 de diciembre)",
         "url": "https://www.culturaenserie.com/en-tierra-lejana-avance-capitulo-45-14-y-15-diciembre-antena-3.html",
         "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/12/ayla-en-tierra-lejana.jpg",
@@ -1038,22 +1051,141 @@
           "cultura"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Horóscopo de Piscis hoy: predicciones en amor, trabajo, salud y dinero sábado, 12 de diciembre",
-        "url": "https://www.lavanguardia.com/magazine/horoscopo/20261211/11697066/horoscopo-diario-hoy-piscis-sabado-12-diciembre-2026-ctx.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/07/10/64abed9537f27.jpeg",
-        "fecha": "2026-12-11T18:00:00.000Z",
-        "fuenteId": "la-vanguardia-magazine",
-        "fuenteTitle": "La Vanguardia - Magazine",
-        "categorias": [
-          "cultura",
-          "entretenimiento"
-        ],
-        "idioma": "es"
       }
     ],
     "deportes": [
+      {
+        "titulo": "El Kids&Us Manresa remonta 15 puntos tras el descanso y mantiene su gran racha de victoria: ¡5 seguidas!",
+        "url": "https://www.gigantes.com/liga-endesa/racha-manresa-remontada-tenerife/",
+        "imagen": "https://cdn.gigantes.com/wp-content/uploads/sites/4/2026/12/Portada_Gigantes_web.webp",
+        "fecha": "2026-12-11T23:00:03.000Z",
+        "fuenteId": "gigantes-basket",
+        "fuenteTitle": "Gigantes del Basket",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Fury vs Joshua hoy, en directo: combate de pesos pesados por el cinturón super de la AMB, en vivo",
+        "url": "https://as.com/masdeporte/polideportivo/fury-vs-joshua-hoy-en-directo-combate-de-pesos-pesados-por-el-cinturon-super-de-la-amb-en-vivo-f202612-d/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/OSBC73JKVNM5HCCDGBMP4LBZZA.jpg?auth=bd58891a19cec8c59a158328d0d2df69b38ea8d0116bf025d12a983760757f31",
+        "fecha": "2026-12-11T22:57:06.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "García Plaza: «Hemos estado muy espesos con el balón, muy fallones»",
+        "url": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/garcia-plaza-estado-espesos-balon-fallones-20261211235346-nts.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/11/plaza-martinez-valero-ROGreBnkrT4Yw9MpuRIzgWI-1200x840@diario_abc.png",
+        "fecha": "2026-12-11T22:54:44.000Z",
+        "fuenteId": "abc-deportes",
+        "fuenteTitle": "ABC - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Luis García: “Ha sido un partido igualado”",
+        "url": "https://www.mundodeportivo.com/futbol/sevilla/20261211/1004262031/luis-garcia-sido-partido-igualado.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c7f4453a8a.jpeg",
+        "fecha": "2026-12-11T22:52:13.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ferran Adrià: \"¿Por qué le dejan la grasa al chuletón? Porque te la cobran. De un kilo y medio, el 60% no se come. Muchos dicen que es por la cocción. Mentira\"",
+        "url": "https://www.mundodeportivo.com/foodie/20261211/1004262030/ferran-adria-cocinero-catalan-le-dejan-grasa-chuleton-te-cobran-kilo-medio-60-no-come-dicen-coccion-mentira-xef-dct.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/05/6ac412c90b4f5.jpeg",
+        "fecha": "2026-12-11T22:48:23.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Las palabras de Aleksander Sekulic tras la quinta derrota seguida del Barça en Euroliga",
+        "url": "https://www.gigantes.com/euroliga/palabras-sekulic-partizan-derrota/",
+        "imagen": "https://cdn.gigantes.com/wp-content/uploads/sites/4/2026/12/Portada_Gigantes_web.webp",
+        "fecha": "2026-12-11T22:47:39.000Z",
+        "fuenteId": "gigantes-basket",
+        "fuenteTitle": "Gigantes del Basket",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Peñarroya, tras la primera victoria del Partizan al Barça en casi 17 años: \"Es un gran honor para mí\"",
+        "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261211/1004262028/penarroya-primera-victoria-partizan-barca-17-anos-gran-honor-mi-ganar-vujosevic-vez-barca.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c7c267a062.jpeg",
+        "fecha": "2026-12-11T22:45:23.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El análisis de Andrés Palop del Elche CF - Sevilla FC: «A hacer bueno el punto ante el Racing»",
+        "url": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/analisis-andres-palop-elche-sevilla-bueno-punto-20261211233110-nts.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/11/pizarra-palop-758x531-RhY8DbZcsquZbAFpb838B0N-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-11T22:35:34.000Z",
+        "fuenteId": "abc-deportes",
+        "fuenteTitle": "ABC - Deportes",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "3-3: Almería y Albacete empatan en goles y errores",
+        "url": "https://www.mundodeportivo.com/futbol/almeria/20261211/1004262025/almeria-albacete-empatan-goles-errores.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6c5bf3e1e.png",
+        "fecha": "2026-12-11T22:31:22.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Sekulic: \"Han sido más eficientes que nosotros en los momentos decisivos\"",
+        "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261211/1004262024/sekulic-han-sido-eficientes-momentos-decisivos.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c79488f4a9.jpeg",
+        "fecha": "2026-12-11T22:31:06.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Mourinho pasa al ataque",
+        "url": "https://as.com/futbol/champions/mourinho-pasa-al-ataque-f202612-n/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/S3L24M7KVVGMPL67EPQ5NZP74Q.JPG?auth=e61983f9cfa3586bedddbdfcfc9c276bfb61baf84e0a7d709573c64524ae84f6",
+        "fecha": "2026-12-11T22:27:31.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "101-99: El FIATC Girona alimenta el sueño de la Copa contra el Burgos en la prórroga",
         "url": "https://www.mundodeportivo.com/baloncesto/acb/20261211/1004262018/101-99-fiatc-girona-alimenta-sueno-copa-burgos-prorroga.html",
@@ -1073,6 +1205,18 @@
         "fecha": "2026-12-11T22:19:38.000Z",
         "fuenteId": "mundo-deportivo",
         "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El Barça no levanta cabeza en Europa",
+        "url": "https://www.lavanguardia.com/deportes/20261211/11706502/baloncesto-euroliga-barca-barcelona-partizan-belgrado-levanta-cabeza-europa-quinta-derrota-consecutiva-sekulic.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c63c4dcb21.r_d.2474-2270-0.jpeg",
+        "fecha": "2026-12-11T22:19:18.000Z",
+        "fuenteId": "la-vanguardia-deportes",
+        "fuenteTitle": "La Vanguardia - Deportes",
         "categorias": [
           "deportes"
         ],
@@ -1139,154 +1283,10 @@
         "idioma": "es"
       },
       {
-        "titulo": "El 1x1 del Barça ante el Partizan",
-        "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261211/1004262011/1x1-barca-partizan.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c71cfbb37d.jpeg",
-        "fecha": "2026-12-11T21:58:49.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Contreras pone una tirita",
-        "url": "https://as.com/futbol/contreras-pone-una-tirita-f202612-n/",
-        "imagen": "",
-        "fecha": "2026-12-11T21:58:44.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un gran Albacete deja al Almería sin liderato",
-        "url": "https://as.com/futbol/un-gran-albacete-deja-al-almeria-sin-liderato-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/LFRGEEUXBRHPFER6ATKDFASC34.jpeg?auth=e6cfb686376298f3ad25312d7f91aec92beb5bde227f5197caec7002a6c7ce93",
-        "fecha": "2026-12-11T21:49:29.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Obradovic rompe una racha negra de más de un lustro",
-        "url": "https://as.com/baloncesto/obradovic-rompe-una-racha-negra-de-mas-de-un-lustro-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/33W2XEPJNVASPPRS5WCRZLLIUE.jpg?auth=f0ce92bdae80ba387e766662ced2bef7524383e51e39ae58e2b00686933e61d2",
-        "fecha": "2026-12-11T21:47:48.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La venganza de Peñarroya",
-        "url": "https://as.com/baloncesto/la-venganza-de-penarroya-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/WJEOJ6EE5VOCHOLQZDHKAQR7NY.jpg?auth=ca61c46a7d11ceba3a24790bc0ff2903042988e455a19172f3b026445c41ab31",
-        "fecha": "2026-12-11T21:46:03.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "83-76: El infierno de Belgrado se traga al Barça",
-        "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261211/1004262001/infierno-belgrado-traga-barca.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6ad838085.jpeg",
-        "fecha": "2026-12-11T21:43:35.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La celebración más alocada de la Conference: ¡se bebe una pinta sobre el césped!",
-        "url": "https://www.mundodeportivo.com/futbol/conference-league/20261211/1004262005/celebracion-alocada-conference-bebe-pinta-sobre-cesped.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6989b2c70.jpeg",
-        "fecha": "2026-12-11T21:35:49.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Wyoming, sobre sus 20 pisos: \"Es una realidad, pero estoy contento con la situación y los inquilinos también\"",
-        "url": "https://www.mundodeportivo.com/elotromundo/television/20261211/1004262004/gran-wyoming-sobre-20-pisos-realidad-contento-situacion-inquilinos-mayoria-manos-amigos-hijos-amigos-amigos-mis-hijos-dct.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6aa1897d2.jpeg",
-        "fecha": "2026-12-11T21:30:05.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Alineaciones probables del Betis - Racing de LaLiga EA Sports 2026-2027: onces y banquillo de suplentes",
-        "url": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/alineaciones-probables-betis-racing-laliga-sports-20262027-20261211184743-nts.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/11/deossa-entrenamiento-betis-RaTzyGVcWS8Rh52zktyCQNI-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-11T20:57:49.000Z",
-        "fuenteId": "abc-deportes",
-        "fuenteTitle": "ABC - Deportes",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Puigdemont se despide de Waterloo: cierra su casa y se prepara para la vuelta a Catalunya con un gran itinerario por delante",
-        "url": "https://www.mundodeportivo.com/actualidad/20261211/1004261999/carles-puigdemont-despide-waterloo-cierra-casa-prepara-vuelta-catalunya-gran-itinerario-delante.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6273ea76c.jpeg",
-        "fecha": "2026-12-11T20:56:04.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Puigdemont se despide de Waterloo: cierra su casa y se prepara para la vuelta a Catalunya con un gran itinerario por delante",
-        "url": "https://www.mundodeportivo.com/actualidad/20261211/1004261999/carles-puigdemont-despide-waterloo-cierra-casa-prepara-vuelta-catalunya-gran-itinerario-delante-dct.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c6273ea76c.jpeg",
-        "fecha": "2026-12-11T20:56:04.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Landaluce, sin ceder ni un set, ya tiene rival en las semifinales de las Next Gen ATP Finals",
-        "url": "https://www.mundodeportivo.com/tenis/20261211/1004261997/landaluce-ceder-set-rival-semifinales-next-gen-atp-finals.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c6053c6a0f.r_d.1466-859-0.jpeg",
-        "fecha": "2026-12-11T20:50:41.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El PSG conocerá este sábado a su rival en la final de la Copa Intercontinental",
-        "url": "https://www.mundodeportivo.com/futbol/internacional/20261211/1004261996/psg-conocera-hoy-rival-final-copa-intercontinental.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b188945997c6.jpeg",
-        "fecha": "2026-12-11T20:49:19.000Z",
+        "titulo": "Llega hoy a Movistar Plus la película española que arrasó en cines",
+        "url": "https://www.mundodeportivo.com/elotromundo/television/20261211/1004261950/llega-hoy-12-diciembre-movistar-plus-pelicula-espanola-arraso-cines-perfecto-ver-sola-tarde-tvp-dct.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/11/6b1c424155d7b.jpeg",
+        "fecha": "2026-12-11T22:00:00.000Z",
         "fuenteId": "mundo-deportivo",
         "fuenteTitle": "Mundo Deportivo",
         "categorias": [
@@ -1296,6 +1296,126 @@
       }
     ],
     "economia": [
+      {
+        "titulo": "Los accionistas de Aytu BioPharma aprueban enmiendas al plan de acciones y nuevo plan para empleados",
+        "url": "https://es.investing.com/news/sec-filings/los-accionistas-de-aytu-biopharma-aprueban-enmiendas-al-plan-de-acciones-y-nuevo-plan-para-empleados-93CH-3963179",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-11T22:49:13.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El COO de Carvana vende acciones por valor de 8,19 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-coo-de-carvana-vende-acciones-por-valor-de-819-millones-de-dolares-93CH-3963178",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+        "fecha": "2026-12-11T22:47:18.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de StepStone Group vende acciones clase A por 2,2 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-stepstone-group-vende-acciones-clase-a-por-22-millones-de-dolares-93CH-3963177",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-11T22:46:46.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Investar Holding Corp anuncia dimisión en su consejo e inicia período de bloqueo del plan 401(k)",
+        "url": "https://es.investing.com/news/sec-filings/investar-holding-corp-anuncia-dimision-en-su-consejo-e-inicia-periodo-de-bloqueo-del-plan-401k-93CH-3963176",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-11T22:45:21.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Welltower anuncia un nuevo programa de acciones ATM por 7.500 millones de dólares",
+        "url": "https://es.investing.com/news/sec-filings/welltower-anuncia-un-nuevo-programa-de-acciones-atm-por-7500-millones-de-dolares-93CH-3963175",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-11T22:41:37.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "First Watch Restaurant Group anuncia el fin del rol asesor de Mel Hope",
+        "url": "https://es.investing.com/news/sec-filings/first-watch-restaurant-group-anuncia-el-fin-del-rol-asesor-de-mel-hope-93CH-3963174",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-11T22:37:29.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Genesis Goldfields cierra segundo tramo y recauda 260.000 dólares",
+        "url": "https://es.investing.com/news/company-news/genesis-goldfields-cierra-segundo-tramo-y-recauda-260000-dolares-93CH-3963173",
+        "imagen": "",
+        "fecha": "2026-12-11T22:37:05.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Circle8 Group elige directores y aprueba un contrasplit en su junta anual",
+        "url": "https://es.investing.com/news/sec-filings/circle8-group-elige-directores-y-aprueba-un-contrasplit-en-su-junta-anual-93CH-3963172",
+        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM4416N_1200_L.jpg",
+        "fecha": "2026-12-11T22:32:17.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Tango Therapeutics vende 113.550 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-tango-therapeutics-vende-113550-dolares-en-acciones-93CH-3963171",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-11T22:31:35.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "North European Oil Royalty Trust anuncia el fallecimiento del fideicomisario Richard Howard",
+        "url": "https://es.investing.com/news/sec-filings/north-european-oil-royalty-trust-anuncia-el-fallecimiento-del-fideicomisario-richard-howard-93CH-3963170",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-11T22:28:48.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Keo Energy busca salir a bolsa en el Nasdaq para financiar la recuperación petrolera en Venezuela",
         "url": "https://es.investing.com/news/stock-market-news/keo-energy-busca-salir-a-bolsa-en-el-nasdaq-para-financiar-la-recuperacion-petrolera-en-venezuela-93CH-3963169",
@@ -1409,126 +1529,6 @@
         "url": "https://es.investing.com/news/company-news/neoterrex-cierra-el-primer-tramo-de-una-colocacion-privada-por-630000-dolares-93CH-3963158",
         "imagen": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg",
         "fecha": "2026-12-11T22:13:16.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director de Vestis, William Goetz, compra 25.000 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-vestis-william-goetz-compra-25000-dolares-en-acciones-93CH-3963144",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
-        "fecha": "2026-12-11T21:47:13.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directiva de RRHH de Cracker Barrel vende acciones por 206.790 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directiva-de-rrhh-de-cracker-barrel-vende-acciones-por-206790-dolares-93CH-3963143",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-11T21:46:51.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El CFO de Bimini Capital compra acciones ordinarias por 46.940 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-bimini-capital-compra-acciones-ordinarias-por-46940-dolares-93CH-3963142",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-        "fecha": "2026-12-11T21:46:42.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los accionistas de EnVVeno Medical eligen director y votan propuestas clave",
-        "url": "https://es.investing.com/news/sec-filings/los-accionistas-de-envveno-medical-eligen-director-y-votan-propuestas-clave-93CH-3963141",
-        "imagen": "",
-        "fecha": "2026-12-11T21:46:24.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Joby Aviation modifica sus estatutos para eliminar el voto de desempate del presidente",
-        "url": "https://es.investing.com/news/sec-filings/joby-aviation-modifica-sus-estatutos-para-eliminar-el-voto-de-desempate-del-presidente-93CH-3963139",
-        "imagen": "",
-        "fecha": "2026-12-11T21:42:21.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Pinnacle West incorpora a un veterano financiero del sector energético a su consejo",
-        "url": "https://es.investing.com/news/company-news/pinnacle-west-incorpora-a-un-veterano-financiero-del-sector-energetico-a-su-consejo-93CH-3963138",
-        "imagen": "",
-        "fecha": "2026-12-11T21:41:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "QuickLogic amplía el arrendamiento de su sede en San José hasta junio de 2032",
-        "url": "https://es.investing.com/news/sec-filings/quicklogic-amplia-el-arrendamiento-de-su-sede-en-san-jose-hasta-junio-de-2032-93CH-3963135",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
-        "fecha": "2026-12-11T21:38:28.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El auditor de Frontier Nuclear renuncia tras menos de 4 meses",
-        "url": "https://es.investing.com/news/company-news/el-auditor-de-frontier-nuclear-renuncia-tras-menos-de-4-meses-93CH-3963134",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg",
-        "fecha": "2026-12-11T21:37:11.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Brightstar gana contrato tecnológico de la Lotería de Texas hasta 2038",
-        "url": "https://es.investing.com/news/company-news/brightstar-gana-contrato-tecnologico-de-la-loteria-de-texas-hasta-2038-93CH-3963133",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg",
-        "fecha": "2026-12-11T21:36:54.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un tribunal levanta la orden de restricción sobre la adquisición de Mega Broadband por Cable One",
-        "url": "https://es.investing.com/news/sec-filings/un-tribunal-levanta-la-orden-de-restriccion-sobre-la-adquisicion-de-mega-broadband-por-cable-one-93CH-3963132",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
-        "fecha": "2026-12-11T21:34:07.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -2319,6 +2319,19 @@
     ],
     "internacional": [
       {
+        "titulo": "Gambia: ¿está en riesgo la ley que prohíbe la mutilación genital femenina?",
+        "url": "https://www.france24.com/es/programas/en-foco/20261211-gambia-la-mutilaci%C3%B3n-genital-femenina-persiste-pese-a-su-prohibici%C3%B3n",
+        "imagen": "https://s.france24.com/media/display/4adc5988-efc8-11f1-abee-3d6b480227b1/w:1024/p:16x9/minia0-1.jpg",
+        "fecha": "2026-12-11T22:50:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Una brecha peligrosa: ¿cómo terminaron expuestos los pasaportes de Harry, Meghan, Macron y millones más?",
         "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261211-una-brecha-peligrosa-c%C3%B3mo-terminaron-expuestos-los-pasaportes-de-harry-meghan-macron-y-millones-m%C3%A1s",
         "imagen": "https://s.france24.com/media/display/26bf2114-f5a6-11f1-ab1a-79671445f994/w:1024/p:16x9/AP26345359230193.jpg",
@@ -2559,22 +2572,33 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "¿Qué tan efectiva ha sido la lucha contra el narcotráfico en México?",
-        "url": "https://www.france24.com/es/video/20261211-qu%C3%A9-tan-efectiva-ha-sido-la-lucha-contra-el-narcotr%C3%A1fico-en-m%C3%A9xico",
-        "imagen": "https://s.france24.com/media/display/216ec16c-f595-11f1-89d3-f7e012e49acf/w:1024/p:16x9/capture-32e727e5.jpg",
-        "fecha": "2026-12-11T19:01:36.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "local": [
+      {
+        "titulo": "22:00 | 11 DIC 2026 | TIEMPO DE JUEGO",
+        "url": "https://www.cope.es/programas/tiempo-de-juego/horas-completas/22-00-11-dic-2026-juego-20261211_3492713.html",
+        "imagen": "",
+        "fecha": "2026-12-11T22:22:05.000Z",
+        "fuenteId": "cope-extremadura",
+        "fuenteTitle": "COPE Extremadura",
+        "categorias": [
+          "local"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El Partizan hurga en la herida de un Barça que no levanta cabeza en la Euroliga",
+        "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/partizan-hurga-herida-barca-no-levanta-cabeza-euroliga-20261211_3492718.html",
+        "imagen": "https://imagenes.cope.es/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c75d709883.r_d.2009-617-0.jpeg",
+        "fecha": "2026-12-11T22:15:05.000Z",
+        "fuenteId": "cope-extremadura",
+        "fuenteTitle": "COPE Extremadura",
+        "categorias": [
+          "local"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Almería y Albacete se reparten los puntos en un partido loco que deja a los andaluces sin liderato",
         "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/almeria-albacete-reparten-puntos-partido-loco-deja-andaluces-liderato-20261211_3492709.html",
@@ -2790,33 +2814,22 @@
           "local"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "14 48 H I 11 DICIEMBRE 2026 I MEDIODÍA COPE EN EXTREMADURA",
-        "url": "https://www.cope.es/emisoras/extremadura/podcast/episodios/14-48-h-i-11-diciembre-2026-i-mediodia-cope-extremadura-20261211_3492550.html",
-        "imagen": "",
-        "fecha": "2026-12-11T14:47:35.000Z",
-        "fuenteId": "cope-extremadura",
-        "fuenteTitle": "COPE Extremadura",
-        "categorias": [
-          "local"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Rodrygo, el fichaje de invierno del Real Madrid",
-        "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/rodrygo-fichaje-invierno-real-madrid-20261211_3492538.html",
-        "imagen": "https://imagenes.cope.es/files/og_thumbnail/uploads/2026/12/11/6b1c09bf70a5d.jpeg",
-        "fecha": "2026-12-11T14:35:11.000Z",
-        "fuenteId": "cope-extremadura",
-        "fuenteTitle": "COPE Extremadura",
-        "categorias": [
-          "local"
-        ],
-        "idioma": "es"
       }
     ],
     "medio-ambiente": [
+      {
+        "titulo": "Día Internacional del Lince Ibérico 2026: los atropellos amenazan una recuperación histórica",
+        "url": "https://www.ecoticias.com/naturaleza/dia-internacional-lince-iberico-2026-atropellos-amenazan",
+        "imagen": "https://www.ecoticias.com/media/39-lince-iberico-habitat-mediterraneo-ilustrar-dia-43.jpg",
+        "fecha": "2026-12-11T23:01:00.000Z",
+        "fuenteId": "ecoticias",
+        "fuenteTitle": "Ecoticias",
+        "categorias": [
+          "medio-ambiente",
+          "cultura"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El PP quiere equiparar las multas de la ley del Mar Menor y el PSOE denuncia que saldrá más barato contaminar",
         "url": "https://www.ecoticias.com/medio-ambiente/pp-psoe-multas-ley-mar-menor-contaminar-barato",
@@ -3053,19 +3066,6 @@
         "url": "https://www.ecoticias.com/naturaleza/ciudad-real-mariposa-polyommatus-violetae-peligro-pastos",
         "imagen": "https://www.ecoticias.com/media/1298-mariposa-licenida-alas-pardo-anaranjadas-puntos-negros-43.jpg",
         "fecha": "2026-12-11T13:44:07.000Z",
-        "fuenteId": "ecoticias",
-        "fuenteTitle": "Ecoticias",
-        "categorias": [
-          "medio-ambiente",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cataluña perfora 435 metros en Cànoves i Samalús para saber cuánta energía puede aportar el calor de la falla del Vallès",
-        "url": "https://www.ecoticias.com/energias-renovables/canoves-i-samalus-energia-calor-falla-valles",
-        "imagen": "https://www.ecoticias.com/media/1288-campo-geotermico-columnas-vapor-saliendo-fuentes-termales-43.jpg",
-        "fecha": "2026-12-11T13:07:45.000Z",
         "fuenteId": "ecoticias",
         "fuenteTitle": "Ecoticias",
         "categorias": [
@@ -3329,6 +3329,45 @@
     ],
     "politica": [
       {
+        "titulo": "150 personas marchan en Ceuta bajo el lema: «No a la violencia contra los musulmanes»",
+        "url": "https://theobjective.com/sociedad/2026-12-11/150-personas-marchan-ceutamusulmanes/",
+        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/09/el-presidente-del-partido-popular-alberto-nu-n-ez-feijo-o-469x317.jpg",
+        "fecha": "2026-12-11T22:52:54.000Z",
+        "fuenteId": "the-objective",
+        "fuenteTitle": "The Objective",
+        "categorias": [
+          "actualidad",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Gambia: ¿está en riesgo la ley que prohíbe la mutilación genital femenina?",
+        "url": "https://www.france24.com/es/programas/en-foco/20261211-gambia-la-mutilaci%C3%B3n-genital-femenina-persiste-pese-a-su-prohibici%C3%B3n",
+        "imagen": "https://s.france24.com/media/display/4adc5988-efc8-11f1-abee-3d6b480227b1/w:1024/p:16x9/minia0-1.jpg",
+        "fecha": "2026-12-11T22:50:01.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "3-3: Partido de infarto del Albacete Balompié en Almería",
+        "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/partido-infarto-albacete-balompie-almeria-20261211234635-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/9d11e3e4bcd4ac6fb88c2e7c99624bad-RwH3F1hJoPmDN7cpweWEc4H-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-11T22:46:36.000Z",
+        "fuenteId": "abc-espana",
+        "fuenteTitle": "ABC - España",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "China cuestiona el nuevo sistema de misiles de Japón y advierte de su carácter ofensivo",
         "url": "https://theobjective.com/internacional/2026-12-11/china-nuevo-sistema-misiles-japon/",
         "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/11/el-ministro-de-defensa-japone-s-shinjiro-koizumi-469x317.jpg",
@@ -3541,45 +3580,6 @@
         "url": "https://www.eldiario.es/aragon/sociedad/gobierno-aragon-cede-cesa-jefe-inspeccion-educativa-huesca-anos-conflicto-profesorado_1_13731400.html",
         "imagen": "https://static.eldiario.es/clip/a0c397bf-335d-45c7-a19a-651a7bc56f91_16-9-discover-aspect-ratio_default_0.jpg",
         "fecha": "2026-12-11T20:33:01.000Z",
-        "fuenteId": "eldiario-es",
-        "fuenteTitle": "elDiario.es",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Detenidos dos cardiólogos por recetar testosterona a culturistas en Alicante",
-        "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/detenidos-dos-cardiologos-recetar-testosterona-culturistas-alicante-20261211212407-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/policia-nacional-R5br3mEk89LHoIkKJh5Pr9L-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-11T20:24:08.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una escapada al Bierzo cuando llega el frío: bosques de castaños, pueblos de piedra y una gastronomía de invierno",
-        "url": "https://www.eldiario.es/viajes/escapada-bierzo-llega-frio-bosques-castanos-pueblos-piedra-gastronomia-invierno_1_13723446.html",
-        "imagen": "https://static.eldiario.es/clip/69bf100d-86de-4631-acf7-8de0427b1593_16-9-discover-aspect-ratio_default_1157746.jpg",
-        "fecha": "2026-12-11T20:23:58.000Z",
-        "fuenteId": "eldiario-es",
-        "fuenteTitle": "elDiario.es",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Oleada de ERTE y ajustes temporales: miles de trabajadores afectados a la espera de nuevos modelos de coches",
-        "url": "https://www.eldiario.es/motor/sector_y_mercado/oleada-erte-ajustes-temporales-miles-trabajadores-afectados-espera-nuevos-modelos-coches_1_13730109.html",
-        "imagen": "https://static.eldiario.es/clip/3f003ca6-e0d2-4323-aed2-354b589633aa_16-9-discover-aspect-ratio_default_0.jpg",
-        "fecha": "2026-12-11T20:23:52.000Z",
         "fuenteId": "eldiario-es",
         "fuenteTitle": "elDiario.es",
         "categorias": [
