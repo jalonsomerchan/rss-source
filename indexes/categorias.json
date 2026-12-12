@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T03:34:51.118Z",
+  "generado": "2026-12-12T03:41:45.977Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La mítica discoteca de Madrid que nació hace 37 años en una antigua fábrica de gaseosas: vio crecer a Los Rodríguez y Pereza",
+        "url": "https://www.elconfidencial.com/espana/madrid/2026-12-12/discoteca-madrid-fabrica-gaseosas-pereza_4481948/",
+        "imagen": "https://images.ecestaticos.com/KEHAM_FEK4vLWdZGiPyg99Dd60Q=/0x0:980x663/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb22%2F4ee%2F467%2Fb224ee467b1f4500f80e15efe4f349de.jpg",
+        "fecha": "2026-12-12T03:00:00.000Z",
+        "fuenteId": "el-confidencial-espana",
+        "fuenteTitle": "El Confidencial - España",
+        "categorias": [
+          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -232,19 +245,6 @@
         "url": "https://www.elmundo.es/economia/empresas/2026/12/12/6b02c9b4e9cf4af9208b458c.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/22/17953517061028.jpg",
         "fecha": "2026-12-12T00:20:37.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "De repente, Bigote Arrocet",
-        "url": "https://www.elmundo.es/cultura/cine/2026/12/12/6b1c38f8fdddffdf228b4585.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970117017644.jpg",
-        "fecha": "2026-12-12T00:19:59.000Z",
         "fuenteId": "el-mundo",
         "fuenteTitle": "El Mundo",
         "categorias": [
@@ -1290,6 +1290,78 @@
     ],
     "economia": [
       {
+        "titulo": "Acciones a seguir esta semana: 14–18 de diciembre de 2026",
+        "url": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-1418-de-diciembre-de-2026-3963272",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg",
+        "fecha": "2026-12-12T03:04:15.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "OpenAI retrasa su primer dispositivo de consumo hasta 2027",
+        "url": "https://es.investing.com/news/company-news/openai-retrasa-su-primer-dispositivo-de-consumo-hasta-2027-3963270",
+        "imagen": "",
+        "fecha": "2026-12-12T03:01:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Public Policy Holding Company vende 37.860 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-public-policy-holding-company-vende-37860-dolares-en-acciones-93CH-3963269",
+        "imagen": "",
+        "fecha": "2026-12-12T02:47:11.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director ejecutivo de Public Policy Holding vende 184.182 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-public-policy-holding-vende-184182-dolares-en-acciones-93CH-3963268",
+        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM3Q0V4_1200_L.jpg",
+        "fecha": "2026-12-12T02:46:55.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ejecutivo de Paysign vende 81.827 dólares en acciones ordinarias",
+        "url": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-paysign-vende-81827-dolares-en-acciones-ordinarias-93CH-3963267",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-12T02:46:43.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de StubHub Mark Streams vende 642.171 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-stubhub-mark-streams-vende-642171-dolares-en-acciones-93CH-3963266",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-12T02:31:49.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Diameter y Redwood ganan con el repunte de la deuda de Merlin",
         "url": "https://es.investing.com/news/company-news/diameter-y-redwood-ganan-con-el-repunte-de-la-deuda-de-merlin-3963264",
         "imagen": "https://content-media.investing.com/news/LYNXMPECB519P_M.jpg",
@@ -1450,78 +1522,6 @@
         "url": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-q2-holdings-kirk-coleman-vende-443257-dolares-en-acciones-93CH-3963250",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
         "fecha": "2026-12-12T01:16:56.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director de operaciones de Q2 Holdings vende 240.789 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-operaciones-de-q2-holdings-vende-240789-dolares-en-acciones-93CH-3963249",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-        "fecha": "2026-12-12T01:16:53.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Xiaoyu Li dimite del consejo de administración de Linkhome Holdings",
-        "url": "https://es.investing.com/news/sec-filings/xiaoyu-li-dimite-del-consejo-de-administracion-de-linkhome-holdings-93CH-3963248",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-12T01:16:28.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "ARK de Cathie Wood compra acciones de X-Energy y vende Shopify",
-        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-xenergy-y-vende-shopify-93CH-3963247",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
-        "fecha": "2026-12-12T01:16:17.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Saba Capital compra 163.863 dólares en BNY Mellon Strategic Municipals",
-        "url": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-163863-dolares-en-bny-mellon-strategic-municipals-93CH-3963246",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "fecha": "2026-12-12T01:16:10.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director de tecnología de Immunovant se jubila y firma acuerdo de consultoría",
-        "url": "https://es.investing.com/news/sec-filings/el-director-de-tecnologia-de-immunovant-se-jubila-y-firma-acuerdo-de-consultoria-93CH-3963245",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-        "fecha": "2026-12-12T01:12:54.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Franklin Financial Services autoriza un programa de recompra de acciones para 2027",
-        "url": "https://es.investing.com/news/sec-filings/franklin-financial-services-autoriza-un-programa-de-recompra-de-acciones-para-2027-93CH-3963244",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-12T01:08:57.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -3334,6 +3334,19 @@
     ],
     "politica": [
       {
+        "titulo": "La mítica discoteca de Madrid que nació hace 37 años en una antigua fábrica de gaseosas: vio crecer a Los Rodríguez y Pereza",
+        "url": "https://www.elconfidencial.com/espana/madrid/2026-12-12/discoteca-madrid-fabrica-gaseosas-pereza_4481948/",
+        "imagen": "https://images.ecestaticos.com/KEHAM_FEK4vLWdZGiPyg99Dd60Q=/0x0:980x663/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb22%2F4ee%2F467%2Fb224ee467b1f4500f80e15efe4f349de.jpg",
+        "fecha": "2026-12-12T03:00:00.000Z",
+        "fuenteId": "el-confidencial-espana",
+        "fuenteTitle": "El Confidencial - España",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El capón de Vilalba, el producto gallego que protagoniza una de las ferias gastronómicas más singulares el 21 de diciembre",
         "url": "https://www.elconfidencial.com/espana/galicia/2026-12-12/capon-villalba-galicia-diciembre-feria-gastronomica_4481500/",
         "imagen": "https://images.ecestaticos.com/6clfYoa6Fl8ey0m8WhzjHDVKp_0=/0x0:567x414/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F844%2Ffb9%2F714%2F844fb9714009a7b9c993244c69ab7a92.jpg",
@@ -3577,19 +3590,6 @@
         "categorias": [
           "internacional",
           "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Del boicot al Papa a cantar para Puigdemont: los coristas convertidos en héroes del independentismo",
-        "url": "https://www.abc.es/espana/cataluna/boicot-papa-cantar-puigdemont-coristas-convertidos-heroes-20261212012213-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/papa-R4p6Bc67hSXsfBwbvqb9D1L-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-12T00:23:06.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
         ],
         "idioma": "es"
       }
