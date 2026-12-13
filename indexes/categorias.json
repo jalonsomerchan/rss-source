@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T03:00:13.603Z",
+  "generado": "2026-12-13T03:29:57.322Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -10,6 +10,30 @@
         "fecha": "2206-11-26T21:13:00.000Z",
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El pavo borracho",
+        "url": "https://www.abc.es/espana/madrid/pavo-borracho-20261213021401-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/15160759-Rr6RexxniaTggUTL6qyKg1M-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-13T02:22:47.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El mecanismo de la intolerancia, por Jon Echeverría",
+        "url": "https://www.abc.es/opinion/jon-echeverria-mecanismo-20261213185802-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/13/DAMBin%20-%202026-12-10T170832.303-khjE-Rck3aNgOjcSqhTZhgRi1p4M-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-13T02:16:47.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
         "categorias": [
           "actualidad"
         ],
@@ -215,30 +239,6 @@
         "url": "https://www.abc.es/cultura/teatros/setenta-anos-silencio-estrena-ballet-inedito-joaquin-20261211022319-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/11/Victoria%20Kamhi,%20Joaquin%20Rodrigo-RkUALghwrlYqG6Ml5J8BFcJ-1200x840@diario_abc.jpg",
         "fecha": "2026-12-13T01:24:23.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El PP negociará contra reloj para tumbar el cierre de las nucleares y elaborar el nuevo plan de energía",
-        "url": "https://www.abc.es/economia/pp-negociara-reloj-tumbar-cierre-nucleares-elaborar-20261213022409-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/13/Nuclear%20Trillo-RgnjppESctERKPlDhSmBkxH-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-13T01:24:09.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fede Chingotto, sobre su rivalidad con Lebrón: «Siento que me maneja para todos lados»",
-        "url": "https://www.abc.es/deportes/padel/fede-chingotto-sobre-rivalidad-lebron-siento-maneja-20261212135110-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/12/igexport-Dgwrqq_CqQg-RxRugNEbanwajlnCpEF0qPN-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-13T01:23:57.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -3378,19 +3378,6 @@
         "idioma": "es"
       },
       {
-        "titulo": "El pavo borracho",
-        "url": "https://www.abc.es/espana/madrid/pavo-borracho-20261213021401-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/15160759-Rr6RexxniaTggUTL6qyKg1M-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-13T01:14:44.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
         "titulo": "Canadá e India sellan su reconciliación con acuerdo de libre comercio",
         "url": "https://www.dw.com/es/canadá-e-india-sellan-su-reconciliación-con-acuerdo-de-libre-comercio/a-80210754?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -3595,6 +3582,19 @@
         "categorias": [
           "actualidad",
           "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La inesperada parada de Puigdemont en Sant Just Desvern de camino al Parlament",
+        "url": "https://www.lavanguardia.com/politica/20261212/11707022/inesperada-parada-puigdemont-sant-just-desvern-aeropuerto-parlament.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc9fbe72b6.r_d.464-257-0.jpeg",
+        "fecha": "2026-12-12T22:27:36.000Z",
+        "fuenteId": "la-vanguardia-politica",
+        "fuenteTitle": "La Vanguardia - Política",
+        "categorias": [
+          "politica",
+          "actualidad"
         ],
         "idioma": "es"
       }
