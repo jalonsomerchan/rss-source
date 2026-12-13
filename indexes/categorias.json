@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T04:04:25.911Z",
+  "generado": "2026-12-13T04:07:08.026Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,34 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+        "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1",
+        "fecha": "2026-12-13T03:14:13.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+        "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/BWW73QUUM5FGLGCVTCACNHNPO4.jpg?auth=87aaaecb7777fc5eb9b67a91410009249af763160bebb19dcb9fd2f694598c9e",
+        "fecha": "2026-12-13T02:48:06.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
         ],
         "idioma": "es"
       },
@@ -220,34 +248,37 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Sajonia-Anhalt, el laboratorio de radicalidad de la extrema derecha alemana",
-        "url": "https://www.abc.es/internacional/sajoniaanhalt-laboratorio-radicalidad-extrema-derecha-alemana-20261213022514-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/12/1521449447-RBsbcK8npWMDXSgmv1I6aZJ-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-13T01:25:15.000Z",
-        "fuenteId": "abc-internacional",
-        "fuenteTitle": "ABC - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Setenta años en silencio: se estrena un ballet inédito de Joaquín Rodrigo",
-        "url": "https://www.abc.es/cultura/teatros/setenta-anos-silencio-estrena-ballet-inedito-joaquin-20261211022319-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/11/Victoria%20Kamhi,%20Joaquin%20Rodrigo-RkUALghwrlYqG6Ml5J8BFcJ-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-13T01:24:23.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+        "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1",
+        "fecha": "2026-12-13T03:14:13.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+        "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/BWW73QUUM5FGLGCVTCACNHNPO4.jpg?auth=87aaaecb7777fc5eb9b67a91410009249af763160bebb19dcb9fd2f694598c9e",
+        "fecha": "2026-12-13T02:48:06.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Certbot, el robot que está «cambiando las cerraduras» a 50 millones de webs",
         "url": "http://www.microsiervos.com/archivo/seguridad/certbot-robot-cerraduras-webs.html",
@@ -492,36 +523,23 @@
           "ciencia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Por primera vez desde hace 14 años, en el año que viene no se presentará ningún nuevo pueblo más bonito de España",
-        "url": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
-        "imagen": "https://i.blogs.es/98bad3/dsc5257i-1/1024_2000.jpeg",
-        "fecha": "2026-12-12T18:01:19.000Z",
-        "fuenteId": "xataka",
-        "fuenteTitle": "Xataka",
-        "categorias": [
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los socialdemócratas alemanes nombran líder del partido a Manuela Schwesig",
-        "url": "https://elpais.com/internacional/2026-12-12/los-socialdemocratas-alemanes-nombran-lider-del-partido-a-manuela-schwesig.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/3Z2GYX3B4JOTNH5ENJMG6MQTVQ.jpg?auth=c53ccf8d6a135579abed2544c5f05655c999fb6e9f24eb163481dd88cbebad9d",
-        "fecha": "2026-12-12T17:50:03.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
       }
     ],
     "corazon": [
+      {
+        "titulo": "Ignacio Solsona, abogado experto en pensiones: \"Estos son los requisitos para cobrar hasta el 100% de la pensión en jubilación activa\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/ignacio-solsona-requisitos-cobrar-100-pension-jubilacion-activa-1qrt_4481468/",
+        "imagen": "https://images.ecestaticos.com/aUoKFuOsRjy43emq17mLMJXxsyM=/0x0:1896x1066/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F29d%2F304%2F30f%2F29d30430f6d50de34be613f771fe1278.jpg",
+        "fecha": "2026-12-13T03:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Pedro Campelo, fontanero: \"Lo bueno que tiene la fontanería es que desde que empecé de profesional en 2007 yo no he parado nunca\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/pedro-campelo-fontanero-bueno-fontaneria-empece-profesional-2007-no-he-parado-nunca-1qrt_4482068/",
@@ -771,19 +789,6 @@
         "categorias": [
           "corazon",
           "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Sara Molina y Joaquín Climent ya coincidieron antes de ‘La Promesa’: el reparto que unió Netflix",
-        "url": "https://www.cotilleo.es/2026/12/12/la-promesa-reparto-netflix-539621/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/la-promesa-reparto-netflix-portada-scaled.webp",
-        "fecha": "2026-12-12T21:20:57.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
@@ -1534,6 +1539,19 @@
     ],
     "entretenimiento": [
       {
+        "titulo": "Attack on Titan 3 celebra su estreno con este tráiler",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/attack-on-titan-3-celebra-su-estreno-con-este-trailer/",
+        "imagen": "https://i.ytimg.com/vi/KPuVKFqOIkg/hqdefault.jpg",
+        "fecha": "2026-12-13T03:45:11.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Tamara Falcó firma la blusa blanca de Pedro del Hierro que transforma cualquier 'look' por 99 euros",
         "url": "https://www.elespanol.com/corazon/estilo/20261213/tamara-falco-firma-blusa-blanca-pedro-hierro-transforma-cualquier-look-euros/1003744491696_0.html",
         "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11422737.webp?p=c:720:406:nowe:0:369/w:1706/h:960&h=MGfhJtGW",
@@ -1774,19 +1792,6 @@
         "fuenteTitle": "Vida Extra",
         "categorias": [
           "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Sara Molina y Joaquín Climent ya coincidieron antes de ‘La Promesa’: el reparto que unió Netflix",
-        "url": "https://www.cotilleo.es/2026/12/12/la-promesa-reparto-netflix-539621/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/la-promesa-reparto-netflix-portada-scaled.webp",
-        "fecha": "2026-12-12T21:20:57.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2044,6 +2049,20 @@
       }
     ],
     "hogar": [
+      {
+        "titulo": "Ignacio Solsona, abogado experto en pensiones: \"Estos son los requisitos para cobrar hasta el 100% de la pensión en jubilación activa\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/ignacio-solsona-requisitos-cobrar-100-pension-jubilacion-activa-1qrt_4481468/",
+        "imagen": "https://images.ecestaticos.com/aUoKFuOsRjy43emq17mLMJXxsyM=/0x0:1896x1066/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F29d%2F304%2F30f%2F29d30430f6d50de34be613f771fe1278.jpg",
+        "fecha": "2026-12-13T03:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Pedro Campelo, fontanero: \"Lo bueno que tiene la fontanería es que desde que empecé de profesional en 2007 yo no he parado nunca\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/pedro-campelo-fontanero-bueno-fontaneria-empece-profesional-2007-no-he-parado-nunca-1qrt_4482068/",
@@ -2304,23 +2323,22 @@
           "corazon"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Silvia Gajete, psicóloga: \"No todo tiene que convertirse en una oportunidad para aprovechar el tiempo\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-12/silvia-gajete-psicologa-descansar-sin-culpa-1qrt_4480671/",
-        "imagen": "https://images.ecestaticos.com/D-I5Jkq-Gj1o59Yw-V42AYL-T_8=/0x0:732x412/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2F652%2F55c%2Ff51%2F65255cf51ccdda99360faff4a3b8d1df.png",
-        "fecha": "2026-12-12T12:45:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "Norcorea fijará como objetivos militares las bases de misiles de Japón",
+        "url": "https://www.dw.com/es/norcorea-fijará-como-objetivos-militares-las-bases-de-misiles-de-japón/a-80210984?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-13T03:25:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "«Todavía no puedo perdonarlos, pero tampoco los odio»",
         "url": "https://www.abc.es/internacional/puedo-perdonarlos-tampoco-odio-20261213022851-nt.html",
@@ -2565,19 +2583,6 @@
         "categorias": [
           "internacional",
           "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
-        "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1da2c374aeb.r_d.1536-1024-0.jpeg",
-        "fecha": "2026-12-12T19:46:07.000Z",
-        "fuenteId": "la-vanguardia-internacional",
-        "fuenteTitle": "La Vanguardia - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
         ],
         "idioma": "es"
       }
@@ -3339,6 +3344,19 @@
     ],
     "politica": [
       {
+        "titulo": "Norcorea fijará como objetivos militares las bases de misiles de Japón",
+        "url": "https://www.dw.com/es/norcorea-fijará-como-objetivos-militares-las-bases-de-misiles-de-japón/a-80210984?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-13T03:25:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El belén valenciano del siglo XIX en el que los personajes hablan con una lengüeta metálica y el protagonista termina volando en globo",
         "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-13/belen-valencia-siglo-xix-lengueta-metalica-globo_4481561/",
         "imagen": "https://images.ecestaticos.com/JSws8NHAbUafF943_R-z7ryNKww=/0x0:700x467/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F84c%2F24b%2Ff1d%2F84c24bf1d24c18b53f1545e528be0aa5.jpg",
@@ -3584,22 +3602,23 @@
           "politica"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "La inesperada parada de Puigdemont en Sant Just Desvern de camino al Parlament",
-        "url": "https://www.lavanguardia.com/politica/20261212/11707022/inesperada-parada-puigdemont-sant-just-desvern-aeropuerto-parlament.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc9fbe72b6.r_d.464-257-0.jpeg",
-        "fecha": "2026-12-12T22:27:36.000Z",
-        "fuenteId": "la-vanguardia-politica",
-        "fuenteTitle": "La Vanguardia - Política",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Ignacio Solsona, abogado experto en pensiones: \"Estos son los requisitos para cobrar hasta el 100% de la pensión en jubilación activa\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/ignacio-solsona-requisitos-cobrar-100-pension-jubilacion-activa-1qrt_4481468/",
+        "imagen": "https://images.ecestaticos.com/aUoKFuOsRjy43emq17mLMJXxsyM=/0x0:1896x1066/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F29d%2F304%2F30f%2F29d30430f6d50de34be613f771fe1278.jpg",
+        "fecha": "2026-12-13T03:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Pedro Campelo, fontanero: \"Lo bueno que tiene la fontanería es que desde que empecé de profesional en 2007 yo no he parado nunca\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/pedro-campelo-fontanero-bueno-fontaneria-empece-profesional-2007-no-he-parado-nunca-1qrt_4482068/",
@@ -3849,19 +3868,6 @@
         "fuenteId": "vitonica",
         "fuenteTitle": "Vitónica",
         "categorias": [
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La psicología confirma que los adultos que crecieron en los 70 y 80 pueden sentirse incómodos al expresar sus emociones",
-        "url": "https://www.elespanol.com/ciencia/20261212/psicologia-confirma-adultos-crecieron-pueden-sentirse-incomodos-expresar-emociones/1003744487418_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423045.jpg?p=w:1706/h:960&h=51F8cBX2",
-        "fecha": "2026-12-12T15:53:54.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
           "salud"
         ],
         "idioma": "es"
@@ -4131,6 +4137,47 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Attack on Titan 3 celebra su estreno con este tráiler",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/attack-on-titan-3-celebra-su-estreno-con-este-trailer/",
+        "imagen": "https://i.ytimg.com/vi/KPuVKFqOIkg/hqdefault.jpg",
+        "fecha": "2026-12-13T03:45:11.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+        "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1",
+        "fecha": "2026-12-13T03:14:13.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+        "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/BWW73QUUM5FGLGCVTCACNHNPO4.jpg?auth=87aaaecb7777fc5eb9b67a91410009249af763160bebb19dcb9fd2f694598c9e",
+        "fecha": "2026-12-13T02:48:06.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Las baldosas que \"limpian\" el aire de los hospitales: el CSIC logra reducir más de un 80% las esporas de hongos",
         "url": "https://www.elconfidencial.com/tecnologia/2026-12-13/csic-refuce-hongos-hospitales-baldosas-limpian-aire-1qrt_4482302/",
         "imagen": "https://images.ecestaticos.com/3Yw_8n9-qb_L6whFT1b9R5dP_DM=/0x0:1090x850/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffd8%2F91e%2F656%2Ffd891e6563111749dc13503fc827a44b.jpg",
@@ -4348,45 +4395,6 @@
         "categorias": [
           "actualidad",
           "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "43 años tras Sito Miñanco, el 'narcoabuelo' imposible de reinsertar: \"No sabe hacer otra cosa. O trafica o se muere\"",
-        "url": "https://www.elmundo.es/cronica/2026/12/12/6b1c3569e9cf4a3f578b4585.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970114288710.jpg",
-        "fecha": "2026-12-12T21:51:49.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Denis Villeneuve: \"Frente al callejón sin salida del materialismo y el consumismo, la espiritualidad podría ser la salvación\"",
-        "url": "https://www.elmundo.es/papel/cultura/2026/12/12/6b1d4e9ee9cf4a187a8b459e.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970853162534.jpg",
-        "fecha": "2026-12-12T21:51:19.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los 5 juegos que han definido Nintendo Switch 2 en 2026 (y por qué el más importante no es el que todos esperaban)",
-        "url": "https://www.nintenderos.com/2026/12/los-5-juegos-que-han-definido-nintendo-switch-2-en-2026-y-por-que-el-mas-importante-no-es-el-que-todos-esperaban/",
-        "imagen": "https://i.ytimg.com/vi/I-wJSk1xZsw/hqdefault.jpg",
-        "fecha": "2026-12-12T21:50:00.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
