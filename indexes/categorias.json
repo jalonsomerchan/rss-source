@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T01:32:40.105Z",
+  "generado": "2026-12-15T01:52:06.152Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,19 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Delcy Rodríguez anuncia un indulto para más de mil personas vinculadas al conflicto político en Venezuela",
+        "url": "https://www.huffingtonpost.es/global/delcy-rodriguez-anuncia-indulto-mas-mil-personas-vinculadas-conflicto-politico-venezuela-f202612.html",
+        "imagen": "",
+        "fecha": "2026-12-15T01:15:21.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
         ],
         "idioma": "es"
       },
@@ -237,19 +250,6 @@
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las dos Cataluñas de Maragall",
-        "url": "https://www.abc.es/espana/cataluna/jordi-canal-dos-catalunas-maragall-20261215012141-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/image_20261214210556-RToKmUCOdxoKkMKaUN3ppVI-1200x840@diario_abc.png",
-        "fecha": "2026-12-15T00:21:41.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -534,6 +534,19 @@
     ],
     "corazon": [
       {
+        "titulo": "Horóscopo de hoy, martes 15 de diciembre: \"A veces, las experiencias más memorables son aquellas que nadie habría podido planear\"",
+        "url": "https://www.hola.com/horoscopo/20261215940052/horoscopo-de-hoy-martes-15-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/542958d8b63c-2martes-15.png",
+        "fecha": "2026-12-15T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Isabel Preysler, público de excepción en el fin de gira de Julio José Iglesias: \"Muy orgullosa\"",
         "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74701366/isabel-preysler-fan-julio-jose-iglesias-concierto-fin-de-gira-madrid/",
         "imagen": "https://hips.hearstapps.com/hmg-prod/images/isabel-preysler-attends-the-la-leyenda-del-tiempo-new-news-photo-1761124881.pjpeg",
@@ -773,19 +786,6 @@
         "url": "https://www.cotilleo.es/2026/12/14/concurso-coche-fiat-500-polemica-539809/",
         "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/concurso-coche-fiat-500-polemica-portada-scaled.webp",
         "fecha": "2026-12-14T21:24:44.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Quevedo y su concierto improvisado en Lanzarote: 2.000 personas bajo el balcón",
-        "url": "https://www.cotilleo.es/2026/12/14/quevedo-concierto-lanzarote-balcon-539804/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/quevedo-concierto-lanzarote-balcon-portada-scaled.webp",
-        "fecha": "2026-12-14T21:24:35.000Z",
         "fuenteId": "cotilleo",
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
@@ -1293,6 +1293,30 @@
     ],
     "economia": [
       {
+        "titulo": "ARK de Cathie Wood compra acciones de CRISPR y vende NVIDIA",
+        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-crispr-y-vende-nvidia-93CH-3964967",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB440WA_M.jpg",
+        "fecha": "2026-12-15T01:15:23.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Por qué se desploma hoy la acción de Inghams?",
+        "url": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-inghams-93CH-3964966",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg",
+        "fecha": "2026-12-15T01:07:41.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "JPMorgan alaba a BBVA, CaixaBank y Bankinter y descarta a Sabadell",
         "url": "https://www.expansion.com/empresas/banca/2026/12/15/jpmorgan-alaba-bbva-caixabank-bankinter-descarta-sabadell.html",
         "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973675086.jpg",
@@ -1507,33 +1531,22 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Daktronics anuncia período de bloqueo para participantes de su plan 401(k) tras incidente de seguridad",
-        "url": "https://es.investing.com/news/sec-filings/daktronics-anuncia-periodo-de-bloqueo-para-participantes-de-su-plan-401k-tras-incidente-de-seguridad-93CH-3964949",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-14T23:15:35.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Talawar Tx completa su fusión con JATT II y comienza a cotizar en Nasdaq como TLWR",
-        "url": "https://es.investing.com/news/sec-filings/talawar-tx-completa-su-fusion-con-jatt-ii-y-comienza-a-cotizar-en-nasdaq-como-tlwr-93CH-3964948",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-        "fecha": "2026-12-14T23:11:38.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Delcy Rodríguez anuncia un indulto para más de mil personas vinculadas al conflicto político en Venezuela",
+        "url": "https://www.huffingtonpost.es/global/delcy-rodriguez-anuncia-indulto-mas-mil-personas-vinculadas-conflicto-politico-venezuela-f202612.html",
+        "imagen": "",
+        "fecha": "2026-12-15T01:15:21.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
         "url": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
@@ -1768,19 +1781,6 @@
         "url": "https://www.cotilleo.es/2026/12/14/look-reina-sofia-concierto-fesbal-539848/",
         "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/reina-Sofia-2.webp",
         "fecha": "2026-12-14T22:36:14.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los primeros exámenes de la princesa Leonor: asignaturas y fechas clave que ya suenan en palacio",
-        "url": "https://www.cotilleo.es/2026/12/14/examenes-princesa-leonor-fechas-clave-539846/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/leonor.webp",
-        "fecha": "2026-12-14T22:35:55.000Z",
         "fuenteId": "cotilleo",
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
@@ -3075,6 +3075,19 @@
     ],
     "moda": [
       {
+        "titulo": "Horóscopo de hoy, martes 15 de diciembre: \"A veces, las experiencias más memorables son aquellas que nadie habría podido planear\"",
+        "url": "https://www.hola.com/horoscopo/20261215940052/horoscopo-de-hoy-martes-15-de-diciembre/",
+        "imagen": "https://www.hola.com/horizon/landscape/542958d8b63c-2martes-15.png",
+        "fecha": "2026-12-15T01:05:00.000Z",
+        "fuenteId": "hola",
+        "fuenteTitle": "¡Hola!",
+        "categorias": [
+          "corazon",
+          "moda"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Adiós a los labios agrietados este invierno: seis bálsamos que reparadores y reconfortantes",
         "url": "https://www.trendencias.com/belleza/adios-a-labios-agrietados-este-invierno-seis-balsamos-que-reparadores-reconfortantes",
         "imagen": "https://i.blogs.es/8ea955/pexels-ron-lach-8129894/1024_2000.jpeg",
@@ -3310,19 +3323,6 @@
         "categorias": [
           "corazon",
           "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La película española de Prime Video que ha estado entre las más vistas en 30 países del mundo tiene una historia de misterio y venganza realmente adictiva",
-        "url": "https://www.cosmopolitan.com/es/entretenimiento-cultura/a74612323/prime-video-pelicula-suspense-perfectos-mentirosos/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/d935adbd-f652-4f78-af1c-b46d8e42258a.jpg",
-        "fecha": "2026-12-14T19:00:00.000Z",
-        "fuenteId": "cosmopolitan-espana",
-        "fuenteTitle": "Cosmopolitan España",
-        "categorias": [
-          "moda",
-          "corazon"
         ],
         "idioma": "es"
       }
