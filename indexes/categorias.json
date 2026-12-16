@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T02:22:39.172Z",
+  "generado": "2026-12-16T02:36:42.236Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,31 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Jensen Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
+        "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521498841-k5pD-U40896875188eQD-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-16T02:01:10.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "De la marginalidad al ‘mainstream’: las publicaciones sobre remigración se multiplican por 10 en dos años",
+        "url": "https://www.newtral.es/remigracion-publicaciones-multiplican-por-diez-en-dos-anos-investigacion-ibercheck/20261216/",
+        "imagen": "https://www.newtral.es/wp-content/uploads/2026/12/03_NARRATIVAS-1024x576.jpg",
+        "fecha": "2026-12-16T02:00:00.000Z",
+        "fuenteId": "newtral",
+        "fuenteTitle": "Newtral",
+        "categorias": [
+          "politica",
           "actualidad"
         ],
         "idioma": "es"
@@ -226,30 +251,6 @@
         "url": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/1920x1080%20WEB%20FdezDiaz-kQpD-RzlFSOBhobtZc6EOus3780L-1200x840@diario_abc.jpg",
         "fecha": "2026-12-16T00:27:57.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
-        "url": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/1506179925-R60CfyOd2mWdSyYEqZTRGAM-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-16T00:27:00.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los negocios de Atocha, al límite tras 51 días sin AVE: «Antes era un continuo trasiego de gente y ahora está casi vacío»",
-        "url": "https://www.abc.es/espana/madrid/atocha-pierde-ventas-tras-dias-ave-era-20261216012553-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/pasillo-R1haDqv5r2y3yPuWP8xlTxH-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-16T00:25:53.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -1292,6 +1293,138 @@
     ],
     "economia": [
       {
+        "titulo": "SEALSQ recauda 150 millones de dólares en una oferta de acciones a 3,00 dólares por acción",
+        "url": "https://es.investing.com/news/company-news/sealsq-recauda-150-millones-de-dolares-en-una-oferta-de-acciones-a-300-dolares-por-accion-93CH-3966644",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEM350U8_1200_L.jpg",
+        "fecha": "2026-12-16T02:17:51.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directiva de Rimini Street vende acciones por 629.015 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directiva-de-rimini-street-vende-acciones-por-629015-dolares-93CH-3966643",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+        "fecha": "2026-12-16T02:16:50.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de 1stdibs.com, Thomas J. Etergino, vende acciones por 130.902 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-1stdibscom-thomas-j-etergino-vende-acciones-por-130902-dolares-93CH-3966642",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-16T02:16:47.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El presidente ejecutivo de OneWater Marina compra acciones por 206.598 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-onewater-marina-compra-acciones-por-206598-dolares-93CH-3966641",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+        "fecha": "2026-12-16T02:16:28.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "+213% de ganancias en 2026: Las próximas acciones ganadoras de IA te esperan",
+        "url": "https://es.investing.com/news/stock-market-news/213-de-ganancias-en-2026-las-proximas-acciones-ganadoras-de-ia-te-esperan-3966640",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
+        "fecha": "2026-12-16T02:12:47.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El petróleo se mantiene cerca de mínimos de 4 meses ante exceso de oferta",
+        "url": "https://es.investing.com/news/commodities-news/el-petroleo-se-mantiene-cerca-de-minimos-de-4-meses-ante-exceso-de-oferta-3966638",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEBBH09C_M.jpg",
+        "fecha": "2026-12-16T02:06:29.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "RBC completa la adquisición de Yarra Capital Management en Australia",
+        "url": "https://es.investing.com/news/company-news/rbc-completa-la-adquisicion-de-yarra-capital-management-en-australia-93CH-3966637",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEM37199_1200_L.jpg",
+        "fecha": "2026-12-16T02:05:06.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Natera Rowan Chapman vende 99.739 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-natera-rowan-chapman-vende-99739-dolares-en-acciones-93CH-3966635",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-16T02:02:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Marisol Morales, pensionista: \"Entre comunidades hay diferencias hasta de 500 euros al mes; la media en Galicia es de 1.235 euros y en el País Vasco son 1.771\"",
+        "url": "https://www.elconfidencial.com/economia/2026-12-16/marisol-morales-pensionista-pensiones-comunidades-galicia-pais-vasco-1qrt_4484627/",
+        "imagen": "https://images.ecestaticos.com/lVzekN55C-xyE4Xwre5_TQ-5k-8=/0x0:557x432/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd7a%2Ff56%2F491%2Fd7af564919de1612b1b467d53b58e61b.jpg",
+        "fecha": "2026-12-16T02:00:00.000Z",
+        "fuenteId": "el-confidencial-economia",
+        "fuenteTitle": "El Confidencial - Economía",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de AXT Jesse Chen vende 114.880 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-axt-jesse-chen-vende-114880-dolares-en-acciones-93CH-3966634",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+        "fecha": "2026-12-16T01:48:59.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El consejero general de NextNav vende acciones por 16.376 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-nextnav-vende-acciones-por-16376-dolares-93CH-3966633",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-16T01:46:35.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
         "url": "https://www.expansion.com/mercados/2026/12/16/nueve-oportunidades-tacticas-bolsa-espanola-cambio-ano.html",
         "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961114944340.jpg",
@@ -1392,139 +1525,6 @@
         "url": "https://es.investing.com/news/insider-trading-news/director-de-cingulate-peter-j-werth-vende-206892-dolares-en-acciones-93CH-3966623",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
         "fecha": "2026-12-16T01:01:48.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Codexis otorga 750.000 opciones sobre acciones a su nueva CCO",
-        "url": "https://es.investing.com/news/company-news/codexis-otorga-750000-opciones-sobre-acciones-a-su-nueva-cco-93CH-3966621",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM0P15Q_1200_L.jpg",
-        "fecha": "2026-12-16T00:57:04.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cancelación de tarjetas, cortafuegos y más seguridad: así afrontan los bancos el mayor ciberataque al sector en España",
-        "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b215777e85ece58738b458c.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973586677903.jpg",
-        "fecha": "2026-12-16T00:52:29.000Z",
-        "fuenteId": "el-mundo-economia",
-        "fuenteTitle": "El Mundo - Economía",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director ejecutivo de Nvidia admitió más aventuras extramaritales ante el Congreso",
-        "url": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-nvidia-admitio-mas-aventuras-extramaritales-ante-el-congreso-3966619",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB59082_M.jpg",
-        "fecha": "2026-12-16T00:50:10.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Oruka Therapeutics vende acciones por más de 952.000 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-oruka-therapeutics-vende-acciones-por-mas-de-952000-dolares-93CH-3966618",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-16T00:46:53.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El bitcoin pierde la mitad de su valor en 2026",
-        "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/16/bitcoin-pierde-mitad-valor-2026.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973813361009.jpg",
-        "fecha": "2026-12-16T00:35:43.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Liberty 77 Capital compra acciones de Flagstar Bank por 50,1 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/liberty-77-capital-compra-acciones-de-flagstar-bank-por-501-millones-de-dolares-93CH-3966617",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "fecha": "2026-12-16T00:32:38.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Industrial Logistics Properties Trust compra 887.014 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-industrial-logistics-properties-trust-compra-887014-dolares-en-acciones-93CH-3966616",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-16T00:32:06.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director ejecutivo de Protagonist Therapeutics vende 147.000 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-protagonist-therapeutics-vende-147000-dolares-en-acciones-93CH-3966615",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-        "fecha": "2026-12-16T00:31:53.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
-        "url": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973809869034.jpg",
-        "fecha": "2026-12-16T00:29:50.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "LIS Technologies fija el precio de su OPV en 6 dólares por acción en el Nasdaq",
-        "url": "https://es.investing.com/news/company-news/lis-technologies-fija-el-precio-de-su-opv-en-6-dolares-por-accion-en-el-nasdaq-93CH-3966614",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM3D0VW_1200_L.jpg",
-        "fecha": "2026-12-16T00:25:12.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Gossan Resources cierra una colocación privada de 1,1 millones de dólares canadienses",
-        "url": "https://es.investing.com/news/company-news/gossan-resources-cierra-una-colocacion-privada-de-11-millones-de-dolares-canadienses-93CH-3966613",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM3F142_1200_L.jpg",
-        "fecha": "2026-12-16T00:21:02.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -2316,6 +2316,45 @@
     ],
     "internacional": [
       {
+        "titulo": "Informe desde Miami: Trump cierra la cumbre entre tensiones comerciales y desafíos diplomáticos",
+        "url": "https://www.france24.com/es/video/20261216-informe-desde-miami-trump-cierra-la-cumbre-entre-tensiones-comerciales-y-desaf%C3%ADos-diplom%C3%A1ticos",
+        "imagen": "https://s.france24.com/media/display/503c0950-f8f6-11f1-9d43-216aed18483f/w:1024/p:16x9/ES-20261215-210159-210347-CS.jpg",
+        "fecha": "2026-12-16T02:19:27.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Qué implica Skydive, la nueva apuesta de OpenAI, para el futuro de la IA?",
+        "url": "https://www.france24.com/es/video/20261216-qu%C3%A9-implica-skydive-la-nueva-apuesta-de-openai-para-el-futuro-de-la-ia",
+        "imagen": "https://s.france24.com/media/display/59468a9e-f8f0-11f1-873d-dda51d11c6f2/w:1024/p:16x9/ES-20261215-190312-190924-CS.jpg",
+        "fecha": "2026-12-16T02:00:38.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El G20 de Trump: un protagonismo de Putin, calidez con Xi, la desmarcada de Lula y la indecisión sobre la IA",
+        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261216-el-g20-de-trump-un-protagonismo-de-putin-calidez-con-xi-la-desmarcada-de-lula-y-la-indecisi%C3%B3n-sobre-la-ia",
+        "imagen": "https://s.france24.com/media/display/81a54802-f8f2-11f1-8eff-93f4f5b28d02/w:1024/p:16x9/2026-12-15T050008Z-630377998-RC2R7PAHVUIK-RTRMADP-3-G20-SUMMIT-CONFLICTS.jpg",
+        "fecha": "2026-12-16T01:50:08.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Cuba anuncia el indulto de 709 presos en plena tensión con EE.UU.",
         "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
         "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b96/live/e345fbd0-f8f0-11f1-961d-8748b42a8cd8.jpg",
@@ -2338,6 +2377,19 @@
         "categorias": [
           "internacional",
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Afganistán: niñas que estudian a escondidas de los talibanes",
+        "url": "https://www.france24.com/es/programas/en-foco/20261216-afganist%C3%A1n-ni%C3%B1as-que-estudian-a-escondidas-de-los-talibanes",
+        "imagen": "https://s.france24.com/media/display/8826fb94-ece0-11f1-a1f7-f9cf020caef6/w:1024/p:16x9/V3-FR-FOCUS-AFG-GIRLS-EDUCATION-FF.jpg",
+        "fecha": "2026-12-16T01:13:52.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
         ],
         "idioma": "es"
       },
@@ -2515,58 +2567,6 @@
         "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973505373519.png",
         "fecha": "2026-12-15T22:20:28.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Hitler, un obstáculo para el negocio inmobiliario de Berlín",
-        "url": "https://www.elmundo.es/internacional/2026/12/15/6b1bcad6e85ece8e298b45a2.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970061410123.jpg",
-        "fecha": "2026-12-15T22:15:24.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Declaración final del G20 evita menciones a la guerra en Ucrania",
-        "url": "https://www.dw.com/es/declaración-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-15T21:59:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "🔴 Siga en vivo: el cierre de la cumbre del G20 que acogió Trump en Florida",
-        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1",
-        "imagen": "",
-        "fecha": "2026-12-15T21:55:18.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las heridas bajo el uniforme",
-        "url": "https://www.elmundo.es/internacional/2026/12/15/6b21870dfc6c83a3288b45b3.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973603617171.jpg",
-        "fecha": "2026-12-15T21:48:33.000Z",
         "fuenteId": "el-mundo-internacional",
         "fuenteTitle": "El Mundo - Internacional",
         "categorias": [
@@ -3329,6 +3329,71 @@
     ],
     "politica": [
       {
+        "titulo": "Informe desde Miami: Trump cierra la cumbre entre tensiones comerciales y desafíos diplomáticos",
+        "url": "https://www.france24.com/es/video/20261216-informe-desde-miami-trump-cierra-la-cumbre-entre-tensiones-comerciales-y-desaf%C3%ADos-diplom%C3%A1ticos",
+        "imagen": "https://s.france24.com/media/display/503c0950-f8f6-11f1-9d43-216aed18483f/w:1024/p:16x9/ES-20261215-210159-210347-CS.jpg",
+        "fecha": "2026-12-16T02:19:27.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Qué implica Skydive, la nueva apuesta de OpenAI, para el futuro de la IA?",
+        "url": "https://www.france24.com/es/video/20261216-qu%C3%A9-implica-skydive-la-nueva-apuesta-de-openai-para-el-futuro-de-la-ia",
+        "imagen": "https://s.france24.com/media/display/59468a9e-f8f0-11f1-873d-dda51d11c6f2/w:1024/p:16x9/ES-20261215-190312-190924-CS.jpg",
+        "fecha": "2026-12-16T02:00:38.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "De la marginalidad al ‘mainstream’: las publicaciones sobre remigración se multiplican por 10 en dos años",
+        "url": "https://www.newtral.es/remigracion-publicaciones-multiplican-por-diez-en-dos-anos-investigacion-ibercheck/20261216/",
+        "imagen": "https://www.newtral.es/wp-content/uploads/2026/12/03_NARRATIVAS-1024x576.jpg",
+        "fecha": "2026-12-16T02:00:00.000Z",
+        "fuenteId": "newtral",
+        "fuenteTitle": "Newtral",
+        "categorias": [
+          "politica",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El G20 de Trump: un protagonismo de Putin, calidez con Xi, la desmarcada de Lula y la indecisión sobre la IA",
+        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261216-el-g20-de-trump-un-protagonismo-de-putin-calidez-con-xi-la-desmarcada-de-lula-y-la-indecisi%C3%B3n-sobre-la-ia",
+        "imagen": "https://s.france24.com/media/display/81a54802-f8f2-11f1-8eff-93f4f5b28d02/w:1024/p:16x9/2026-12-15T050008Z-630377998-RC2R7PAHVUIK-RTRMADP-3-G20-SUMMIT-CONFLICTS.jpg",
+        "fecha": "2026-12-16T01:50:08.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Afganistán: niñas que estudian a escondidas de los talibanes",
+        "url": "https://www.france24.com/es/programas/en-foco/20261216-afganist%C3%A1n-ni%C3%B1as-que-estudian-a-escondidas-de-los-talibanes",
+        "imagen": "https://s.france24.com/media/display/8826fb94-ece0-11f1-a1f7-f9cf020caef6/w:1024/p:16x9/V3-FR-FOCUS-AFG-GIRLS-EDUCATION-FF.jpg",
+        "fecha": "2026-12-16T01:13:52.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Luis Miguel, 66 años, ganadero en un pueblo de Valladolid de 171 habitantes: \"Se están cargando los oficios y, con ello, los pueblos\"",
         "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-16/ganadero-pueblo-valladolid-171-habitantes-castrejon-de-trabancos_4484448/",
         "imagen": "https://images.ecestaticos.com/0drs3X7KgLRxPlE88YNGYNxrNNw=/0x0:2272x1435/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5ee%2Fc7e%2F8b6%2F5eec7e8b62930e6ea97baa7dd21db9a3.jpg",
@@ -3520,71 +3585,6 @@
         "categorias": [
           "actualidad",
           "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los sirios de Turquía, atrapados entre dos hogares: \"Yo me doy por perdido, pero mis hijos tienen aquí una oportunidad\"",
-        "url": "https://www.elmundo.es/internacional/2026/12/15/6b1d7f10e4d4d89a768b4571.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970953024623.jpg",
-        "fecha": "2026-12-15T22:21:16.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
-        "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973505373519.png",
-        "fecha": "2026-12-15T22:20:28.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Hitler, un obstáculo para el negocio inmobiliario de Berlín",
-        "url": "https://www.elmundo.es/internacional/2026/12/15/6b1bcad6e85ece8e298b45a2.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970061410123.jpg",
-        "fecha": "2026-12-15T22:15:24.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Barça supera con facilidad al Zaragoza y el CE Europa da la sorpresa al Málaga",
-        "url": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-15/barca-facilidad-zaragoza-europa-malaga-copa-rey/",
-        "imagen": "https://theobjective.com/wp-content/uploads/2026/12/barc-a-zaragoza-copa-rey.jpg",
-        "fecha": "2026-12-15T22:11:25.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Mar conoce a Alberto",
-        "url": "https://www.abc.es/espana/cataluna/mar-conoce-alberto-20261215230544-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/medi-RR9EH9rhjYfbnYWIsbV3B2N-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-15T22:06:58.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
         ],
         "idioma": "es"
       }
@@ -4120,6 +4120,18 @@
     ],
     "tecnologia": [
       {
+        "titulo": "3 kilómetros y medio bajo el hielo: China perfora la Antártida con agua caliente y bate un récord para llegar a un lago oculto",
+        "url": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-16/china-perforacion-agua-caliente-antartida-1qrt_4483922/",
+        "imagen": "https://images.ecestaticos.com/haFYGZxzByZsbbqnIOHpIX1Opa0=/0x0:2000x1333/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb0d%2F498%2F0f3%2Fb0d4980f358e0c2a6c94ebddeb497fb4.jpg",
+        "fecha": "2026-12-16T02:00:00.000Z",
+        "fuenteId": "el-confidencial-tecnologia",
+        "fuenteTitle": "El Confidencial - Tecnología",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Cuba sigue la estela venezolana y anuncia el indulto, de alcance desconocido, de 700 'sancionados'",
         "url": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973849371494.jpg",
@@ -4364,19 +4376,6 @@
         "categorias": [
           "tecnologia",
           "ciencia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Crítica de Vengadores: Doomsday, el megaevento cinematográfico de la temporada",
-        "url": "https://www.hobbyconsolas.com/hobbycine/critica-vengadores-doomsday-megaevento-cinematografico-temporada_7073894_0.html",
-        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b217125cee201-91628656.jpeg",
-        "fecha": "2026-12-15T23:00:00.000Z",
-        "fuenteId": "hobby-consolas",
-        "fuenteTitle": "Hobby Consolas",
-        "categorias": [
-          "tecnologia",
           "entretenimiento"
         ],
         "idioma": "es"
