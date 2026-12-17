@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T02:21:20.424Z",
+  "generado": "2026-12-17T02:32:45.410Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -252,6 +252,19 @@
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Un osciloscopio virtual en el que se pueden tocar todos los botones sin estropear nada",
+        "url": "http://www.microsiervos.com/archivo/gadgets/osciloscopio-virtual-simulador-botones.html",
+        "imagen": "https://img.microsiervos.com/images2026/2in1-oscilloscope-csurgayatgmail-ver.webp",
+        "fecha": "2026-12-17T00:01:16.000Z",
+        "fuenteId": "microsiervos",
+        "fuenteTitle": "Microsiervos",
+        "categorias": [
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El presidente de Portugal viaja en tren sin avisar para comprobar las quejas de los usuarios y sufre una hora de retraso",
         "url": "https://elpais.com/internacional/2026-12-16/el-presidente-de-portugal-viaja-en-tren-sin-avisar-para-comprobar-las-quejas-de-los-usuarios-y-sufre-una-hora-de-retraso.html",
@@ -513,23 +526,51 @@
           "tecnologia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
-        "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
-        "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2023/06/apple_vision_pro_cara_ojos_pantalla-scaled.jpeg?fit=1024%2C593&quality=70&strip=all&ssl=1",
-        "fecha": "2026-12-16T20:32:08.000Z",
-        "fuenteId": "hipertextual",
-        "fuenteTitle": "Hipertextual",
-        "categorias": [
-          "tecnologia",
-          "ciencia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
       }
     ],
     "corazon": [
+      {
+        "titulo": "Diego Fernández, ingeniero: \"Sí se pueden lavar los tenis en la lavadora y esto es lo que hago yo para cuidar los tenis como la lavadora\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/lavar-tenis-lavadora-ingeniero-1qrt_4485567/",
+        "imagen": "https://images.ecestaticos.com/P0zycnjBISgMUqwLU402YCNb85A=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fddb%2Fb79%2F752%2Fddbb797523e22c3dbb50045e9b894406.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rubén Jiménez, arquitecto técnico: \"La inversión que hagas en climatización y aislamiento la vas a recuperar en 5 años\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/ruben-jimenez-arquitecto-tecnico-climatizacion-aislamiento-vivienda-ahorro-energetico-1qrt_4485025/",
+        "imagen": "https://images.ecestaticos.com/L3wrUw6BXtKiFNEktJJpGMpWmh8=/0x0:646x467/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3a0%2F0e5%2F2f5%2F3a00e52f5285d62a29cb8eae21d084e8.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Santiago Niño Becerra, economista: \"EEUU tiene una deuda que ya equivale al 120% de su PIB y un déficit del 6%. Se hunden literalmente\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/santiago-nino-becerra-eeuu-deuda-pib-deficit-hunden-1qrt_4483773/",
+        "imagen": "https://images.ecestaticos.com/dyUuq9pYxLWze7nLPscieLIcnQs=/0x0:2422x1362/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6d7%2F87e%2F850%2F6d787e85076447a9aea94cf71e2b2845.jpg",
+        "fecha": "2026-12-17T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Horóscopo de hoy, jueves 17 de diciembre: \"Nuestras mentes son especialmente hábiles convirtiendo la incertidumbre en ansiedad\"",
         "url": "https://www.hola.com/horoscopo/20261217940356/horoscopo-de-hoy-jueves-17-de-diciembre/",
@@ -744,46 +785,6 @@
         "url": "https://www.hola.com/actualidad/20261216941432/elvira-olivares-mujer-cuido-hijos-isabel-preysler/",
         "imagen": "https://www.hola.com/horizon/landscape/a791ad996afd-imgi33948788435186112058800711426712623834513728053n.jpg",
         "fecha": "2026-12-16T22:54:42.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Kiko Rivera confirma que pasará la Nochebuena con su madre, Isabel Pantoja: \"Son días para pasarlo en familia\"",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74725344/kiko-rivera-compartira-nochebuena-isabel-pantoja-canarias/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/kiko-rivera-lola-garcia-696f3330470ed.jpg",
-        "fecha": "2026-12-16T22:44:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Antoine de Saint-Exupéry, autor de 'El Principito': \"Si al franquear una montaña, el viajero se deja absorber demasiado por los problemas de la escalada, se arriesga a olvidar cual es la estrella que lo guía\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-16/el-principito-antoine-saint-exupery-estrella-que-guia-1qrt_4485471/",
-        "imagen": "https://images.ecestaticos.com/I9wbTAbDsHq6VEeVjZxzOi6arrw=/0x0:557x418/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F72f%2F976%2Fe7f%2F72f976e7f443355850ef4f158d60445d.jpg",
-        "fecha": "2026-12-16T21:30:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Lucía Bárcena desvela la lección de estilo que heredó de su madre para brillar en estas fiestas: \"La elegancia no es el 'más es más\"",
-        "url": "https://www.hola.com/moda/20261216941362/lucia-barcena-desvela-leccion-de-estilo-heredada-de-su-madre-brillar-fiestas-elegancia/",
-        "imagen": "https://www.hola.com/horizon/landscape/7fa8c3bd017a-880432ee7a16-holaecinavidadclaraeugenialucia07096cut.jpg",
-        "fecha": "2026-12-16T21:28:03.000Z",
         "fuenteId": "hola",
         "fuenteTitle": "¡Hola!",
         "categorias": [
@@ -1287,6 +1288,138 @@
     ],
     "economia": [
       {
+        "titulo": "Alfonso Muñoz, funcionario de la Seguridad Social: \"Tenemos una parrilla de citas desde las 9 de la mañana hasta las 2 con un hueco para desayunar de media hora\"",
+        "url": "https://www.elconfidencial.com/economia/2026-12-17/alfonso-munoz-cita-previa-oficinas-1qrt_4485589/",
+        "imagen": "https://images.ecestaticos.com/nnC1HmfOQi2B54teoXi15jy3Gyc=/0x0:708x518/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F85b%2Fb5b%2F221%2F85bb5b221009c8b4a8d88e12d52896bc.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-economia",
+        "fuenteTitle": "El Confidencial - Economía",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El oro sube levemente, pero el dólar fuerte y las apuestas al alza de la Fed limitan las ganancias",
+        "url": "https://es.investing.com/news/commodities-news/el-oro-sube-levemente-pero-el-dolar-fuerte-y-las-apuestas-al-alza-de-la-fed-limitan-las-ganancias-3968252",
+        "imagen": "https://content-media.investing.com/news/99c9e7171f1ff29af32c5ceb826611ca_M.jpg",
+        "fecha": "2026-12-17T01:58:59.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Te perdiste el Black Friday y el Cyber Monday? Hoy es el último día de nuestra oferta: 55% de descuento",
+        "url": "https://es.investing.com/news/stock-market-news/te-perdiste-el-black-friday-y-el-cyber-monday-hoy-es-el-ultimo-dia-de-nuestra-oferta-55-de-descuento-3968250",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB6208D_M.jpg",
+        "fecha": "2026-12-17T01:55:13.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CTO de BillionToOne, David Tsao, vende acciones por 879.900 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cto-de-billiontoone-david-tsao-vende-acciones-por-879900-dolares-93CH-3968249",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-17T01:47:09.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de BillionToOne vende acciones por 61.593 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-billiontoone-vende-acciones-por-61593-dolares-93CH-3968248",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-17T01:47:01.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de SmartStop Self Storage vende 16.141 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-smartstop-self-storage-vende-16141-dolares-en-acciones-93CH-3968247",
+        "imagen": "",
+        "fecha": "2026-12-17T01:46:45.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Delek US Holdings vende más de 266.000 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-delek-us-holdings-vende-mas-de-266000-dolares-en-acciones-93CH-3968246",
+        "imagen": "",
+        "fecha": "2026-12-17T01:32:12.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director jurídico de Paysign vende 473.350 dólares en acciones de la empresa",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-juridico-de-paysign-vende-473350-dolares-en-acciones-de-la-empresa-93CH-3968245",
+        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM3Q0V4_1200_L.jpg",
+        "fecha": "2026-12-17T01:32:01.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Tenet Healthcare vende acciones por 1,43 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-tenet-healthcare-vende-acciones-por-143-millones-de-dolares-93CH-3968244",
+        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-17T01:31:55.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CTO de Paysign, Bradley Cunningham, vende 134.740 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cto-de-paysign-bradley-cunningham-vende-134740-dolares-en-acciones-93CH-3968243",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-17T01:31:45.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "ARK de Cathie Wood compra acciones de Absci y vende CareDx y Meta",
+        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-absci-y-vende-caredx-y-meta-93CH-3968242",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEE2J0O2_M.jpg",
+        "fecha": "2026-12-17T01:27:43.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Director ejecutivo de Cricut vende acciones por valor de 2.033.000 dólares",
         "url": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-cricut-vende-acciones-por-valor-de-2033000-dolares-93CH-3968241",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
@@ -1388,138 +1521,6 @@
         "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-snowflake-vende-acciones-por-valor-de-139601-dolares-93CH-3968233",
         "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
         "fecha": "2026-12-17T00:47:37.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
-        "url": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
-        "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974684221067.jpg",
-        "fecha": "2026-12-17T00:47:10.000Z",
-        "fuenteId": "expansion-mercados",
-        "fuenteTitle": "Expansión - Mercados",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El vicepresidente de Tesla Xiaotong Zhu vende acciones por 12.000 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-tesla-xiaotong-zhu-vende-acciones-por-12000-millones-de-dolares-93CH-3968232",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEE250OB_S.jpg",
-        "fecha": "2026-12-17T00:47:03.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ejecutiva de Hilton Laura Fuentes vende acciones por 2,0 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-hilton-laura-fuentes-vende-acciones-por-20-millones-de-dolares-93CH-3968231",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
-        "fecha": "2026-12-17T00:47:01.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Resource Group International vende acciones de IBEX por 6 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/resource-group-international-vende-acciones-de-ibex-por-6-millones-de-dolares-93CH-3968229",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-17T00:35:55.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Solid Power vende acciones por valor de 6.277 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-solid-power-vende-acciones-por-valor-de-6277-dolares-93CH-3968228",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-17T00:32:39.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director legal de Procore Technologies vende 249.805 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-procore-technologies-vende-249805-dolares-en-acciones-93CH-3968227",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-17T00:32:02.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de NexPoint Real Estate Finance compra 202.375 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-nexpoint-real-estate-finance-compra-202375-dolares-en-acciones-93CH-3968226",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "fecha": "2026-12-17T00:31:49.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Cryoport vende 185.000 dólares en acciones de la empresa",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-cryoport-vende-185000-dolares-en-acciones-de-la-empresa-93CH-3968225",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-17T00:31:38.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El petróleo sube por ataques iraníes y caída sorpresa de reservas en EE.UU.",
-        "url": "https://es.investing.com/news/commodities-news/el-petroleo-sube-por-ataques-iranies-y-caida-sorpresa-de-reservas-en-eeuu-3968224",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEA601YK_M.jpg",
-        "fecha": "2026-12-17T00:21:48.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La directora de personas de EchoStar vende acciones por 812.822 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/la-directora-de-personas-de-echostar-vende-acciones-por-812822-dolares-93CH-3968221",
-        "imagen": "",
-        "fecha": "2026-12-17T00:16:54.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los futuros de las acciones de EE.UU. suben tras el rebote tecnológico",
-        "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-el-rebote-tecnologico-3968222",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg",
-        "fecha": "2026-12-17T00:15:48.000Z",
         "fuenteId": "investing-es-noticias",
         "fuenteTitle": "Investing.com España - Noticias",
         "categorias": [
@@ -2041,6 +2042,48 @@
     ],
     "hogar": [
       {
+        "titulo": "Diego Fernández, ingeniero: \"Sí se pueden lavar los tenis en la lavadora y esto es lo que hago yo para cuidar los tenis como la lavadora\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/lavar-tenis-lavadora-ingeniero-1qrt_4485567/",
+        "imagen": "https://images.ecestaticos.com/P0zycnjBISgMUqwLU402YCNb85A=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fddb%2Fb79%2F752%2Fddbb797523e22c3dbb50045e9b894406.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rubén Jiménez, arquitecto técnico: \"La inversión que hagas en climatización y aislamiento la vas a recuperar en 5 años\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/ruben-jimenez-arquitecto-tecnico-climatizacion-aislamiento-vivienda-ahorro-energetico-1qrt_4485025/",
+        "imagen": "https://images.ecestaticos.com/L3wrUw6BXtKiFNEktJJpGMpWmh8=/0x0:646x467/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3a0%2F0e5%2F2f5%2F3a00e52f5285d62a29cb8eae21d084e8.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Santiago Niño Becerra, economista: \"EEUU tiene una deuda que ya equivale al 120% de su PIB y un déficit del 6%. Se hunden literalmente\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/santiago-nino-becerra-eeuu-deuda-pib-deficit-hunden-1qrt_4483773/",
+        "imagen": "https://images.ecestaticos.com/dyUuq9pYxLWze7nLPscieLIcnQs=/0x0:2422x1362/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6d7%2F87e%2F850%2F6d787e85076447a9aea94cf71e2b2845.jpg",
+        "fecha": "2026-12-17T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Padre Ignacio, sacerdote: \"Trabajé en banca de inversión fascinado por el dinero; te empiezas a creer Dios por los volúmenes que mueves\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/padre-ignacio-banca-inversion-dinero-1qrt_4485403/",
         "imagen": "https://images.ecestaticos.com/JmQ9S9dBU4aw7UaNLwLuE8R4vZA=/0x0:907x691/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb6b%2F0fd%2F57c%2Fb6b0fd57c44189bb416c02db222d4042.jpg",
@@ -2268,48 +2311,35 @@
           "tecnologia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El café recién molido sale más barato en casa: MediaMarkt liquida por Navidad esta cafetera superautomática",
-        "url": "https://www.compradiccion.com/electrodomesticos-y-hogar/cafe-recien-molido-sale-barato-casa-mediamarkt-liquida-navidad-esta-cafetera-superautomatica",
-        "imagen": "https://i.blogs.es/b77c02/mediamarkt/1024_2000.jpeg",
-        "fecha": "2026-12-16T14:02:00.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Solo por unas horas: Amazon rebaja 536 euros un portátil Lenovo con 16 GB de RAM, pantalla IPS y procesador Intel Core i5",
-        "url": "https://www.compradiccion.com/informatica/solo-unas-horas-amazon-rebaja-536-euros-portatil-lenovo-16-gb-ram-pantalla-ips-procesador-intel-core-i5",
-        "imagen": "https://i.blogs.es/aa11d9/111111111/1024_2000.jpeg",
-        "fecha": "2026-12-16T13:32:01.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Action estrena nuevo folleto de hogar con muebles, electrodomésticos y accesorios desde 1,99 euros",
-        "url": "https://www.compradiccion.com/electrodomesticos-y-hogar/action-estrena-nuevo-folleto-hogar-muebles-electrodomesticos-accesorios-1-99-euros",
-        "imagen": "https://i.blogs.es/d3ddc7/actionstore_realestate_location_splitteaser_2022_sncyli-1-/1024_2000.jpeg",
-        "fecha": "2026-12-16T13:02:01.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
+        "imagen": "https://s.france24.com/media/display/c9825c2e-f9b4-11f1-b5fb-c96e65c7c051/w:1024/p:16x9/AP26338711310301.jpg",
+        "fecha": "2026-12-17T01:48:06.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La UE arropa a Ucrania e insta a Rusia a poder negociar la paz en G20",
+        "url": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-17T01:33:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Informe desde Buenos Aires: Milei logra aprobar su reforma electoral",
         "url": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
@@ -2540,32 +2570,6 @@
         "fuenteTitle": "Euronews Español",
         "categorias": [
           "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Supremo francés rechaza los recursos de Le Pen contra su condena por desvío de fondos",
-        "url": "https://www.elconfidencial.com/mundo/2026-12-16/marine-le-pen-condena-inhabilitacion-presidenciales-1tps_4486175/",
-        "imagen": "https://images.ecestaticos.com/DWRPfIdeek7pYUskuEh4FaXBWf4=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0c0%2F678%2F922%2F0c0678922878705f7667cf28ac14ce9b.jpg",
-        "fecha": "2026-12-16T21:28:00.000Z",
-        "fuenteId": "el-confidencial-mundo",
-        "fuenteTitle": "El Confidencial - Mundo",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Google acuerda pagar 1.000 millones de dólares y permitirá a las escuelas desactivar la IA de su buscador",
-        "url": "https://www.20minutos.es/internacional/google-acuerda-pagar-1-000-millones-dolares-permitira-las-escuelas-desactivar-ia-su-buscador_7074516_0.html",
-        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/16/6b22e8370d6fa6-86851332.r_d.1357-313-6400.jpeg",
-        "fecha": "2026-12-16T21:17:04.000Z",
-        "fuenteId": "20minutos-internacional",
-        "fuenteTitle": "20minutos - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
         ],
         "idioma": "es"
       }
@@ -3329,6 +3333,32 @@
     ],
     "politica": [
       {
+        "titulo": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
+        "imagen": "https://s.france24.com/media/display/c9825c2e-f9b4-11f1-b5fb-c96e65c7c051/w:1024/p:16x9/AP26338711310301.jpg",
+        "fecha": "2026-12-17T01:48:06.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La UE arropa a Ucrania e insta a Rusia a poder negociar la paz en G20",
+        "url": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-17T01:33:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Informe desde Buenos Aires: Milei logra aprobar su reforma electoral",
         "url": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
         "imagen": "https://s.france24.com/media/display/29afc7d4-f9b6-11f1-aef1-dda51d11c6f2/w:1024/p:16x9/ES-20261216-190631-191019-CS.jpg",
@@ -3561,35 +3591,51 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
-        "url": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22f503158a9.r_d.2506-1626-0.jpeg",
-        "fecha": "2026-12-16T23:03:09.000Z",
-        "fuenteId": "la-vanguardia-politica",
-        "fuenteTitle": "La Vanguardia - Política",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La cara oculta de la ofensiva de Bukele contra las pandillas",
-        "url": "https://www.elmundo.es/internacional/2026/12/17/6b22c71ee4d4d8af348b457f.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974463221402.jpg",
-        "fecha": "2026-12-16T23:01:55.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Diego Fernández, ingeniero: \"Sí se pueden lavar los tenis en la lavadora y esto es lo que hago yo para cuidar los tenis como la lavadora\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/lavar-tenis-lavadora-ingeniero-1qrt_4485567/",
+        "imagen": "https://images.ecestaticos.com/P0zycnjBISgMUqwLU402YCNb85A=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fddb%2Fb79%2F752%2Fddbb797523e22c3dbb50045e9b894406.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Rubén Jiménez, arquitecto técnico: \"La inversión que hagas en climatización y aislamiento la vas a recuperar en 5 años\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/ruben-jimenez-arquitecto-tecnico-climatizacion-aislamiento-vivienda-ahorro-energetico-1qrt_4485025/",
+        "imagen": "https://images.ecestaticos.com/L3wrUw6BXtKiFNEktJJpGMpWmh8=/0x0:646x467/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3a0%2F0e5%2F2f5%2F3a00e52f5285d62a29cb8eae21d084e8.jpg",
+        "fecha": "2026-12-17T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Santiago Niño Becerra, economista: \"EEUU tiene una deuda que ya equivale al 120% de su PIB y un déficit del 6%. Se hunden literalmente\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/santiago-nino-becerra-eeuu-deuda-pib-deficit-hunden-1qrt_4483773/",
+        "imagen": "https://images.ecestaticos.com/dyUuq9pYxLWze7nLPscieLIcnQs=/0x0:2422x1362/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6d7%2F87e%2F850%2F6d787e85076447a9aea94cf71e2b2845.jpg",
+        "fecha": "2026-12-17T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Padre Ignacio, sacerdote: \"Trabajé en banca de inversión fascinado por el dinero; te empiezas a creer Dios por los volúmenes que mueves\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-17/padre-ignacio-banca-inversion-dinero-1qrt_4485403/",
@@ -3811,45 +3857,6 @@
         "fuenteId": "vitonica",
         "fuenteTitle": "Vitónica",
         "categorias": [
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Hace la misma compra en Mercadona y Carrefour y compara los precios: \"Por la cantidad de comida que llevo me ha rentado más comprar en Carrefour\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-16/mercadona-carrefour-comparativa-supermercados-ahorro-1qrt_4484862/",
-        "imagen": "https://images.ecestaticos.com/37EY9ZyLc-Zx-lFcMSF1Y1jWI0U=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa89%2F31a%2F2e2%2Fa8931a2e2706d0f2894ca2fcc21e06da.jpg",
-        "fecha": "2026-12-16T16:00:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Llegar a Nochebuena más ‘ligeros’: un ‘reset’ y cuatro estrategias que funcionan",
-        "url": "https://cuidateplus.marca.com/alimentacion/dietas/2026/12/16/llegar-nochebuena-mas-ligeros-reset-cuatro-estrategias-funcionan-185982.html",
-        "imagen": "https://cuidateplus.marca.com/sites/default/files/styles/ratio_16_9/public/2026-12/prenavidad.jpg.webp?itok=aeZYMG9u",
-        "fecha": "2026-12-16T15:55:09.000Z",
-        "fuenteId": "cuidateplus",
-        "fuenteTitle": "CuídatePlus",
-        "categorias": [
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
-        "url": "https://www.lavanguardia.com/vida/20261216/11710224/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/01/30/679b59cc1578e.jpeg",
-        "fecha": "2026-12-16T15:34:03.000Z",
-        "fuenteId": "la-vanguardia-vida",
-        "fuenteTitle": "La Vanguardia - Vida",
-        "categorias": [
-          "actualidad",
           "salud"
         ],
         "idioma": "es"
@@ -4171,6 +4178,19 @@
         "idioma": "es"
       },
       {
+        "titulo": "Un osciloscopio virtual en el que se pueden tocar todos los botones sin estropear nada",
+        "url": "http://www.microsiervos.com/archivo/gadgets/osciloscopio-virtual-simulador-botones.html",
+        "imagen": "https://img.microsiervos.com/images2026/2in1-oscilloscope-csurgayatgmail-ver.webp",
+        "fecha": "2026-12-17T00:01:16.000Z",
+        "fuenteId": "microsiervos",
+        "fuenteTitle": "Microsiervos",
+        "categorias": [
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "'Vengadores: Doomsday' no tendrá el mismo final en todos los cines de España: consulta qué salas proyectarán su segunda escena post-créditos",
         "url": "https://areajugones.sport.es/cine/vengadores-doomsday-no-tendra-el-mismo-final-en-todos-los-cines-de-espana-consulta-que-salas-proyectaran-su-segunda-escena-post-creditos/",
         "imagen": "https://areajugones.sport.es/wp-content/uploads/2026/12/donde-ver-vengadores-doomsday-1024x576.jpg",
@@ -4365,20 +4385,6 @@
         "fuenteId": "xataka",
         "fuenteTitle": "Xataka",
         "categorias": [
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Madrid vuela ante la Roma pero se queda fuera del ‘top-4’ de la Champions",
-        "url": "https://elpais.com/deportes/futbol/2026-12-16/el-madrid-vuela-ante-la-roma-pero-se-queda-fuera-del-top-4-de-la-champions.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/F7LOIEMHSFAEDNH6ARBF7QAROM.jpg?auth=55c16b26df9fae216f581dda24963f4d68500100cf62fa3487b87aabe598d53f",
-        "fecha": "2026-12-16T22:34:05.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
           "tecnologia",
           "ciencia"
         ],
