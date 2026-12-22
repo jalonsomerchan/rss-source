@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-22T17:22:57.768Z",
+  "generado": "2026-12-22T17:56:19.362Z",
   "limite": 50,
-  "total": 690185,
+  "total": 690282,
   "noticias": [
     {
       "titulo": "Sánchez empieza el debate con una ofensiva a PP y Vox: \"Feijóo y Abascal van a tratar de tapar su proyecto de involución con muchos bulos\"",
@@ -16,60 +16,98 @@
       "idioma": "es"
     },
     {
-      "titulo": "Un invitado de 'En boca de todos' confiesa que atropelló a un migrante y Nacho Abad manda el vídeo a la Fiscalía: \"Eso es un delito\"",
-      "url": "https://www.eldiario.es/vertele/noticias/invitado-boca-de-todos-cuatro-confiesa-atropello-migrante-nacho-abad-manda-video-fiscalia-delito_1_13754187.html",
-      "imagen": "https://static.eldiario.es/clip/f136470e-ca15-4ab8-9b5f-357072e33771_16-9-discover-aspect-ratio_default_0.jpg",
-      "fecha": "2026-12-22T16:35:30.000Z",
-      "fuenteId": "vertele",
-      "fuenteTitle": "Vertele",
+      "titulo": "Fuerzas armadas de Estados Unidos realizan ejercicios de entrenamiento cerca de Cuba en plena tensión por una posible intervención militar",
+      "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aac73e4d4d80a608b45a3.html",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979591357681.jpg",
+      "fecha": "2026-12-22T17:05:52.000Z",
+      "fuenteId": "el-mundo-internacional",
+      "fuenteTitle": "El Mundo - Internacional",
       "categorias": [
+        "internacional",
+        "politica"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "EURONEWS HOY | Las noticias del 22 de diciembre de 2026: La UE rechaza las restricciones comerciales de EE.UU.",
+      "url": "https://es.euronews.com/2026/12/22/euronews-hoy-las-noticias-del-22-de-diciembre-de-2026-la-ue-rechaza-las-restricciones-come",
+      "imagen": "",
+      "fecha": "2026-12-22T17:05:11.000Z",
+      "fuenteId": "euronews-espanol",
+      "fuenteTitle": "Euronews Español",
+      "categorias": [
+        "internacional"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Colombia y la UE refuerzan su cooperación y confianza con la visita de nueve eurodiputados",
+      "url": "https://theobjective.com/internacional/2026-12-22/colombia-ue-refuerzan-confianza-cooperacion/",
+      "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/04/06_Juanjo_Ospina_-469x317.jpg",
+      "fecha": "2026-12-22T17:03:15.000Z",
+      "fuenteId": "the-objective",
+      "fuenteTitle": "The Objective",
+      "categorias": [
+        "actualidad",
+        "politica"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Antonio Resines, 72 años, sobre su infancia: \"Teníamos un Seat 600, no sé cómo cabíamos los cinco hermanos. Mi madre tenía que empujar el coche cuando se calentaba\"",
+      "url": "https://www.trendencias.com/silver/antonio-resines-72-anos-su-infancia-teniamos-seat-600-no-se-como-cabiamos-cinco-hermanos-mi-madre-tenia-que-empujar-coche-cuando-se-calentaba",
+      "imagen": "https://i.blogs.es/f8d316/antonio-resines-infancia-inicios/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:03:12.000Z",
+      "fuenteId": "trendencias",
+      "fuenteTitle": "Trendencias",
+      "categorias": [
+        "moda"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Bloqueador de rastreadores vs VPN: ¿qué diferencias hay para tu privacidad?",
+      "url": "https://www.redeszone.net/noticias/seguridad/bloqueador-rastreadores-vs-vpn-privacidad/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/imagen-seguridad-navegar.jpg",
+      "fecha": "2026-12-22T17:02:31.000Z",
+      "fuenteId": "redeszone",
+      "fuenteTitle": "RedesZone",
+      "categorias": [
+        "tecnologia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Registrado un terremoto de magnitud 4,5 con epicentro en Alhama de Granada",
+      "url": "https://www.elmundo.es/andalucia/2026/12/22/6b2aab8be9cf4aeb3a8b457c.html",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979586414444.jpg",
+      "fecha": "2026-12-22T17:01:44.000Z",
+      "fuenteId": "el-mundo",
+      "fuenteTitle": "El Mundo",
+      "categorias": [
+        "actualidad",
+        "tecnologia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Karla Sofía Gascón, 54 años: \"Muchos creen que Ayuso no es tan inteligente, pero lo es; aunque parezca lo contrario\"",
+      "url": "https://www.elespanol.com/corazon/20261222/karla-sofia-gascon-anos-creen-ayuso-no-inteligente-parezca-contrario/1003744504214_0.html",
+      "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430533.png?p=g:fp:0.45:0.45/w:1706/h:960&h=u4lR5AuV",
+      "fecha": "2026-12-22T17:01:35.000Z",
+      "fuenteId": "jaleos",
+      "fuenteTitle": "Jaleos",
+      "categorias": [
+        "corazon",
         "entretenimiento"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "Ocho años después, GTA VI está recibiendo la misma crítica que Red Dead Redemption 2 y los jugadores están divididos",
-      "url": "https://areajugones.sport.es/videojuegos/ocho-anos-despues-gta-vi-esta-recibiendo-la-misma-critica-que-red-dead-redemption-2-y-los-jugadores-estan-divididos/",
-      "imagen": "https://areajugones.sport.es/wp-content/uploads/2026/10/gta-vi-red-dead-redemption-2-1024x576.jpg",
-      "fecha": "2026-12-22T16:33:29.000Z",
-      "fuenteId": "areajugones",
-      "fuenteTitle": "Areajugones",
-      "categorias": [
-        "tecnologia",
-        "entretenimiento"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Nacho Abad pide perdón tras la confesión de un delito en 'En boca de todos' y hace un llamamiento a la Guardia Civil y la Fiscalía: \"Pongo a su disposición la grabación\"",
-      "url": "https://eltelevisero.huffingtonpost.es/2026/12/nacho-abad-pide-perdon-tras-la-confesion-de-un-delito-en-en-boca-de-todos-y-hace-un-llamamiento-a-la-guardia-civil-y-la-fiscalia-pongo-a-su-disposicion-la-grabacion/",
-      "imagen": "https://eltelevisero.huffingtonpost.es/wp-content/uploads/2026/12/en-boca-de-todos-22d-1.jpg",
-      "fecha": "2026-12-22T16:33:15.000Z",
-      "fuenteId": "el-televisero",
-      "fuenteTitle": "El Televisero",
-      "categorias": [
-        "entretenimiento"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Carlos Gutiérrez, veterinario. \"Tener un gato en la calle sin que esté supervisado genera problemas de conducta\"",
-      "url": "https://www.elespanol.com/ciencia/20261222/carlos-gutierrez-veterinario-tener-gato-calle-sin-supervisado-genera-problemas-conducta/1003744498508_0.html",
-      "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11289034.jpg?p=c:2117:1192:nowe:0:223/w:1706/h:960&h=KvoLdm3y",
-      "fecha": "2026-12-22T16:32:50.000Z",
-      "fuenteId": "el-espanol-ciencia",
-      "fuenteTitle": "El Español - Ciencia",
-      "categorias": [
-        "ciencia",
-        "salud"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El día que Tim Cook, ex-CEO de Apple, demostró que no todo vale cuando se trata de ganar dinero",
-      "url": "https://www.applesfera.com/curiosidades/dia-que-tim-cook-ex-ceo-apple-antepuso-etica-compania-inversiones",
-      "imagen": "https://i.blogs.es/04ba1f/tim-cook/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:31:13.000Z",
+      "titulo": "Steve Jobs dejó a Wozniak sin Navidad. Gracias a esta decisión ganaron más de 40 millones con un \"simple\" accesorio",
+      "url": "https://www.applesfera.com/curiosidades/steve-jobs-dejo-a-wozniak-navidad-gracias-a-esta-decision-ganaron-40-millones-simple-accesorio",
+      "imagen": "https://i.blogs.es/0214b3/wozniak/1024_2000.png",
+      "fecha": "2026-12-22T17:01:11.000Z",
       "fuenteId": "applesfera",
       "fuenteTitle": "Applesfera",
       "categorias": [
@@ -78,48 +116,170 @@
       "idioma": "es"
     },
     {
-      "titulo": "MediaMarkt rebaja el Pixel 11, el móvil más parecido a un iPhone 17, y además te regala un portátil ideal para estudiantes",
-      "url": "https://www.compradiccion.com/moviles-y-smartphones/mediamarkt-rebaja-pixel-11-movil-parecido-a-iphone-17-te-regala-portatil-ideal-para-estudiantes",
-      "imagen": "https://i.blogs.es/40c849/composicion-diagonal-pixel-mediamarkt/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:31:13.000Z",
-      "fuenteId": "compradiccion",
-      "fuenteTitle": "Compradicción",
+      "titulo": "La nueva tendencia decorativa 2027 dice adiós a los imanes y apuesta por las neveras despejadas",
+      "url": "https://decoracion.trendencias.com/varios/nueva-tendencia-decorativa-2027-dice-adios-a-imanes-apuesta-neveras-despejadas",
+      "imagen": "https://i.blogs.es/a785fe/untitled-design-81-/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "decoesfera",
+      "fuenteTitle": "Decoesfera",
       "categorias": [
-        "hogar",
+        "hogar"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "La tarta de la abuela en vasitos: el postre fácil y sin horno que salva la cena de Nochebuena",
+      "url": "https://www.directoalpaladar.com/postres/tarta-abuela-vasitos-postre-facil-horno-que-salva-cena-nochebuena",
+      "imagen": "https://i.blogs.es/44b726/tarta_abuela_vasitos/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "directo-al-paladar",
+      "fuenteTitle": "Directo al Paladar",
+      "categorias": [
+        "gastronomia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Marvel rectifica con 'Vengadores: Doomsday' y llevará su escena poscréditos a todos los cines",
+      "url": "https://www.espinof.com/estrenos/marvel-rectifica-vengadores-doomsday-llevara-su-escena-poscreditos-a-todos-cines",
+      "imagen": "https://i.blogs.es/911857/post1/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "espinof",
+      "fuenteTitle": "Espinof",
+      "categorias": [
+        "entretenimiento"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "El refugio de Frank Cuesta: 80 hectáreas, visitas a 1.000 € y hasta 14.000 euros al mes para mantener a cientos de animales",
+      "url": "https://www.genbeta.com/celebrities/refugio-frank-cuesta-80-hectareas-visitas-a-1-000-eur-14-000-euros-al-mes-para-mantener-a-cientos-animales",
+      "imagen": "https://i.blogs.es/93c1d4/frank-cuesta/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "genbeta",
+      "fuenteTitle": "Genbeta",
+      "categorias": [
         "tecnologia"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "Arnau Ainsa (26 años) dejó la ciudad para vivir como un nómada con su perro lobo: \"Durmiendo al raso somos muchísimo más felices que con todas esas cosas materiales innecesarias\"",
-      "url": "https://www.diariodelviajero.com/espana/arnau-ainsa-26-anos-dejo-ciudad-para-vivir-como-nomada-su-perro-lobo-durmiendo-al-raso-somos-muchisimo-felices-que-todas-esas-cosas-materiales-innecesarias",
-      "imagen": "https://i.blogs.es/ccc18f/arnau_ainsa_1/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:31:13.000Z",
-      "fuenteId": "diario-del-viajero",
-      "fuenteTitle": "Diario del Viajero",
-      "categorias": [
-        "viajes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
-      "url": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
-      "imagen": "https://i.blogs.es/52b4d3/malaga/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:31:13.000Z",
-      "fuenteId": "xataka",
-      "fuenteTitle": "Xataka",
+      "titulo": "Pablo, 55 años y separado, cerró su ferretería y convirtió un viejo camión de bomberos en su casa: “No me lo perdonaría si no lo pruebo",
+      "url": "https://www.motorpasion.com/furgonetas-y-caravanas/pablo-55-anos-separado-cerro-su-ferreteria-convirtio-viejo-camion-bomberos-su-casa-no-me-perdonaria-no-pruebo",
+      "imagen": "https://i.blogs.es/e12a61/camion-bomberos-camper-autocaravana-02/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "motorpasion",
+      "fuenteTitle": "Motorpasión",
       "categorias": [
         "tecnologia",
-        "ciencia"
+        "deportes"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "La secuela de 'Love Me Love Me' ya tiene mes de estreno en Prime Video y primeras imágenes y se confirma una tercera película que tampoco tardaremos en ver",
-      "url": "https://www.larazon.es/tecnologia-consumo/series/secuela-love-me-love-me-ya-tiene-mes-estreno-prime-video-primeras-imagenes-se-confirma-tercera-pelicula-tampoco-tardaremos-ver_202612226b2a97dc182d56027db6dc77.html",
-      "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/22/D85FA4EC-E83C-4EC8-A3E9-6CEAEE68261F/secuela-love-me-love-me-ya-tiene-mes-estreno-prime-video_96.jpg?crop=1280,720,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-      "fecha": "2026-12-22T16:30:00.000Z",
+      "titulo": "Siete días tirado en un barranco tras salir volando con su BMW RT por una placa de hielo. Ha sobrevivido con 79 años",
+      "url": "https://www.motorpasionmoto.com/rutas/siete-dias-tirado-barranco-salir-volando-su-bmw-rt-placa-hielo-ha-sobrevivido-79-anos",
+      "imagen": "https://i.blogs.es/2c4be0/portada-mop-1797936222552/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:11.000Z",
+      "fuenteId": "motorpasion-moto",
+      "fuenteTitle": "Motorpasión Moto",
+      "categorias": [
+        "tecnologia",
+        "deportes"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Me marcho de casa por Navidad y apago casi todos los aparatos. El router será lo único que dejo funcionando",
+      "url": "https://www.xatakahome.com/la-red-local/me-marcho-casa-navidad-apago-casi-todos-aparatos-router-sera-unico-que-dejo-funcionando",
+      "imagen": "https://i.blogs.es/9a0882/router/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:01:10.000Z",
+      "fuenteId": "xataka-smart-home",
+      "fuenteTitle": "Xataka Smart Home",
+      "categorias": [
+        "tecnologia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Un terremoto de magnitud 4,5 sacude Granada y se deja sentir en Málaga",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-22/terremoto-magnitud-45-sacude-granada-sentir-malaga/",
+      "imagen": "https://theobjective.com/wp-content/uploads/2026/12/terremoto-granada.jpg",
+      "fecha": "2026-12-22T17:00:56.000Z",
+      "fuenteId": "the-objective",
+      "fuenteTitle": "The Objective",
+      "categorias": [
+        "actualidad",
+        "politica"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Quiero regalar un tocadiscos a alguien que empieza: estos cinco son mis favoritos",
+      "url": "https://www.avpasion.com/cinco-mejores-tocadiscos-regalar-navidades/",
+      "imagen": "",
+      "fecha": "2026-12-22T17:00:51.000Z",
+      "fuenteId": "avpasion",
+      "fuenteTitle": "AVPasión",
+      "categorias": [
+        "tecnologia",
+        "entretenimiento"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Del rojo clásico al blanco invernal: las tres tendencias de decoración que veremos durante estas fiestas",
+      "url": "https://www.20minutos.es/mujer/decoracion/rojo-clasico-blanco-invernal-las-3-tendencias-decoracion-que-veremos-esta-navidad_7065352_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/11/24/6b05d51f9826c4-28183987.r_d.1156-653-13695.jpeg",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "20minutos",
+      "fuenteTitle": "20minutos",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "El único peruano con Estrella Michelin en España está en Salamanca: qué se come y por cuánto en el restaurante Tayta",
+      "url": "https://www.20minutos.es/gastronomia/restaurantes/unico-peruano-estrella-michelin-espana-salamanca-que-come-cuanto-restaurante-tayta_7069988_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b12e95b0feb06-16759456.png",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "20minutos",
+      "fuenteTitle": "20minutos",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Los Javis rodaron su serie que sorprendió a Glenn Close en este pueblo",
+      "url": "https://www.20minutos.es/viajes/destinos/antes-bola-negra-los-javis-rodaron-mesias-serie-sorprendio-glenn-close-este-pequeno-pueblo-barcelona_7067109_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/28/6b0b1c87a20b02-36125648.webp",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "20minutos",
+      "fuenteTitle": "20minutos",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Los propósitos de Año Nuevo implican ir bien equipado: esta bolsa de deporte PUMA te lo pone más fácil",
+      "url": "https://www.20minutos.es/ofertas-descuentos/los-propositos-ano-nuevo-implican-ir-bien-equipado-esta-bolsa-deporte-puma-te-pone-mas-facil_7076460_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b29c06775a4a1-59728415.png",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "20minutos",
+      "fuenteTitle": "20minutos",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "BBVA se blinda ante la IA: si un agente se equivoca, la responsabilidad es tuya",
+      "url": "https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/bbva-se-blinda-ia-agente-se-equivoca-responsabilidad-es-tuya_202612226b2aa0f0a7447d0a78c83789.html",
+      "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/04/21/3C216C3D-65FC-4396-83EB-1C1413E3F227/96.jpg?crop=1920,1080,x0,y50&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+      "fecha": "2026-12-22T17:00:00.000Z",
       "fuenteId": "andro4all",
       "fuenteTitle": "Andro4all",
       "categorias": [
@@ -128,10 +288,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Álvaro Toledo, experto en decoración: \"Así sirvo el marisco en Navidad para mantenerlo fresco durante toda la cena\"",
-      "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/alvaro-toledo-experto-decoracion-sirvo-marisco-navidad-mantenerlo-fresco-toda-cena-1qrt_4489538/",
-      "imagen": "https://images.ecestaticos.com/lpES8-pdpTDV8-iAMwnz_PKR5bE=/0x0:724x483/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffd9%2F234%2F32d%2Ffd923432de91c5b1db9c4f648b8da368.jpg",
-      "fecha": "2026-12-22T16:30:00.000Z",
+      "titulo": "Los pescadores coinciden: \"Los crustáceos grandes es mejor congelarlos ya cocidos, una vez fríos envuélvelos en un paño humedecido con el agua de cocción\"",
+      "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/los-pescadores-coinciden-crustaceos-grandes-mejor-congelarlos-cocidos-frios-envuelvelos-pano-humedecido-agua-coccion-1qrt_4489592/",
+      "imagen": "https://images.ecestaticos.com/kvctV19FrjlDH6gRFTiVym_ZuGI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8c8%2F44d%2Fb92%2F8c844db92b92a52e2d744a649584f426.jpg",
+      "fecha": "2026-12-22T17:00:00.000Z",
       "fuenteId": "el-confidencial-alma-corazon-vida",
       "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
       "categorias": [
@@ -142,260 +302,35 @@
       "idioma": "es"
     },
     {
-      "titulo": "Una juez consulta a la Fiscalía si investiga una denuncia contra Bono por tráfico de influencias",
-      "url": "https://theobjective.com/espana/tribunales/2026-12-22/juez-fiscalia-denuncia-hazte-oir-bono/",
-      "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/jose-bono-entrada-medina-tanger-mansion-469x317.jpg",
-      "fecha": "2026-12-22T16:29:28.000Z",
-      "fuenteId": "the-objective",
-      "fuenteTitle": "The Objective",
+      "titulo": "Enrique Iglesias, sobre cómo empezó con Anna Kournikova: \"Yo sabía que había una chispa, pero que íbamos a estar juntos 25 años después, no lo imaginaba\"",
+      "url": "https://www.harpersbazaar.com/es/famosas/el-estilo-de/a74770663/enrique-iglesias-anna-kournikova-pareja-relacion-entrevista-inicios/",
+      "imagen": "https://hips.hearstapps.com/hmg-prod/images/55197441-6418-45b8-ac22-1a50e30d9ebf.jpeg",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "harpers-bazaar-espana",
+      "fuenteTitle": "Harper's Bazaar España",
       "categorias": [
-        "actualidad",
-        "politica"
+        "moda"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "Ni ganando el Gordo de Navidad: por qué no sería suficiente para dejar de trabajar a los 50 años",
-      "url": "https://as.com/actualidad/sorteos/ni-ganando-el-gordo-de-navidad-por-que-no-seria-suficiente-para-dejar-de-trabajar-a-los-50-anos-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/FIP6QAEGZBMLDPL5G3HZYIV4AI.jpg?auth=2a61142a2fb841762699570bca9d4766699d56cdc5ff890b4a6c1b4dba103b61",
-      "fecha": "2026-12-22T16:29:21.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
+      "titulo": "Este espinosaurio sobrevivió a varios mordiscos en la cara. ¿Quién se atrevió a atacarlo?",
+      "url": "https://quo.eldiario.es/historia/q2612923470/este-espinosaurio-sobrevivio-a-varios-mordiscos-en-la-cara-quien-se-atrevio-a-atacarlo",
+      "imagen": "https://www.youtube.com/embed/8cdpWTrgAPI",
+      "fecha": "2026-12-22T17:00:00.000Z",
+      "fuenteId": "quo",
+      "fuenteTitle": "Quo",
       "categorias": [
-        "deportes"
+        "ciencia",
+        "tecnologia"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "Intenta demostrar que la policía de GTA 6 no es tonta y acaba provocando la muerte de un perro y un debate de 800 comentarios",
-      "url": "https://www.vidaextra.com/accion/intenta-demostrar-que-policia-gta-6-no-tonta-acaba-provocando-muerte-perro-debate-800-comentarios",
-      "imagen": "https://i.blogs.es/5bef17/gta-6/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:27:12.000Z",
-      "fuenteId": "vidaextra",
-      "fuenteTitle": "Vida Extra",
-      "categorias": [
-        "tecnologia",
-        "entretenimiento"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El hijastro de Oubiña distribuía en coches con dobles fondos la cocaína de Sito Miñanco",
-      "url": "https://www.abc.es/espana/galicia/hijastro-oubina-distribuia-coches-dobles-fondos-cocaina-20261222171647-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/armenteira-RyFUipeWfoyJ4YcQ6qz1j4H-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:26:47.000Z",
-      "fuenteId": "abc-espana",
-      "fuenteTitle": "ABC - España",
-      "categorias": [
-        "politica",
-        "actualidad"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El primer ministro groenlandés reta a Trump pese a temer un secuestro a lo Maduro: \"No posee NADA de Groenlandia\"",
-      "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979566247289.jpg",
-      "fecha": "2026-12-22T16:24:41.000Z",
-      "fuenteId": "el-mundo-internacional",
-      "fuenteTitle": "El Mundo - Internacional",
-      "categorias": [
-        "internacional",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Dro pide sitio",
-      "url": "https://as.com/futbol/internacional/dro-pide-sitio-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHS337OL4JJZPEK7ZIU4YISXNU.jpg?auth=bc659df7344cf19233e333f5006c60ed4a1f7727c49e0978e8aa4bd6124cb531",
-      "fecha": "2026-12-22T16:23:52.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "La jueza decreta una nueva prórroga del secreto de sumario del accidente ferroviario de Urda",
-      "url": "https://www.eldiario.es/castilla-la-mancha/social/jueza-decreta-nueva-prorroga-secreto-sumario-accidente-ferroviario-urda_1_13754425.html",
-      "imagen": "https://static.eldiario.es/clip/6ba951e3-543b-4d6c-b99d-21f766b8faa8_16-9-discover-aspect-ratio_default_0.jpg",
-      "fecha": "2026-12-22T16:23:23.000Z",
-      "fuenteId": "eldiario-es",
-      "fuenteTitle": "elDiario.es",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Clamor masivo ante este momento visto en 'La Revuelta' con el público del programa de TVE: \"Orgullo absoluto\"",
-      "url": "https://eltelevisero.huffingtonpost.es/2026/12/clamor-masivo-ante-este-momento-visto-en-la-revuelta-con-el-publico-del-programa-de-tve-orgullo-absoluto/",
-      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f44f.png",
-      "fecha": "2026-12-22T16:22:53.000Z",
-      "fuenteId": "el-televisero",
-      "fuenteTitle": "El Televisero",
-      "categorias": [
-        "entretenimiento"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Peque, operado en Madrid de su grave lesión de rodilla",
-      "url": "https://www.mundodeportivo.com/futbol/sevilla/20261222/1004266082/peque-operado-madrid-grave-lesion-rodilla.html",
-      "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b222eb9896b3.jpeg",
-      "fecha": "2026-12-22T16:22:39.000Z",
-      "fuenteId": "mundo-deportivo",
-      "fuenteTitle": "Mundo Deportivo",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El PP pide explicaciones a Page y al PSOE tras la apertura de diligencias judiciales contra Bono",
-      "url": "https://www.abc.es/espana/castilla-la-mancha/pp-pide-explicaciones-page-psoe-tras-apertura-20261222172237-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/Carolina%20Agudo%20PP-RZsOqrLVb5a3QN1xaTrHseJ-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:22:38.000Z",
-      "fuenteId": "abc-espana",
-      "fuenteTitle": "ABC - España",
-      "categorias": [
-        "politica",
-        "actualidad"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Córdoba pierde 9.000 turistas y 18.000 noches de hotel por el accidente de Urda",
-      "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-pierde-9000-turistas-18000-noches-hotel-20261222172136-nts.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520410842-Ryk6IN9NYQjKuEga03J3NII-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:22:37.000Z",
-      "fuenteId": "abc-espana",
-      "fuenteTitle": "ABC - España",
-      "categorias": [
-        "politica",
-        "actualidad"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El PP recorta las vacaciones de la Asamblea de Murcia para forzar la reforma de la Ley del Mar Menor",
-      "url": "https://www.eldiario.es/murcia/politica/pp-recorta-vacaciones-asamblea-murcia-forzar-reforma-ley-mar-menor_1_13754288.html",
-      "imagen": "https://static.eldiario.es/clip/abfb55d8-68bd-4464-bf5b-de940cb8cc45_16-9-discover-aspect-ratio_default_0.jpg",
-      "fecha": "2026-12-22T16:22:30.000Z",
-      "fuenteId": "eldiario-es",
-      "fuenteTitle": "elDiario.es",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Torres define como «modélico» el traspaso de poderes pese a las críticas de PP y Vox",
-      "url": "https://theobjective.com/espana/politica/2026-12-22/torres-modelico-traspaso-poderes-criticas/",
-      "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/10/victor-angel-torres-469x317.jpg",
-      "fecha": "2026-12-22T16:22:02.000Z",
-      "fuenteId": "the-objective",
-      "fuenteTitle": "The Objective",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Movistar Plus anuncia el regreso de una de sus series españolas más aplaudidas por la crítica: llega el 11 de febrero",
-      "url": "https://www.mundodeportivo.com/elotromundo/television/20261222/1004266081/movistar-plus-anuncia-estreno-segunda-temporada-series-espanolas-mas-aplaudidas-publico-critica-llega-11-febrero-tvp-dct.html",
-      "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/22/6b2aa169eace0.jpeg",
-      "fecha": "2026-12-22T16:21:13.000Z",
-      "fuenteId": "mundo-deportivo",
-      "fuenteTitle": "Mundo Deportivo",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Jorge Buxadé (Vox) afronta sus Navidades más amargas a sus 51 años: «Mi mujer, Ana, está sufriendo con todo esto; he hablado con mis cuatro hijos para que estén tranquilos»",
-      "url": "https://theobjective.com/gente/2026-12-22/jorge-buxade-vox-afronta-sus-navidades-mas-amargadas-a-sus-51-anos-mi-mujer-esta-sufriendo-con-todo-esto-he-hablado-con-mis-cuatro-hijos-para-que-esten-tranquilos/",
-      "imagen": "https://www.youtube.com/embed/JTaU-4b0V3k",
-      "fecha": "2026-12-22T16:20:37.000Z",
-      "fuenteId": "the-objective",
-      "fuenteTitle": "The Objective",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Buurmeester, un misterio de un millón",
-      "url": "https://as.com/futbol/segunda/buurmeester-un-misterio-de-un-millon-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/JLGTHAHXB5GUXGTYM74UYH2ZJY.JPG?auth=3bb87bb99afc5506f977848a034a9e22baffa287004f6224ae01a793213e46f1",
-      "fecha": "2026-12-22T16:19:19.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "La indignación de las víctimas de Angrois por el indulto a García Ortiz: \"Hay más rabia contra él que por el maquinista\"",
-      "url": "https://www.elespanol.com/reportajes/20261222/indignacion-victimas-angrois-indulto-garcia-ortiz-rabia-maquinista/1003744503994_0.html",
-      "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430600.jpg?p=c:3602:2028:nowe:287:79/w:1706/h:960&h=bUkPha_6",
-      "fecha": "2026-12-22T16:19:05.000Z",
-      "fuenteId": "el-espanol",
-      "fuenteTitle": "El Español",
-      "categorias": [
-        "actualidad"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Karla Sofía Gascón, sobre su polémica en ‘La Revuelta’: “A veces me paso de graciosa”",
-      "url": "https://as.com/tikitakas/television/karla-sofia-gascon-sobre-su-polemica-en-la-revuelta-a-veces-me-paso-de-graciosa-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/S4ZEMEONGRF5HCK4ZPT76KACKY.jpg?auth=7e17de298c7a2e0b264b9b294743c21df2e9425291bd59add9fefcaaeecb3f37",
-      "fecha": "2026-12-22T16:16:49.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "‘Carl el Mazmorrero’ tendrá película y ya ha encontrado al director perfecto: Carl y Donut darán el salto al cine",
-      "url": "https://as.com/meristation/cine/carl-el-mazmorrero-tendra-pelicula-y-ya-ha-encontrado-al-director-perfecto-carl-y-donut-daran-el-salto-al-cine-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/GWIMTIZ3EJF4PGF2KYUFRJGXOA.jpg?auth=6b6fafe63cc3f114036f222a422ab3de1585f69e61daa76ac58928f2aa579f8a",
-      "fecha": "2026-12-22T16:16:11.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Albert Valera, manager de Jorge Martín: \"Se me rompió el corazón\"",
-      "url": "https://www.mundodeportivo.com/motor/motogp/20261222/1004266079/albert-valera-manager-jorge-martin-me-rompio-corazon-cayo-sabado-phillip-island-me-vino-mundo-encima-convencido-cien-cien-ganaria-titulo-motogp-regularidad-sometiendo-marc-marquez-presion-golpeando-martillo-smd.html",
-      "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/22/6b2a9cb8380d9.jpeg",
-      "fecha": "2026-12-22T16:15:45.000Z",
-      "fuenteId": "mundo-deportivo",
-      "fuenteTitle": "Mundo Deportivo",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
-      "url": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
-      "imagen": "https://i.blogs.es/e26886/proyector-de-xiaomi/1024_2000.jpeg",
-      "fecha": "2026-12-22T16:15:17.000Z",
+      "titulo": "Un fuerte terremoto de 4,5 en la escala Richter vuelve a sacudir Granada y parte de Málaga",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/fuerte-terremoto-4-5-escala-richter-vuelve-a-sacudir-granada-parte-malaga",
+      "imagen": "https://i.blogs.es/6d17d0/pexels-ramonkaphotography-38177286/1024_2000.jpeg",
+      "fecha": "2026-12-22T17:00:00.000Z",
       "fuenteId": "xataka",
       "fuenteTitle": "Xataka",
       "categorias": [
@@ -405,22 +340,36 @@
       "idioma": "es"
     },
     {
-      "titulo": "Jenni Hermoso, tras la confirmación de la condena a Rubiales: \"Después de más de tres años, por fin puedo decirlo, y con todas las letras y en mayúsculas: SE ACABÓ\"",
-      "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/jenni-hermoso-confirmacion-condena-rubiales-tres-anos-decirlo-todas-letras-mayusculas-acabo-20261222_3498785.html",
-      "imagen": "https://imagenes.cope.es/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2aa0bc0d4e7.r_d.994-519-0.jpeg",
-      "fecha": "2026-12-22T16:15:10.000Z",
-      "fuenteId": "cope-extremadura",
-      "fuenteTitle": "COPE Extremadura",
+      "titulo": "El vídeo de una diputada húngara “rindiendo homenaje” a Viktor Orbán con un crucifijo y una ristra de ajos es IA",
+      "url": "https://www.newtral.es/bulo-diputada-hungara-ajo-crucifijo/20261222/",
+      "imagen": "https://www.newtral.es/wp-content/uploads/2026/12/Cartela-Fake-76-1024x576.jpg",
+      "fecha": "2026-12-22T16:59:43.000Z",
+      "fuenteId": "newtral",
+      "fuenteTitle": "Newtral",
       "categorias": [
-        "local"
+        "politica",
+        "actualidad"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "El Mubag repasa en La Lonja cuatro décadas de creación con 185 obras de múltiples formatos",
-      "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/mubag-repasa-lonja-cuatro-decadas-creacion-185-20261222171246-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/exposicion-arte-contemporaneo-lonja-R4ZeFBhD5iSVDIDMjPXeqJJ-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:14:46.000Z",
+      "titulo": "La plataforma de streaming para Smart TV especializada en la Navidad se actualiza con canales gratis, películas y series",
+      "url": "https://www.adslzone.net/noticias/tecnologia/christmas-plus-streaming-navidad-canales-gratis/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/Christmas-Plus-interfaz-Smart-TV-television.jpg",
+      "fecha": "2026-12-22T16:59:16.000Z",
+      "fuenteId": "adslzone",
+      "fuenteTitle": "ADSLZone",
+      "categorias": [
+        "tecnologia",
+        "entretenimiento"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Feijóo alaba «el compromiso con la libertad» de Álvarez de Toledo para ser una «gran» presidenta del Congreso",
+      "url": "https://www.abc.es/espana/feijoo-alaba-compromiso-libertad-alvarez-toledo-gran-20261222175708-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1519032667-RGJnViwXuipp54XYiGMRY2O-1200x840@diario_abc.jpg",
+      "fecha": "2026-12-22T16:58:44.000Z",
       "fuenteId": "abc-espana",
       "fuenteTitle": "ABC - España",
       "categorias": [
@@ -430,168 +379,25 @@
       "idioma": "es"
     },
     {
-      "titulo": "La nueva Serbia hace limpieza con la detención del alcalde de Belgrado y un ex primer ministro por fraude fiscal y corrupción",
-      "url": "https://elpais.com/internacional/2026-12-22/la-nueva-serbia-hace-limpieza-con-la-detencion-del-alcalde-de-belgrado-y-un-ex-primer-ministro-por-fraude-fiscal-y-corrupcion.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/KW3WPOXUDRPYVKWDQWA2HUZI4I.jpg?auth=b164d3e37274a3773f9c656548eb1689681520fa6e3f842b693ef480d536d590",
-      "fecha": "2026-12-22T16:14:15.000Z",
-      "fuenteId": "el-pais",
-      "fuenteTitle": "El País",
+      "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
+      "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
+      "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9d9/live/dcc9c140-fe29-11f1-8a12-ff4890b186c7.jpg",
+      "fecha": "2026-12-22T16:58:23.000Z",
+      "fuenteId": "bbc-mundo",
+      "fuenteTitle": "BBC News Mundo",
       "categorias": [
-        "actualidad",
-        "tecnologia",
-        "ciencia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Varios heridos por las cargas de los Mossos durante la huelga de limpieza en Badalona: \"Las cosas no se solucionan así\"",
-      "url": "https://www.eldiario.es/catalunya/heridos-cargas-mossos-durante-huelga-limpieza-badalona-cosas-no-solucionan_1_13754090.html",
-      "imagen": "https://static.eldiario.es/clip/f6b727c4-6713-48a6-9455-04cc785c7430_16-9-discover-aspect-ratio_default_0_x516y329.jpg",
-      "fecha": "2026-12-22T16:13:33.000Z",
-      "fuenteId": "eldiario-es",
-      "fuenteTitle": "elDiario.es",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ana Duato sorprende en Madrid con look de estilo campestre con pantalones de cuadros y jersey de punto",
-      "url": "https://www.elle.com/es/star-style/el-estilo-de/a74771679/ana-duato-look-campestre-pantalones-cuadros-jersey/",
-      "imagen": "https://hips.hearstapps.com/hmg-prod/images/9690a786-dc12-4be5-86de-3f745b5e5686.jpg",
-      "fecha": "2026-12-22T16:13:00.000Z",
-      "fuenteId": "elle-espana",
-      "fuenteTitle": "Elle España",
-      "categorias": [
-        "moda"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
-      "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/AZ4LEWPUCRJPBDDDNAVV5W5UAM.jpg?auth=99ab7f6692a44ee020898a7b3a396e3914ca2b4f8a6e4f4ef3238db5a488d841",
-      "fecha": "2026-12-22T16:12:32.000Z",
-      "fuenteId": "el-pais",
-      "fuenteTitle": "El País",
-      "categorias": [
-        "actualidad",
-        "tecnologia",
-        "ciencia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "La represión de Bukele en El Salvador llega a los despachos en Europa",
-      "url": "https://elpais.com/internacional/2026-12-22/la-represion-de-bukele-en-el-salvador-llega-a-los-despachos-en-europa.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/SYID6XL2TFD6VCOOZVHQGRX5HY.jpeg?auth=60a1724ff50ba4f85b55013e72e9c0a7727d4a5d143625334ad1a7b18f4c53f8",
-      "fecha": "2026-12-22T16:11:51.000Z",
-      "fuenteId": "el-pais",
-      "fuenteTitle": "El País",
-      "categorias": [
-        "actualidad",
-        "tecnologia",
-        "ciencia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "De estrellitas de kétchup a Doritos o Ruffles de jamón: los seis turrones más virales de España que arrasan esta Navidad",
-      "url": "https://as.com/tikitakas/gastronomia/de-estrellitas-de-ketchup-a-doritos-o-ruffles-de-jamon-los-seis-turrones-mas-virales-de-espana-que-arrasan-esta-navidad-f202612-n/",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZOIF4VU2BEVVCG2ZZDDWZUGUY.jpeg?auth=5ed782df58b10f5c6f2924d856c724e6766d223011adf42818aa90667542b7be",
-      "fecha": "2026-12-22T16:11:37.000Z",
-      "fuenteId": "as",
-      "fuenteTitle": "AS",
-      "categorias": [
-        "deportes"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "La muerte de Maradona ya tiene sentencia: 10 años de prisión para el médico que le atendió",
-      "url": "https://www.hola.com/actualidad/20261222942520/la-muerte-de-maradona-ya-tiene-sentencia-10-anos-de-prision-para-su-medico/",
-      "imagen": "https://www.hola.com/horizon/landscape/09a77460af54-gettyimages-1211050457.jpg",
-      "fecha": "2026-12-22T16:10:42.000Z",
-      "fuenteId": "hola",
-      "fuenteTitle": "¡Hola!",
-      "categorias": [
-        "corazon",
-        "moda"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Justicia argentina condena a seis miembros del equipo médico de Maradona en el juicio por su muerte",
-      "url": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html",
-      "imagen": "https://static.eldiario.es/clip/331b01f4-efa9-4cdd-b467-5cc9e1defcbf_16-9-discover-aspect-ratio_default_0_x934y476.jpg",
-      "fecha": "2026-12-22T16:10:32.000Z",
-      "fuenteId": "eldiario-es",
-      "fuenteTitle": "elDiario.es",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Un segundo premio contra la leucemia que desborda de alegría a Caudete (Albacete): \"Mi madre va a vivir la vida como se merece\"",
-      "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a831afc6c83032b8b458b.html",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979475455133.jpg",
-      "fecha": "2026-12-22T16:10:26.000Z",
-      "fuenteId": "el-mundo",
-      "fuenteTitle": "El Mundo",
-      "categorias": [
-        "actualidad",
-        "tecnologia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "El fondo más famoso de Windows XP vuelve en forma de regalo para Windows 11",
-      "url": "https://www.profesionalreview.com/2026/12/22/fondo-windows-xp-windows-11/",
-      "imagen": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Windows-XP-nuevo-fondo.jpg",
-      "fecha": "2026-12-22T16:10:11.000Z",
-      "fuenteId": "profesional-review",
-      "fuenteTitle": "Profesional Review",
-      "categorias": [
-        "tecnologia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Frente Amplio escoge a la senadora de IU por Asturias como su representante en la Mesa de la Cámara Alta",
-      "url": "https://www.europapress.es/nacional/noticia-frente-amplio-escoge-senadora-iu-asturias-representante-mesa-camara-alta-20261222171000.html",
-      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222171000_120.jpg",
-      "fecha": "2026-12-22T16:10:00.000Z",
-      "fuenteId": "europa-press-sucesos",
-      "fuenteTitle": "Europa Press - Sucesos",
-      "categorias": [
-        "sucesos",
+        "internacional",
         "actualidad"
       ],
       "idioma": "es"
     },
     {
-      "titulo": "La Justicia argentina condena a 10 años de cárcel al médico de Maradona por su muerte",
-      "url": "https://theobjective.com/internacional/2026-12-22/justicia-argentina-carcel-medico-maradona/",
-      "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/10/muerte-maradona-9-10-469x317.jpg",
-      "fecha": "2026-12-22T16:09:39.000Z",
-      "fuenteId": "the-objective",
-      "fuenteTitle": "The Objective",
-      "categorias": [
-        "actualidad",
-        "politica"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Un joven se estrella contra un taller mientras practicaba con el coche de su padre",
-      "url": "https://www.abc.es/espana/comunidad-valenciana/joven-estrella-taller-practicaba-coche-padre-20261222170806-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/coche-alboraya-RTTQhJGwd6M3siNqAQOuw8H-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:08:51.000Z",
-      "fuenteId": "abc-espana",
-      "fuenteTitle": "ABC - España",
+      "titulo": "Esta foto de niñas con hiyab en el Sorteo de Navidad de 2026 está hecha con IA",
+      "url": "https://www.newtral.es/no-ninas-sorteo-navidad-hiyab/20261222/",
+      "imagen": "https://www.newtral.es/wp-content/uploads/2026/12/Diseno-sin-titulo-60-1024x576.jpg",
+      "fecha": "2026-12-22T16:57:47.000Z",
+      "fuenteId": "newtral",
+      "fuenteTitle": "Newtral",
       "categorias": [
         "politica",
         "actualidad"
@@ -599,22 +405,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Es definitivo: se aplaza Verifactu para los autónomos hasta 2028",
-      "url": "https://www.abc.es/economia/cuentas-corrientes/hacienda-acelera-declaracion-anual-iva-retraso-verifactu-20261222132423-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/11/24/arcadi-espana24nov-RM9nTJFOBL6DNkImyld1EeK-1200x840@diario_abc.jpg",
-      "fecha": "2026-12-22T16:08:40.000Z",
-      "fuenteId": "abc-economia",
-      "fuenteTitle": "ABC - Economía",
-      "categorias": [
-        "economia"
-      ],
-      "idioma": "es"
-    },
-    {
-      "titulo": "Volúmenes nocturnos se moderan con la entrada de grandes bolsas, según el director ejecutivo de RQD Clearing",
-      "url": "https://es.investing.com/news/stock-market-news/volumenes-nocturnos-se-moderan-con-la-entrada-de-grandes-bolsas-segun-el-director-ejecutivo-de-rqd-clearing-3972876",
-      "imagen": "https://content-media.investing.com/news/LYNXMPEM18123_1200_L.jpg",
-      "fecha": "2026-12-22T16:08:23.000Z",
+      "titulo": "¿Por qué caen hoy las acciones de SanDisk?",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3972894",
+      "imagen": "",
+      "fecha": "2026-12-22T16:57:27.000Z",
       "fuenteId": "investing-es-noticias",
       "fuenteTitle": "Investing.com España - Noticias",
       "categorias": [
@@ -623,15 +417,211 @@
       "idioma": "es"
     },
     {
-      "titulo": "El calvo de la suerte de Michelin: \"Yo no he hecho nada, el destino ha querido que tocara aquí\"",
-      "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979554882782.jpg",
-      "fecha": "2026-12-22T16:08:11.000Z",
-      "fuenteId": "el-mundo",
-      "fuenteTitle": "El Mundo",
+      "titulo": "Jenni Hermoso, tras la sentencia: «Después de más de tres años, por fin puedo decirlo. Se acabó»",
+      "url": "https://www.abc.es/deportes/futbol/jenni-hermoso-tras-sentencia-despues-tres-anos-20261222175725-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/22/1473245507-kIO-U401019705088YwB-1200x840@diario_abc.jpg",
+      "fecha": "2026-12-22T16:57:26.000Z",
+      "fuenteId": "abc-deportes",
+      "fuenteTitle": "ABC - Deportes",
+      "categorias": [
+        "deportes"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Luciano Zaccara: \"Lo que tiene que hacer Eisenkot es recuperar la relación de Israel con EE. UU.\"",
+      "url": "https://www.france24.com/es/video/20261222-luciano-zaccara-lo-que-tiene-que-hacer-eisenkot-es-recuperar-la-relaci%C3%B3n-de-israel-con-ee-uu",
+      "imagen": "https://s.france24.com/media/display/e9ee5d7a-fe21-11f1-89f8-93f4f5b28d02/w:1024/p:16x9/ES-20261222-100209-100826-CS-01.jpg",
+      "fecha": "2026-12-22T16:56:54.000Z",
+      "fuenteId": "france24-espanol",
+      "fuenteTitle": "France 24 Español",
+      "categorias": [
+        "internacional",
+        "politica"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Quién es hoy la invitada de 'La Revuelta', el programa de David Broncano, el martes 22 de diciembre de 2026 en La 1 de TVE",
+      "url": "https://eltelevisero.huffingtonpost.es/2026/12/quien-es-hoy-la-invitada-de-la-revuelta-el-programa-de-david-broncano-el-martes-22-de-diciembre-de-2026-en-la-1-de-tve/",
+      "imagen": "https://eltelevisero.huffingtonpost.es/wp-content/uploads/2026/12/641636C4-7CCA-48CC-A096-6902BC1D50E4-150x100.jpeg",
+      "fecha": "2026-12-22T16:56:40.000Z",
+      "fuenteId": "el-televisero",
+      "fuenteTitle": "El Televisero",
+      "categorias": [
+        "entretenimiento"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "El IBEX 35 escala hasta los 19.300 puntos y mantiene vivo el rally de Navidad",
+      "url": "https://www.finanzas.com/ibex-35/ibex-35-escala-19-300-puntos-mantiene-vivo-rally-navidad.html",
+      "imagen": "",
+      "fecha": "2026-12-22T16:56:35.000Z",
+      "fuenteId": "finanzas-com",
+      "fuenteTitle": "Finanzas.com",
+      "categorias": [
+        "economia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Terremoto de escala 4,5 con epicentro en Alhama de Granada sacude la provincia",
+      "url": "https://www.abc.es/espana/andalucia/granada/terremoto-escala-epicentro-alhama-granada-sacude-provincia-20261222174037-nts.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/WhatsApp%20Image%202026-12-22%20at%2017.38.15-k5JD-U401019328514ljB-1200x840@diario_abc.jpeg",
+      "fecha": "2026-12-22T16:56:32.000Z",
+      "fuenteId": "abc",
+      "fuenteTitle": "ABC",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "¿Por qué cae hoy la acción de Advanced Micro Devices?",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-advanced-micro-devices-93CH-3972893",
+      "imagen": "https://content-media.investing.com/news/moved_LYNXMPEJ430SF_L.jpg",
+      "fecha": "2026-12-22T16:55:42.000Z",
+      "fuenteId": "investing-es-noticias",
+      "fuenteTitle": "Investing.com España - Noticias",
+      "categorias": [
+        "economia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Jenni Hermoso, tras la condena del Supremo a Rubiales: \"Después de más de tres años por fin puedo decirlo: se acabó\"",
+      "url": "https://www.elespanol.com/deportes/futbol/20261222/jenni-hermoso-condena-supremo-rubiales-despues-anos-fin-puedo-decirlo-acabo/1003744504513_0.html",
+      "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/10800858.jpg?p=w:1706/h:960&h=TITlfjDb",
+      "fecha": "2026-12-22T16:55:33.000Z",
+      "fuenteId": "el-espanol",
+      "fuenteTitle": "El Español",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Más de 30 años después, encuentran una demo de la consola que Nintendo y Sony nunca lanzaron",
+      "url": "https://hardzone.es/noticias/equipos/encuentran-demo-consola-nintendo-playstation/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/nintendo-playstation.jpg",
+      "fecha": "2026-12-22T16:55:10.000Z",
+      "fuenteId": "hardzone",
+      "fuenteTitle": "HardZone",
+      "categorias": [
+        "tecnologia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Mañueco da por demostrado que no tiene «nada que ver» con la trama eólica: «Mi honestidad y honorabilidad están fuera de duda»",
+      "url": "https://www.abc.es/espana/castilla-leon/manueco-demostrado-ver-trama-eolica-honestidad-honorabilidad-20261222175458-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/_08MAX202612763029-RqallxeeS74XszTJqgMO5tL-1200x840@diario_abc.jpeg",
+      "fecha": "2026-12-22T16:54:59.000Z",
+      "fuenteId": "abc-espana",
+      "fuenteTitle": "ABC - España",
+      "categorias": [
+        "politica",
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "¿Por qué cae hoy la acción de Marvell Technology?",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-marvell-technology-93CH-3972892",
+      "imagen": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg",
+      "fecha": "2026-12-22T16:54:36.000Z",
+      "fuenteId": "investing-es-noticias",
+      "fuenteTitle": "Investing.com España - Noticias",
+      "categorias": [
+        "economia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Chubb comprará ASSA Seguros por 1.200 millones de dólares para crecer en Centroamérica",
+      "url": "https://es.investing.com/news/company-news/chubb-comprara-assa-seguros-por-1200-millones-de-dolares-para-crecer-en-centroamerica-93CH-3972891",
+      "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM6K1WH_L.jpg",
+      "fecha": "2026-12-22T16:54:00.000Z",
+      "fuenteId": "investing-es-noticias",
+      "fuenteTitle": "Investing.com España - Noticias",
+      "categorias": [
+        "economia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Un terremoto de 4,5 sacude gran parte de la provincia de Granada",
+      "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/JFHHLF4TAJDWFC3TOQ3SXBBO5Y.jpg?auth=6ae289d2c6b8471872dd68b0a6b0719822f910e132fc96f57669aff1ef039ea1",
+      "fecha": "2026-12-22T16:53:49.000Z",
+      "fuenteId": "el-pais",
+      "fuenteTitle": "El País",
       "categorias": [
         "actualidad",
-        "tecnologia"
+        "tecnologia",
+        "ciencia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Registrado un terremoto de magnitud 4,5 con epicentro en Alhama de Granada que se ha sentido en Málaga",
+      "url": "https://www.20minutos.es/andalucia/granada/registrado-un-terremoto-magnitud-4-5-con-epicentro-alhama-granada_7076863_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/22/6b2aaa4110a328-39943610.r_d.741-662-12800.jpeg",
+      "fecha": "2026-12-22T16:53:12.000Z",
+      "fuenteId": "20minutos",
+      "fuenteTitle": "20minutos",
+      "categorias": [
+        "actualidad"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "¿Por qué caen hoy las acciones de Lumentum?",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lumentum-93CH-3972890",
+      "imagen": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg",
+      "fecha": "2026-12-22T16:53:02.000Z",
+      "fuenteId": "investing-es-noticias",
+      "fuenteTitle": "Investing.com España - Noticias",
+      "categorias": [
+        "economia"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "El nutricionista de Pogacar desvela los 'caprichos' post carrera del UAE",
+      "url": "https://www.mundodeportivo.com/solobici/20261222/1004266092/gorka-nutricionista-pogacar-bocadillos-jamon-prohibidos-carrera-comidas-post-ejercicio-pizza-hamburguesa-bocata-jamon-no-aburrido.html",
+      "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/21/6b2965c693975.jpeg",
+      "fecha": "2026-12-22T16:52:58.000Z",
+      "fuenteId": "mundo-deportivo",
+      "fuenteTitle": "Mundo Deportivo",
+      "categorias": [
+        "deportes"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Mounir Nasraoui, 40 años, padre de Lamine Yamal: \"Me han tocado 60.000 euros en la Lotería de Navidad\"",
+      "url": "https://www.elespanol.com/corazon/20261222/mounir-nasraoui-anos-padre-lamine-yamal-tocado-euros-loteria-navidad/1003744504451_0.html",
+      "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430689.jpg?p=c:1727:975:nowe:75:79/w:1706/h:960&h=kWvFBcAy",
+      "fecha": "2026-12-22T16:52:49.000Z",
+      "fuenteId": "jaleos",
+      "fuenteTitle": "Jaleos",
+      "categorias": [
+        "corazon",
+        "entretenimiento"
+      ],
+      "idioma": "es"
+    },
+    {
+      "titulo": "Tribunal de apelaciones de EE.UU. ordena revisar el slot de Alaska Airlines en el aeropuerto Reagan",
+      "url": "https://es.investing.com/news/stock-market-news/tribunal-de-apelaciones-de-eeuu-ordena-revisar-el-slot-de-alaska-airlines-en-el-aeropuerto-reagan-93CH-3972889",
+      "imagen": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg",
+      "fecha": "2026-12-22T16:52:16.000Z",
+      "fuenteId": "investing-es-noticias",
+      "fuenteTitle": "Investing.com España - Noticias",
+      "categorias": [
+        "economia"
       ],
       "idioma": "es"
     }
