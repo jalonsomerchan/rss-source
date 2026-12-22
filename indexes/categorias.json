@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T03:27:18.246Z",
+  "generado": "2026-12-22T03:42:19.319Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,32 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Lotería de Navidad 2026, en directo: el Gordo, números premiados, dónde ha caído y comprobar décimo",
+        "url": "https://www.huffingtonpost.es/loterias/loteria-de-navidad/loteria-navidad-2026-directo-gordo-numeros-premiados-donde-caido-comprobar-decimo-f202612-d.html",
+        "imagen": "",
+        "fecha": "2026-12-22T03:11:57.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Cae en Ciudad Real un grupo que hizo pasar por ecológicos más de 8,5 millones de kilos de ajos y cebollas y ganó 9,5 millones de euros",
+        "url": "https://www.lavanguardia.com/sucesos/20261222/11714555/cae-ciudad-real-grupo-hizo-pasar-ecologicos-mas-8-5-millones-kilos-ajos-cebollas-gano-9-5-millones-euros.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b29e7327dc2a.r_d.830-448-0.jpeg",
+        "fecha": "2026-12-22T03:04:04.000Z",
+        "fuenteId": "la-vanguardia-sucesos",
+        "fuenteTitle": "La Vanguardia - Sucesos",
+        "categorias": [
+          "sucesos",
           "actualidad"
         ],
         "idioma": "es"
@@ -224,34 +250,22 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Cómo la guerra de Putin está destrozando a Rusia",
-        "url": "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/22/vveconomist_1200x840-k0cG-U40935719371y8B-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-22T00:20:43.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Por qué Trump solamente está interesado en perdonarse a sí mismo?",
-        "url": "https://www.abc.es/internacional/pedro-rodriguez-trump-interesado-perdonarse-20261222012035-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/21/1521842422-Rxw8r6RDUewshbR4VMzmBHP-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-22T00:20:35.000Z",
-        "fuenteId": "abc-internacional",
-        "fuenteTitle": "ABC - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "El Starship de SpaceX alcanza la órbita y despliega 24 satélites en su decimosexto vuelo de prueba",
+        "url": "https://www.20minutos.es/tecnologia/starship-spacex-alcanza-orbita-despliega-24-satelites-su-decimosexto-vuelo-prueba_7076457_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b29dfaa2b8cd2-44812901.jpeg",
+        "fecha": "2026-12-22T02:47:52.000Z",
+        "fuenteId": "20minutos-tecnologia",
+        "fuenteTitle": "20minutos - Tecnología",
+        "categorias": [
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Bruselas arremete contra la Ley MATCH de Estados Unidos, que amenaza con restringir la soberanía económica de Europa",
         "url": "https://elpais.com/economia/2026-12-21/bruselas-arremete-contra-la-ley-match-de-estados-unidos-que-amenaza-con-restringir-la-soberania-economica-de-europa.html",
@@ -513,20 +527,6 @@
           "tecnologia",
           "ciencia",
           "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-        "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/NU4XOZHSX5OAHFEHNCLUSGH7F4.jpg?auth=8805e9a707a687d2dc103bfb24e92411705cf0cf3bf6ee193b7c097eda6030b5",
-        "fecha": "2026-12-21T19:06:08.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
         ],
         "idioma": "es"
       }
@@ -1050,6 +1050,18 @@
     ],
     "deportes": [
       {
+        "titulo": "Lotería de Navidad 2026, sorteo en directo: ‘El Gordo’ y todos los premios, en vivo",
+        "url": "https://as.com/actualidad/sorteos/loteria-de-navidad-2026-sorteo-en-directo-el-gordo-y-todos-los-premios-en-vivo-f202612-d/",
+        "imagen": "https://img.asmedia.epimg.net/resizer/v2/M4M5KN54N5CZ3EK276AFLHVZLU.JPG?auth=26216b662c0a540bebdc7223535b28287deb34ea7dcbc763aec671ff7fb5c6ab",
+        "fecha": "2026-12-22T03:30:01.000Z",
+        "fuenteId": "as",
+        "fuenteTitle": "AS",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Dana White pone en duda el regreso de McGregor a la UFC: «Es más difícil cuanto más mayor y rico te haces»",
         "url": "https://www.abc.es/deportes/mma/dana-white-pone-duda-regreso-mcgregor-ufc-20261218014039-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/18/dana-white-mcgregor-RXDNo1dksi4iPawnMzryi9K-1200x840@diario_abc.jpg",
@@ -1276,21 +1288,129 @@
           "deportes"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Emery frustra a Xabi",
-        "url": "https://as.com/futbol/internacional/emery-frustra-a-xabi-f202612-n/",
-        "imagen": "https://img.asmedia.epimg.net/resizer/v2/AHLGKSOIQ5PX3EK2OEYYAGIT3A.jpg?auth=a7fc8ade786d49c9d22a552bab27839e59ac93aecd7e8325394933d199d2dc79",
-        "fecha": "2026-12-21T22:31:01.000Z",
-        "fuenteId": "as",
-        "fuenteTitle": "AS",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
       }
     ],
     "economia": [
+      {
+        "titulo": "Director de Arrowhead Mauro Ferrari vende 144.978 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-mauro-ferrari-vende-144978-dolares-en-acciones-93CH-3972100",
+        "imagen": "",
+        "fecha": "2026-12-22T03:22:06.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Arrowhead Pharmaceuticals vende acciones por 148.582 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-pharmaceuticals-vende-acciones-por-148582-dolares-93CH-3972099",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+        "fecha": "2026-12-22T03:21:31.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Arrowhead Adeoye Olukotun vende 362.377 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-adeoye-olukotun-vende-362377-dolares-en-acciones-93CH-3972098",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-22T03:21:17.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directora de Arrowhead vende acciones por valor de 199.283 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/directora-de-arrowhead-vende-acciones-por-valor-de-199283-dolares-93CH-3972097",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fecha": "2026-12-22T03:17:38.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Arrowhead Pharmaceuticals vende acciones por 181.000 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-pharmaceuticals-vende-acciones-por-181000-dolares-93CH-3972096",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-22T03:17:20.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Neuraxis Adrian Miranda vende 15.019 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-neuraxis-adrian-miranda-vende-15019-dolares-en-acciones-93CH-3972095",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-22T03:16:49.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CEO de NRXS vende 15.015 dólares en acciones de Neuraxis",
+        "url": "https://es.investing.com/news/insider-trading-news/el-ceo-de-nrxs-vende-15015-dolares-en-acciones-de-neuraxis-93CH-3972094",
+        "imagen": "",
+        "fecha": "2026-12-22T03:16:47.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Neil Subin compra 2,5 millones de dólares en acciones de Optimum Communications",
+        "url": "https://es.investing.com/news/insider-trading-news/neil-subin-compra-25-millones-de-dolares-en-acciones-de-optimum-communications-93CH-3972093",
+        "imagen": "",
+        "fecha": "2026-12-22T02:46:59.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo interino de Ultragenyx, Howard Horn, vende 87.040 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-interino-de-ultragenyx-howard-horn-vende-87040-dolares-en-acciones-93CH-3972092",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-22T02:46:53.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director ejecutivo de Protagonist Therapeutics vende 920.066 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-protagonist-therapeutics-vende-920066-dolares-en-acciones-93CH-3972091",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+        "fecha": "2026-12-22T02:46:46.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El director ejecutivo de Viant Technology vende 303.900 dólares en acciones",
         "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-viant-technology-vende-303900-dolares-en-acciones-93CH-3972088",
@@ -1410,129 +1530,22 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Andrés Millán, abogado y economista, sobre la paga extra de Navidad: “Vas a cobrar lo mismo en las 12 pagas que en las 14. Simplemente te pagan un poquito más cada seis meses”",
-        "url": "https://www.elconfidencial.com/economia/2026-12-22/abogado-economista-paga-extra-navidad-cobrar-mismo-1qrt_4488676/",
-        "imagen": "https://images.ecestaticos.com/58PYkOX5Yk8XDkkIL2p_P265iVw=/0x0:307x257/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F846%2F420%2Fb22%2F846420b22fd2f27b42c27e6789ef9e04.jpg",
-        "fecha": "2026-12-22T02:00:00.000Z",
-        "fuenteId": "el-confidencial-economia",
-        "fuenteTitle": "El Confidencial - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La FTC demanda a Roblox y a su director ejecutivo por engañar a los padres sobre la seguridad infantil",
-        "url": "https://es.investing.com/news/technology-news/la-ftc-demanda-a-roblox-y-a-su-director-ejecutivo-por-enganar-a-los-padres-sobre-la-seguridad-infantil-3972074",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEA610V5_M.jpg",
-        "fecha": "2026-12-22T01:45:26.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El petróleo mantiene ganancias ante ataques en Oriente Próximo",
-        "url": "https://es.investing.com/news/commodities-news/el-petroleo-mantiene-ganancias-ante-ataques-en-oriente-proximo-3972071",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEA601YK_M.jpg",
-        "fecha": "2026-12-22T01:36:11.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Corcept Therapeutics vende acciones por 1,21 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-corcept-therapeutics-vende-acciones-por-121-millones-de-dolares-93CH-3972070",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-22T01:32:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El CFO de Palantir vende acciones por 1,68 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-palantir-vende-acciones-por-168-millones-de-dolares-93CH-3972069",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEL440S3_L.jpg",
-        "fecha": "2026-12-22T01:31:51.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director ejecutivo de Agora compra 148.600 dólares en acciones de la empresa",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-agora-compra-148600-dolares-en-acciones-de-la-empresa-93CH-3972068",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-22T01:16:52.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Fondos de DCVC venden 5,03 millones de dólares en acciones de Agility Robotics",
-        "url": "https://es.investing.com/news/insider-trading-news/fondos-de-dcvc-venden-503-millones-de-dolares-en-acciones-de-agility-robotics-93CH-3972067",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-22T01:16:46.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "ARK de Cathie Wood vende acciones de Amazon y compra Archer Aviation",
-        "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-amazon-y-compra-archer-aviation-93CH-3972066",
-        "imagen": "https://content-media.investing.com/news/LYNXMPED6K1BJ_M.jpg",
-        "fecha": "2026-12-22T01:16:32.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La directora financiera de Arista Networks vende 263.160 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/la-directora-financiera-de-arista-networks-vende-263160-dolares-en-acciones-93CH-3972063",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-22T01:02:19.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El oro mantiene pérdidas mientras el petróleo aviva temores de inflación",
-        "url": "https://es.investing.com/news/commodities-news/el-oro-mantiene-perdidas-mientras-el-petroleo-aviva-temores-de-inflacion-3972065",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEC140H9_M.jpg",
-        "fecha": "2026-12-22T01:01:58.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Lotería de Navidad 2026, en directo: el Gordo, números premiados, dónde ha caído y comprobar décimo",
+        "url": "https://www.huffingtonpost.es/loterias/loteria-de-navidad/loteria-navidad-2026-directo-gordo-numeros-premiados-donde-caido-comprobar-decimo-f202612-d.html",
+        "imagen": "",
+        "fecha": "2026-12-22T03:11:57.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Consumo amplía la alerta por la presencia de semillas altamente tóxicas en productos de Carrefour, Bonpreu y otras marcas",
         "url": "https://www.huffingtonpost.es/sociedad/consumo-amplia-alerta-presencia-semillas-altamente-toxicas-productos-carrefour-bonpreu-marcas-f202612.html",
@@ -1767,19 +1780,6 @@
         "url": "https://www.cotilleo.es/2026/12/21/meghan-markle-looks-2026-california-541391/",
         "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Meghan-Markle-0.webp",
         "fecha": "2026-12-21T22:35:47.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La mansión Kris Jenner de Hidden Hills se enciende con un despliegue de luces blancas por Navidad",
-        "url": "https://www.cotilleo.es/2026/12/21/mansion-kris-jenner-hidden-hills-navidad-541385/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/mansion-kris-jenner-hidden-hills-navidad-portada-scaled.webp",
-        "fecha": "2026-12-21T22:35:28.000Z",
         "fuenteId": "cotilleo",
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
@@ -2318,6 +2318,19 @@
     ],
     "internacional": [
       {
+        "titulo": "Acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
+        "url": "https://www.dw.com/es/acusan-a-trump-de-conspirar-para-lanzar-operación-militar-en-cuba/a-80273351?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-22T03:08:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Corea del Norte: Kim Jong-un promete reforzar su arsenal nuclear",
         "url": "https://www.dw.com/es/corea-del-norte-kim-jong-un-promete-reforzar-su-arsenal-nuclear/a-80273336?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -2556,19 +2569,6 @@
         "url": "https://www.france24.com/es/video/20261221-jean-no%C3%ABl-barrot-pide-mantener-abierta-la-ayuda-a-gaza-en-medio-de-nuevos-ataques-israel%C3%ADes",
         "imagen": "https://s.france24.com/media/display/98a8fa76-fd89-11f1-b732-dda51d11c6f2/w:1024/p:16x9/ES-20261221-140143-140341-CS.jpg",
         "fecha": "2026-12-21T22:45:03.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Catherine Pollard: una guyanesa recomendada como secretaria general interina por el Consejo de Seguridad de la ONU",
-        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu",
-        "imagen": "https://s.france24.com/media/display/729b1fac-fd85-11f1-9d72-b345180e84f4/w:1024/p:16x9/AP26355304610992.jpg",
-        "fecha": "2026-12-21T22:40:21.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
         "categorias": [
@@ -3337,6 +3337,19 @@
     ],
     "politica": [
       {
+        "titulo": "Acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
+        "url": "https://www.dw.com/es/acusan-a-trump-de-conspirar-para-lanzar-operación-militar-en-cuba/a-80273351?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-22T03:08:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El pueblo de Salamanca donde aparecen estelas romanas en puertas, bodegas y jardines: su iglesia del siglo XV tiene varias en suelo, paredes y torre",
         "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-22/espadana-salamanca-estelas-romanas-iglesia-santa-ana_4483827/",
         "imagen": "https://images.ecestaticos.com/2mld3YhYx1Y7hRrs96bYbVA0J60=/0x0:2272x1665/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F462%2Fe89%2F666%2F462e89666509c212e095f5f0855205d0.jpg",
@@ -3575,19 +3588,6 @@
         "url": "https://www.france24.com/es/video/20261221-informe-desde-londres-condenan-a-cadena-perpetua-a-philip-young",
         "imagen": "https://s.france24.com/media/display/a1b25f50-fd8d-11f1-a107-dda51d11c6f2/w:1024/p:16x9/ES-20261221-140641-140832-CS.jpg",
         "fecha": "2026-12-21T22:52:44.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Italia registra la llegada de 800 migrantes en cinco días",
-        "url": "https://www.france24.com/es/video/20261221-italia-registra-la-llegada-de-800-migrantes-en-cinco-d%C3%ADas",
-        "imagen": "https://s.france24.com/media/display/56ea6cbc-fd90-11f1-9164-93f4f5b28d02/w:1024/p:16x9/ES-20261221-140858-141103-CS.jpg",
-        "fecha": "2026-12-21T22:51:20.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
         "categorias": [
@@ -3868,6 +3868,19 @@
     ],
     "sucesos": [
       {
+        "titulo": "Cae en Ciudad Real un grupo que hizo pasar por ecológicos más de 8,5 millones de kilos de ajos y cebollas y ganó 9,5 millones de euros",
+        "url": "https://www.lavanguardia.com/sucesos/20261222/11714555/cae-ciudad-real-grupo-hizo-pasar-ecologicos-mas-8-5-millones-kilos-ajos-cebollas-gano-9-5-millones-euros.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b29e7327dc2a.r_d.830-448-0.jpeg",
+        "fecha": "2026-12-22T03:04:04.000Z",
+        "fuenteId": "la-vanguardia-sucesos",
+        "fuenteTitle": "La Vanguardia - Sucesos",
+        "categorias": [
+          "sucesos",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
         "url": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
         "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221204212_120.jpg",
@@ -4113,22 +4126,34 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
-        "url": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
-        "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221111149_120.jpg",
-        "fecha": "2026-12-21T10:11:49.000Z",
-        "fuenteId": "europa-press-sucesos",
-        "fuenteTitle": "Europa Press - Sucesos",
-        "categorias": [
-          "sucesos",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Guía completa sobre las dependencias de paquetes deb",
+        "url": "https://ubunlog.com/guia-completa-sobre-las-dependencias-de-paquetes-deb/",
+        "imagen": "https://ubunlog.com/wp-content/uploads/2026/12/deb-dependency_pex37730212.jpg",
+        "fecha": "2026-12-22T03:24:38.000Z",
+        "fuenteId": "ubunlog",
+        "fuenteTitle": "Ubunlog",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El Starship de SpaceX alcanza la órbita y despliega 24 satélites en su decimosexto vuelo de prueba",
+        "url": "https://www.20minutos.es/tecnologia/starship-spacex-alcanza-orbita-despliega-24-satelites-su-decimosexto-vuelo-prueba_7076457_0.html",
+        "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b29dfaa2b8cd2-44812901.jpeg",
+        "fecha": "2026-12-22T02:47:52.000Z",
+        "fuenteId": "20minutos-tecnologia",
+        "fuenteTitle": "20minutos - Tecnología",
+        "categorias": [
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Mario is Missing! esconde un curioso fallo que puede dejar a Luigi atrapado para siempre en Alcatraz",
         "url": "https://www.nintenderos.com/2026/12/mario-is-missing-esconde-un-curioso-fallo-que-puede-dejar-a-luigi-atrapado-para-siempre-en-alcatraz/",
@@ -4360,31 +4385,6 @@
         "fuenteTitle": "El País",
         "categorias": [
           "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Starship de SpaceX supera con éxito la primera fase de su decimosexto vuelo de prueba",
-        "url": "https://www.elconfidencial.com/tecnologia/2026-12-21/starship-spacex-captura-etapas-starlink-1tps_4489794/",
-        "imagen": "https://images.ecestaticos.com/vG4qIVL4d4a_bsPeDbJPbpG4eEQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffb9%2Fb68%2F8fa%2Ffb9b688fa4ed324fd811eebc049f2670.jpg",
-        "fecha": "2026-12-21T22:04:00.000Z",
-        "fuenteId": "el-confidencial-tecnologia",
-        "fuenteTitle": "El Confidencial - Tecnología",
-        "categorias": [
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
-        "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-        "imagen": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg",
-        "fecha": "2026-12-21T22:01:11.000Z",
-        "fuenteId": "xataka",
-        "fuenteTitle": "Xataka",
-        "categorias": [
           "tecnologia",
           "ciencia"
         ],
