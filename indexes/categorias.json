@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T22:56:04.840Z",
+  "generado": "2026-12-24T23:06:45.170Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,43 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Dos mensajes del Rey para una España que arranca de nuevo",
+        "url": "https://www.elespanol.com/opinion/20261224/mensajes-rey-espana-arranca-nuevo/1003744507265_12.html",
+        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432418.png?p=w:1706/h:960&h=QJXeV843",
+        "fecha": "2026-12-24T22:24:55.000Z",
+        "fuenteId": "el-espanol",
+        "fuenteTitle": "El Español",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "León XIV pide que celebrar la Navidad lleve a reconocer la dignidad de cada persona",
+        "url": "https://www.abc.es/sociedad/leon-xiv-pide-celebrar-navidad-lleve-reconocer-20261224225846-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/24/1522046203-kkSG-RjsO69R672tTBCmhooNKp2M-1200x840@diario_abc.JPG",
+        "fecha": "2026-12-24T22:00:54.000Z",
+        "fuenteId": "abc",
+        "fuenteTitle": "ABC",
+        "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+        "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "fecha": "2026-12-24T21:30:13.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -215,47 +252,6 @@
         "categorias": [
           "actualidad",
           "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-        "url": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html",
-        "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4",
-        "fecha": "2026-12-24T20:15:30.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
-        "url": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2b8d0644d07.png",
-        "fecha": "2026-12-24T20:14:15.000Z",
-        "fuenteId": "la-vanguardia-politica",
-        "fuenteTitle": "La Vanguardia - Política",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El discurso de Navidad de Felipe VI en ocho claves",
-        "url": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html",
-        "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4",
-        "fecha": "2026-12-24T20:13:59.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
         ],
         "idioma": "es"
       }
@@ -1307,6 +1303,30 @@
     ],
     "economia": [
       {
+        "titulo": "Citi eleva el precio objetivo de Celsius a 48 dólares y ve recuperación de marca",
+        "url": "https://es.investing.com/news/stock-market-news/citi-eleva-el-precio-objetivo-de-celsius-a-48-dolares-y-ve-recuperacion-de-marca-3974471",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB670Y6_M.jpg",
+        "fecha": "2026-12-24T22:15:37.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Western Gold cierra primer tramo y recauda 1,56 millones de CAD",
+        "url": "https://es.investing.com/news/company-news/western-gold-cierra-primer-tramo-y-recauda-156-millones-de-cad-93CH-3974469",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEM1P0JL_1200_L.jpg",
+        "fecha": "2026-12-24T22:05:18.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El Rey llama a la unidad como símbolo inequívoco de la Constitución",
         "url": "https://www.economiadigital.es/sociedad/rey-llama-unidad-simbolo-inequivoco-constitucion.html",
         "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/12/EuropaPress_7975075_rey_felipe_vi_sesion_plenaria_comite_europeo_regiones_diciembre_2026-300x200.jpg",
@@ -1522,34 +1542,22 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "¿Cuándo es la huelga del delivery en España? Fechas, horarios y plataformas afectadas",
-        "url": "https://www.economiadigital.es/empresas/huelga-delivery-espana-fechas-horarios-plataformas-afectadas.html",
-        "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/12/repartidor_glovo-300x169.jpg",
-        "fecha": "2026-12-24T17:19:24.000Z",
-        "fuenteId": "economia-digital",
-        "fuenteTitle": "Economía Digital",
-        "categorias": [
-          "economia",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿Por qué sube hoy la acción de MARA Holdings?",
-        "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mara-holdings-93CH-3974442",
-        "imagen": "https://content-media.investing.com/news/CryptoBitcoindigital_800x533_L_1641975060.jpg",
-        "fecha": "2026-12-24T17:12:37.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Mario y Luigi se disfrazaron de personajes históricos en estas curiosas cartas oficiales de 1995 y 1996",
+        "url": "https://www.nintenderos.com/2026/12/mario-y-luigi-se-disfrazaron-de-personajes-historicos-en-estas-curiosas-cartas-oficiales-de-1995-y-1996/",
+        "imagen": "",
+        "fecha": "2026-12-24T22:21:16.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "RTVE y Raphael, un idilio en carne viva: tras las cámaras de un especial de Nochebuena que ya mira \"al del año que viene\"",
         "url": "https://www.eldiario.es/vertele/noticias/rtve-raphael-especial-nochebuena-tras-las-camaras-secretos-grabacion-invitados-la-1_1_13753752.html",
@@ -1786,19 +1794,6 @@
         "url": "https://www.cotilleo.es/2026/12/24/almudena-cid-navidad-naturaleza-familia-541713/",
         "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/almudena-cid-navidad-naturaleza-familia-portada-scaled.webp",
         "fecha": "2026-12-24T19:35:21.000Z",
-        "fuenteId": "cotilleo",
-        "fuenteTitle": "Cotilleo.es",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los seis mensajes de la ropa de Letizia en 2026: del rojo al negro que lo dice todo",
-        "url": "https://www.cotilleo.es/2026/12/24/letizia-ropa-2026-seis-mensajes-541704/",
-        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/letizia-ropa-2026-seis-mensajes-portada-scaled.webp",
-        "fecha": "2026-12-24T19:35:07.000Z",
         "fuenteId": "cotilleo",
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
@@ -2355,6 +2350,19 @@
         "idioma": "es"
       },
       {
+        "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+        "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "fecha": "2026-12-24T21:30:13.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
         "imagen": "https://s.france24.com/media/display/9223c268-ffe0-11f1-93bc-93f4f5b28d02/w:1024/p:16x9/73b2c2cfc61fb373525235d081fbffa0962773d8.jpg",
@@ -2564,19 +2572,6 @@
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
         "imagen": "https://s.france24.com/media/display/0711eb22-ff41-11f1-8bb2-93f4f5b28d02/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
         "fecha": "2026-12-24T16:33:07.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Filipinas, territorio sin reglas para la gestación subrogada",
-        "url": "https://www.france24.com/es/programas/en-foco/20261224-filipinas-territorio-sin-reglas-para-la-gestaci%C3%B3n-subrogada",
-        "imagen": "https://s.france24.com/media/display/822af8f2-f96b-11f1-af91-93f4f5b28d02/w:1024/p:16x9/FR-NW-OOV-ECRAN-FREEZE-PHILIPPINES-MERE-PORTEUSES-BAIN-Lauren.jpg",
-        "fecha": "2026-12-24T16:29:33.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
         "categorias": [
@@ -4139,6 +4134,19 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Mario y Luigi se disfrazaron de personajes históricos en estas curiosas cartas oficiales de 1995 y 1996",
+        "url": "https://www.nintenderos.com/2026/12/mario-y-luigi-se-disfrazaron-de-personajes-historicos-en-estas-curiosas-cartas-oficiales-de-1995-y-1996/",
+        "imagen": "",
+        "fecha": "2026-12-24T22:21:16.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Suecia afirma haber fabricado un nuevo tipo de madera más resistente que el nailon capaz de sustituir al plástico",
         "url": "https://www.elconfidencial.com/tecnologia/2026-12-24/suecia-madera-mas-resistente-nailon-sustituye-plastico-1qrt_4492182/",
         "imagen": "https://images.ecestaticos.com/7KvGmAfMWpgqUJ0jz1tOvoxiHbg=/0x0:2144x1426/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb26%2Fe3d%2F178%2Fb26e3d178d38178c14a3a9f52524f9e8.jpg",
@@ -4386,19 +4394,6 @@
           "actualidad",
           "tecnologia",
           "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "'El Ruso' encabeza la lista de los delincuentes más buscados: mató a un policía e hirió de gravedad a otro",
-        "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2267e9cf4a0e7a8b4570.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981200713318.jpg",
-        "fecha": "2026-12-24T19:50:01.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
         ],
         "idioma": "es"
       }
