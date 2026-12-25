@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T00:37:14.991Z",
+  "generado": "2026-12-25T00:42:16.412Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+        "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+        "fecha": "2026-12-24T23:59:07.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -238,20 +251,6 @@
         "categorias": [
           "politica",
           "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Espíritu de equipo",
-        "url": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html",
-        "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4",
-        "fecha": "2026-12-24T20:22:26.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
         ],
         "idioma": "es"
       }
@@ -2325,6 +2324,19 @@
     ],
     "internacional": [
       {
+        "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+        "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+        "fecha": "2026-12-24T23:59:07.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
         "imagen": "https://s.france24.com/media/display/5ce2b65a-22ea-11f1-9841-005056bf30b7/w:1024/p:16x9/2026-03-13T090033Z-1380595140-RC2D2JAFQPRM-RTRMADP-3-USA-CUBA.jpg",
@@ -2565,19 +2577,6 @@
         "categorias": [
           "internacional",
           "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla",
-        "url": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d4969dd607.jpeg",
-        "fecha": "2026-12-24T16:38:45.000Z",
-        "fuenteId": "la-vanguardia-internacional",
-        "fuenteTitle": "La Vanguardia - Internacional",
-        "categorias": [
-          "internacional",
-          "actualidad"
         ],
         "idioma": "es"
       }
