@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T02:42:47.347Z",
+  "generado": "2026-12-26T02:57:52.462Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,32 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+        "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "fecha": "2026-12-26T02:22:33.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
+        "fecha": "2026-12-26T02:00:26.000Z",
+        "fuenteId": "el-mundo",
+        "fuenteTitle": "El Mundo",
+        "categorias": [
+          "actualidad",
+          "tecnologia"
         ],
         "idioma": "es"
       },
@@ -214,30 +240,6 @@
         "url": "https://www.abc.es/espana/defensa-blinda-sistemas-plena-ola-ciberataques-20261226010517-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/260424-fin-locked-shields26_x2x-RImmG1718kfvSqcd2893JbO-1200x840@diario_abc.jpg",
         "fecha": "2026-12-26T00:06:26.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El 'alquiler' del dinero negro: así funciona el negocio que blanquea para cárteles y 'hackers'",
-        "url": "https://www.abc.es/espana/alquiler-dinero-negro-funciona-negocio-blanquea-carteles-20261226010317-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/1477625823-RVqHcr174XLF1zxC31kvltM-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-26T00:06:17.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La banca resucita los depósitos a plazo en España con ofertas 'ocultas'",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/banca-resucita-depositos-plazo-espana-ofertas-ocultas-20261221010311-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/21/oficina-bancaria-RXsU6AsNMXn6uMqpxr6QYJL-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-26T00:05:15.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -2306,15 +2308,15 @@
     ],
     "internacional": [
       {
-        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
-        "fecha": "2026-12-26T02:00:26.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
+        "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+        "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+        "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "fecha": "2026-12-26T02:22:33.000Z",
+        "fuenteId": "bbc-mundo",
+        "fuenteTitle": "BBC News Mundo",
         "categorias": [
           "internacional",
-          "politica"
+          "actualidad"
         ],
         "idioma": "es"
       },
@@ -3322,19 +3324,6 @@
     ],
     "politica": [
       {
-        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
-        "fecha": "2026-12-26T02:00:26.000Z",
-        "fuenteId": "el-mundo-internacional",
-        "fuenteTitle": "El Mundo - Internacional",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
         "titulo": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
         "url": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -3578,6 +3567,19 @@
         "categorias": [
           "actualidad",
           "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El 43,2% de los mayores de 60 años llega a la Navidad sin vacunarse contra la gripe en Castilla y León",
+        "url": "https://www.abc.es/espana/castilla-leon/432-mayores-anos-llega-navidad-vacunarse-gripe-20261225230503-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/ep-vacuna-gripe%20(2)-Ry5osJ4XIvmssdbFs8IvXBJ-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-25T22:05:03.000Z",
+        "fuenteId": "abc-espana",
+        "fuenteTitle": "ABC - España",
+        "categorias": [
+          "politica",
+          "actualidad"
         ],
         "idioma": "es"
       }
@@ -4118,6 +4120,19 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
+        "fecha": "2026-12-26T02:00:26.000Z",
+        "fuenteId": "el-mundo",
+        "fuenteTitle": "El Mundo",
+        "categorias": [
+          "actualidad",
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Dragon Ball Super: Beerus episodio 12: fecha, horarios y dónde verlo para cerrar el arco de Freezer",
         "url": "https://www.nintenderos.com/2026/12/dragon-ball-super-beerus-episodio-12-fecha-horarios-y-donde-verlo-para-cerrar-el-arco-de-freezer/",
         "imagen": "https://mx.web.img3.acsta.net/img/d2/bc/d2bc5bcf2ddc2378163e0cda1ddae7ab.png",
@@ -4357,19 +4372,6 @@
         "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981008733269.jpg",
         "fecha": "2026-12-25T21:40:16.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar",
-        "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973993736696.jpg",
-        "fecha": "2026-12-25T21:40:08.000Z",
         "fuenteId": "el-mundo",
         "fuenteTitle": "El Mundo",
         "categorias": [
