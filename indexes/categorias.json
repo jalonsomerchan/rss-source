@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T02:21:19.797Z",
+  "generado": "2026-12-26T02:42:47.347Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,20 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
+        "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/RZ3URGVWQBOABOTUKSOZKOGJLU.jpg?auth=f6c7306738e7b9525792e99ddbce26df8e30b3cc5a5c8a884390e2839e1b5826",
+        "fecha": "2026-12-26T01:31:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
         ],
         "idioma": "es"
       },
@@ -230,21 +244,23 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Francia cierra su año más convulso y se prepara para la era pos-Macron",
-        "url": "https://www.abc.es/internacional/francia-atrapada-propia-crisis-mira-era-posmacron-20261226010453-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/01/francia5-R1mNR81ALKtE5Mdi9XCNHfJ-1200x840@diario_abc.JPG",
-        "fecha": "2026-12-26T00:04:53.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
+        "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/RZ3URGVWQBOABOTUKSOZKOGJLU.jpg?auth=f6c7306738e7b9525792e99ddbce26df8e30b3cc5a5c8a884390e2839e1b5826",
+        "fecha": "2026-12-26T01:31:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "La cúpula del telescopio más grande del mundo (el ELT) ya es capaz de girar 180° sus 6.000 toneladas",
         "url": "http://www.microsiervos.com/archivo/espacio/cupula-elt-gira-180-grados-6000-toneladas.html",
@@ -500,22 +516,51 @@
           "entretenimiento"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
-        "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-        "imagen": "https://i.blogs.es/47ee4e/photo-1655635643617-72e0b62b9278/1024_2000.jpeg",
-        "fecha": "2026-12-25T13:00:31.000Z",
-        "fuenteId": "xataka",
-        "fuenteTitle": "Xataka",
-        "categorias": [
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
       }
     ],
     "corazon": [
+      {
+        "titulo": "Maxi Sánchez, experto en cuidado del hogar: “Con este dispositivo antihumedad que puedes hacer con cosas que ya tienes en casa, olvídate de las paredes mojadas y las manchas de humedad”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/experto-cuidado-hogar-dispositivo-humedad-cosas-casa-1qrt_4493207/",
+        "imagen": "https://images.ecestaticos.com/SlU0Y7_qZeZf2IzbitDYjlvIBng=/0x0:792x606/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F80b%2F999%2Fdd8%2F80b999dd8a96f8d0284e19e4d8249f20.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "John Stuart Mill, filósofo: \"Es mejor ser un ser humano insatisfecho que un cerdo satisfecho; mejor ser Sócrates insatisfecho que un necio satisfecho\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/john-stuart-mill-filosofo_4492817/",
+        "imagen": "https://images.ecestaticos.com/DP_gzctBNUnRPR3IwGtGwPh5-XA=/0x0:735x513/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd96%2F09e%2Fa64%2Fd9609ea64fdbbc24da264f9cfbd6ba97.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Eduard Estivill, experto en medicina del sueño: \"De lunes a viernes dormimos 6 horas y decimos: 'Ya recuperaré el fin de semana'. Eso es una tontería\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/1qrt-eduard-estivill-experto-medicina-sueno-lunes-viernes-6-horas-tonteria_4485807/",
+        "imagen": "https://images.ecestaticos.com/fTdm5PCntUEztuwrZ5-tUzukmG0=/0x50:905x559/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fc8e%2F789%2F59a%2Fc8e78959a96ce056bbf31f591941babc.png",
+        "fecha": "2026-12-26T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Horóscopo de hoy, sábado 26 de diciembre: \"Cuando no estamos emocionalmente implicados, el camino más sensato parece perfectamente obvio\"",
         "url": "https://www.hola.com/horoscopo/20261226940669/horoscopo-de-hoy-sabado-26-de-diciembre/",
@@ -734,45 +779,6 @@
         "url": "https://www.hola.com/novias/20261225942482/firmas-invitada-boda-2027-look-especial/",
         "imagen": "https://www.hola.com/horizon/landscape/97ba28bca549-img5911840de68a-5e21-4b7d-90bf-93a1d26fc62e.jpg",
         "fecha": "2026-12-25T18:42:00.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Elsa Pataky responde a los rumores de divorcio de Chris Hemsworth con sus imágenes más familiares de Navidad",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74794394/elsa-pataky-responde-rumores-divorcio-chris-hemsworth-foto-familiar-navidad/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/134959a9-5b82-4f46-b6fd-f1b57150ebe5.jpeg",
-        "fecha": "2026-12-25T18:40:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Nuevos protagonistas, escenas inéditas y el regreso a Hogwarts: así es la esperada serie de Harry Potter",
-        "url": "https://www.hola.com/actualidad/20261225942670/serie-harry-potter-nuevos-protagonistas-escenas-ineditas-regreso-hogwarts/",
-        "imagen": "https://www.hola.com/horizon/landscape/e8920e895cd2-dat082825am0853r.jpg",
-        "fecha": "2026-12-25T18:30:44.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Philippos de Grecia y Nina Flohr presentan por fin al mundo a su hijo de 5 meses con la primera foto del bebé en brazos",
-        "url": "https://www.hola.com/realeza/20261225942976/philippos-de-grecia-y-nina-flohr-hijo-primera-foto/",
-        "imagen": "https://www.hola.com/horizon/landscape/d8a17ea53607-whatsapp-image-2026-12-25-at-184531.jpg",
-        "fecha": "2026-12-25T18:00:43.000Z",
         "fuenteId": "hola",
         "fuenteTitle": "¡Hola!",
         "categorias": [
@@ -1521,6 +1527,19 @@
     ],
     "entretenimiento": [
       {
+        "titulo": "Dragon Ball Super: Beerus episodio 12: fecha, horarios y dónde verlo para cerrar el arco de Freezer",
+        "url": "https://www.nintenderos.com/2026/12/dragon-ball-super-beerus-episodio-12-fecha-horarios-y-donde-verlo-para-cerrar-el-arco-de-freezer/",
+        "imagen": "https://mx.web.img3.acsta.net/img/d2/bc/d2bc5bcf2ddc2378163e0cda1ddae7ab.png",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Akira Toriyama explicó por qué Goten supera a Goku a su misma edad en Dragon Ball",
         "url": "https://www.nintenderos.com/2026/12/akira-toriyama-explico-por-que-goten-supera-a-goku-a-su-misma-edad-en-dragon-ball/",
         "imagen": "https://tse3.mm.bing.net/th/id/OIP.kLHHx5RCs1mEDgweWEZsKwHaEs?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -1761,19 +1780,6 @@
         "fuenteTitle": "HuffPost España",
         "categorias": [
           "actualidad",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El convulso 2026 de Bertín Osborne: de la reconciliación con Gabriela Guillén a su ruptura con una chica de 29 años",
-        "url": "https://www.abc.es/gente/convulso-2026-bertin-osborne-reconciliacion-gabriela-guillen-20261226204423-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/bertin-2026-RCrp9E5rE4KBWSBv0YxBfqL-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-25T19:44:23.000Z",
-        "fuenteId": "abc-gente",
-        "fuenteTitle": "ABC - Gente",
-        "categorias": [
-          "corazon",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2026,6 +2032,48 @@
     ],
     "hogar": [
       {
+        "titulo": "Maxi Sánchez, experto en cuidado del hogar: “Con este dispositivo antihumedad que puedes hacer con cosas que ya tienes en casa, olvídate de las paredes mojadas y las manchas de humedad”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/experto-cuidado-hogar-dispositivo-humedad-cosas-casa-1qrt_4493207/",
+        "imagen": "https://images.ecestaticos.com/SlU0Y7_qZeZf2IzbitDYjlvIBng=/0x0:792x606/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F80b%2F999%2Fdd8%2F80b999dd8a96f8d0284e19e4d8249f20.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "John Stuart Mill, filósofo: \"Es mejor ser un ser humano insatisfecho que un cerdo satisfecho; mejor ser Sócrates insatisfecho que un necio satisfecho\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/john-stuart-mill-filosofo_4492817/",
+        "imagen": "https://images.ecestaticos.com/DP_gzctBNUnRPR3IwGtGwPh5-XA=/0x0:735x513/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd96%2F09e%2Fa64%2Fd9609ea64fdbbc24da264f9cfbd6ba97.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Eduard Estivill, experto en medicina del sueño: \"De lunes a viernes dormimos 6 horas y decimos: 'Ya recuperaré el fin de semana'. Eso es una tontería\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/1qrt-eduard-estivill-experto-medicina-sueno-lunes-viernes-6-horas-tonteria_4485807/",
+        "imagen": "https://images.ecestaticos.com/fTdm5PCntUEztuwrZ5-tUzukmG0=/0x50:905x559/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fc8e%2F789%2F59a%2Fc8e78959a96ce056bbf31f591941babc.png",
+        "fecha": "2026-12-26T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Los expertos en el sector de la construcción coinciden: \"Nos encontramos gente que sabe mucho pero que ya tiene una edad y gente joven que no se ha formado\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/expertos-sector-construccion-coinciden-gente-sabe-mucho-edad-gente-joven-no-formado-1qrt_4489415/",
         "imagen": "https://images.ecestaticos.com/DpHLhrWdeX8UyyR6gNlsJnbGitI=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F538%2F171%2F4f5%2F5381714f5dfb96dc11942439708cd694.jpg",
@@ -2254,51 +2302,35 @@
           "hogar"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Diego, ingeniero químico: \"Prepara una mezcla de detergente y agua y aplica sobre las manchas y las zonas de las axilas, cuellos y puños\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-25/diego-ingeniero-quimico-mezcla-detergente-agua-manchas-axilas-cuellos-punos-1qrt_4493137/",
-        "imagen": "https://images.ecestaticos.com/overru_2p8ZRshX7kEcO8BFFCNU=/0x0:1024x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F921%2Fcdc%2F418%2F921cdc418ada1845b894eac0505cf953.jpg",
-        "fecha": "2026-12-25T11:00:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Marta García, ganadera: \"Empecé con 33 vacas y 12 yeguas monchinas salvajes. Una raza autóctona en peligro de extinción, 800 ejemplares en el mundo\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-25/marta-garcia-ganadera-33-vacas-12-yeguas-autoctona-peligro-extincion_4487570/",
-        "imagen": "https://images.ecestaticos.com/5WRprghfOY-vjL9V7-Oo6N7fRxg=/44x0:1132x612/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2F99d%2F7b6%2Fbfe%2F99d7b6bfec84606021fd2119dd0c7d0a.png",
-        "fecha": "2026-12-25T11:00:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Javier Quintero, psiquiatra: \"Cuando no dormimos bien, nuestro cerebro pierde la capacidad para recuperarse\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-25/javier-quintero-psiquiatra-sueno-cerebro-salud-mental_4474455/",
-        "imagen": "https://images.ecestaticos.com/QLqj6fFMUoK86IBpIfcJZar87qo=/0x0:545x307/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Ff05%2F660%2F4c1%2Ff056604c1b654455c271f215bf2e3b7c.png",
-        "fecha": "2026-12-25T10:45:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
+        "fecha": "2026-12-26T02:00:26.000Z",
+        "fuenteId": "el-mundo-internacional",
+        "fuenteTitle": "El Mundo - Internacional",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
+        "url": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-26T01:55:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
         "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
@@ -2529,32 +2561,6 @@
         "categorias": [
           "internacional",
           "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Sheikh Hasina volverá a Bangladesh pese a su condena a muerte, anuncia su partido",
-        "url": "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
-        "imagen": "https://s.france24.com/media/display/b7c33510-00a0-11f2-bb6d-dda51d11c6f2/w:1024/p:16x9/ES-20261225-141117-141307-CS.jpg",
-        "fecha": "2026-12-25T20:46:20.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
-        "url": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-        "imagen": "https://s.france24.com/media/display/157a36be-00a0-11f2-a7ab-b345180e84f4/w:1024/p:16x9/ES-20261225-140853-141043-CS.jpg",
-        "fecha": "2026-12-25T20:45:31.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
         ],
         "idioma": "es"
       }
@@ -3316,6 +3322,32 @@
     ],
     "politica": [
       {
+        "titulo": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg",
+        "fecha": "2026-12-26T02:00:26.000Z",
+        "fuenteId": "el-mundo-internacional",
+        "fuenteTitle": "El Mundo - Internacional",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
+        "url": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2026-12-26T01:55:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
         "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
         "imagen": "https://s.france24.com/media/display/7f8539a8-00ca-11f2-82c1-c96e65c7c051/w:1024/p:16x9/Captura-de-pantalla-2026-12-25-a-la-s-8-19-26-p-m.png",
@@ -3548,35 +3580,51 @@
           "politica"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El 43,2% de los mayores de 60 años llega a la Navidad sin vacunarse contra la gripe en Castilla y León",
-        "url": "https://www.abc.es/espana/castilla-leon/432-mayores-anos-llega-navidad-vacunarse-gripe-20261225230503-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/ep-vacuna-gripe%20(2)-Ry5osJ4XIvmssdbFs8IvXBJ-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-25T22:05:03.000Z",
-        "fuenteId": "abc-espana",
-        "fuenteTitle": "ABC - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La antigua fábrica textil que vuelve a convertirse en un navideño espectáculo de luces y música",
-        "url": "https://www.eldiario.es/viajes/antigua-fabrica-textil-vuelve-convertirse-navideno-espectaculo-luces-musica-pm_1_13757593.html",
-        "imagen": "https://static.eldiario.es/clip/479a634f-131d-4233-add5-71fc2df6cf57_16-9-discover-aspect-ratio_default_0.jpg",
-        "fecha": "2026-12-25T21:54:22.000Z",
-        "fuenteId": "eldiario-es",
-        "fuenteTitle": "elDiario.es",
-        "categorias": [
-          "actualidad",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Maxi Sánchez, experto en cuidado del hogar: “Con este dispositivo antihumedad que puedes hacer con cosas que ya tienes en casa, olvídate de las paredes mojadas y las manchas de humedad”",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/experto-cuidado-hogar-dispositivo-humedad-cosas-casa-1qrt_4493207/",
+        "imagen": "https://images.ecestaticos.com/SlU0Y7_qZeZf2IzbitDYjlvIBng=/0x0:792x606/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F80b%2F999%2Fdd8%2F80b999dd8a96f8d0284e19e4d8249f20.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "John Stuart Mill, filósofo: \"Es mejor ser un ser humano insatisfecho que un cerdo satisfecho; mejor ser Sócrates insatisfecho que un necio satisfecho\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/john-stuart-mill-filosofo_4492817/",
+        "imagen": "https://images.ecestaticos.com/DP_gzctBNUnRPR3IwGtGwPh5-XA=/0x0:735x513/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd96%2F09e%2Fa64%2Fd9609ea64fdbbc24da264f9cfbd6ba97.jpg",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Eduard Estivill, experto en medicina del sueño: \"De lunes a viernes dormimos 6 horas y decimos: 'Ya recuperaré el fin de semana'. Eso es una tontería\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/1qrt-eduard-estivill-experto-medicina-sueno-lunes-viernes-6-horas-tonteria_4485807/",
+        "imagen": "https://images.ecestaticos.com/fTdm5PCntUEztuwrZ5-tUzukmG0=/0x50:905x559/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fc8e%2F789%2F59a%2Fc8e78959a96ce056bbf31f591941babc.png",
+        "fecha": "2026-12-26T01:45:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Los expertos en el sector de la construcción coinciden: \"Nos encontramos gente que sabe mucho pero que ya tiene una edad y gente joven que no se ha formado\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-26/expertos-sector-construccion-coinciden-gente-sabe-mucho-edad-gente-joven-no-formado-1qrt_4489415/",
@@ -3802,46 +3850,6 @@
           "salud",
           "hogar",
           "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La rocambolesca propuesta a una lavandería: \"Me gustaría ser lavado\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-25/propuesta-lavanderia-ser-lavado-dentro-lavadora_3572896/",
-        "imagen": "https://images.ecestaticos.com/HCV5fOEd0ESMKUc3Kpoz4QDcJ18=/0x0:1920x1277/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffa0%2F896%2Fe92%2Ffa0896e92ad15dc569bfea8944b816f1.jpg",
-        "fecha": "2026-12-25T11:30:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La psicología señala que los adultos nacidos entre 1945 y 1976 son menos complacientes que sus mayores",
-        "url": "https://www.elespanol.com/ciencia/20261225/psicologia-senala-adultos-nacidos-complacientes-mayores/1003744503173_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429939.jpg?p=w:1706/h:960&h=KtiJzR83",
-        "fecha": "2026-12-25T11:10:27.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Hilario, pescadero: \"El mejor pescado para la comer en Navidad no es el besugo, sino la merluza o el pargo\"",
-        "url": "https://www.elespanol.com/ciencia/20261225/hilario-pescadero-mejor-pescado-comer-navidad-no-besugo-merluza-pargo/1003744506187_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11425026.jpg?p=w:1706/h:960&h=E89OsBXl",
-        "fecha": "2026-12-25T11:10:19.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
         ],
         "idioma": "es"
       }
@@ -4110,6 +4118,33 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Dragon Ball Super: Beerus episodio 12: fecha, horarios y dónde verlo para cerrar el arco de Freezer",
+        "url": "https://www.nintenderos.com/2026/12/dragon-ball-super-beerus-episodio-12-fecha-horarios-y-donde-verlo-para-cerrar-el-arco-de-freezer/",
+        "imagen": "https://mx.web.img3.acsta.net/img/d2/bc/d2bc5bcf2ddc2378163e0cda1ddae7ab.png",
+        "fecha": "2026-12-26T02:00:00.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
+        "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/RZ3URGVWQBOABOTUKSOZKOGJLU.jpg?auth=f6c7306738e7b9525792e99ddbce26df8e30b3cc5a5c8a884390e2839e1b5826",
+        "fecha": "2026-12-26T01:31:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Akira Toriyama explicó por qué Goten supera a Goku a su misma edad en Dragon Ball",
         "url": "https://www.nintenderos.com/2026/12/akira-toriyama-explico-por-que-goten-supera-a-goku-a-su-misma-edad-en-dragon-ball/",
         "imagen": "https://tse3.mm.bing.net/th/id/OIP.kLHHx5RCs1mEDgweWEZsKwHaEs?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -4335,32 +4370,6 @@
         "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
         "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973993736696.jpg",
         "fecha": "2026-12-25T21:40:08.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El año de todas las tormentas, entre Rumasa, ETA, los GAL, Alcalá 20...: \"En 1983, Madrid y toda España era como un tren que va a toda hostia y los rieles están a medio apuntalar\"",
-        "url": "https://www.elmundo.es/madrid/2026/12/25/6b2aee28e85ecedc558b45a1.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979767322034.jpg",
-        "fecha": "2026-12-25T21:40:00.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El negocio del streaming para las tres grandes discográficas: un 70% de las escuchas son suyas con solo el 3,8% de las canciones",
-        "url": "https://www.elmundo.es/cultura/musica/2026/12/25/6b2bb7b421efa07b6e8b4576.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980274798872.jpg",
-        "fecha": "2026-12-25T21:39:40.000Z",
         "fuenteId": "el-mundo",
         "fuenteTitle": "El Mundo",
         "categorias": [
