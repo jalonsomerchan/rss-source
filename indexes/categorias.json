@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T00:22:45.747Z",
+  "generado": "2026-12-30T00:37:20.206Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,20 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
+        "url": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/QM6IOYGY3ZG7PKV7NZRJQ36AUM.jpg?auth=b404b69f764076e0e422876bb6a7da54d73d69105761845a7d965cd1ec725d96",
+        "fecha": "2026-12-29T23:49:48.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
         ],
         "idioma": "es"
       },
@@ -247,22 +261,23 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Emma Larreta sobrevivió a 27 puñaladas de su ex pareja: \"Vino a por mí para matarme\"",
-        "url": "https://www.elmundo.es/espana/2026/12/29/6b2d1e9cfdddffad1b8b457e.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981188479026.jpg",
-        "fecha": "2026-12-29T21:46:05.000Z",
-        "fuenteId": "el-mundo-espana",
-        "fuenteTitle": "El Mundo - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
+        "url": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/QM6IOYGY3ZG7PKV7NZRJQ36AUM.jpg?auth=b404b69f764076e0e422876bb6a7da54d73d69105761845a7d965cd1ec725d96",
+        "fecha": "2026-12-29T23:49:48.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "El nuevo Baskonia choca contra un Valencia intratable",
         "url": "https://elpais.com/deportes/baloncesto/2026-12-29/el-nuevo-baskonia-choca-contra-un-valencia-intratable.html",
@@ -523,22 +538,35 @@
           "ciencia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "La sonda Hera de la ESA visitará el casi desconocido asteroide Benguella en un viaje de ida y vuelta",
-        "url": "http://www.microsiervos.com/archivo/espacio/sonda-hera-esa-visitara-asteroide-benguella-mision-extendida.html",
-        "imagen": "https://img.microsiervos.com/images2026/HeraBenguella.webp",
-        "fecha": "2026-12-29T18:30:00.000Z",
-        "fuenteId": "microsiervos",
-        "fuenteTitle": "Microsiervos",
-        "categorias": [
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
       }
     ],
     "corazon": [
+      {
+        "titulo": "¿Qué une a Raquel Bollo e Iñaki Urdangarin? Escribir un libro, el objetivo cumplido de los famosos en 2026",
+        "url": "https://www.abc.es/gente/raquel-bollo-inaki-urdangarin-escribir-libro-objetivo-20261230005939-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/21/raquel-urdangarin-REmx6PxpKBTy24sQ67OBGdN-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-29T23:59:40.000Z",
+        "fuenteId": "abc-gente",
+        "fuenteTitle": "ABC - Gente",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El 2026 de los Rivera: la ruptura de Cayetano y Tamara Gorro, el ictus de Kiko y su reconciliación con Isabel Pantoja",
+        "url": "https://www.abc.es/gente/2026-rivera-ruptura-cayetano-tamara-gorro-ictus-20261230005931-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/rivera-2026-R1H1U9NmQebKptFkaPxqaPP-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-29T23:59:31.000Z",
+        "fuenteId": "abc-gente",
+        "fuenteTitle": "ABC - Gente",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Kate Middleton extiende una rama de olivo a Meghan Markle mientras la Casa Real avisa de no pinchar al oso",
         "url": "https://www.cotilleo.es/2026/12/30/kate-middleton-rama-olivo-meghan-markle-542409/",
@@ -770,32 +798,6 @@
         "categorias": [
           "corazon",
           "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El resurgir de las faldas vaqueras: Stradivarius, Zara y Mango lanzan los modelos más cómodos y favorecedores para llevar con botas altas",
-        "url": "https://www.cosmopolitan.com/es/moda/novedades-moda/a74757240/faldas-vaqueras-comodas-favorecedoras-botas-altas/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/8bc1b0b3-7c8e-4931-8c3d-f7400d599575.jpg",
-        "fecha": "2026-12-29T20:00:00.000Z",
-        "fuenteId": "cosmopolitan-espana",
-        "fuenteTitle": "Cosmopolitan España",
-        "categorias": [
-          "moda",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "‘Sueños de libertad’ ya tiene fecha de estreno para su cuarta temporada y hay tres grandes incógnitas que nos mantienen en vilo",
-        "url": "https://www.diezminutos.es/telenovela/espanolas/a74795504/suenos-de-libertad-temporada-4-fecha-estreno-tramas-antena-3/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/3d3d62bf-8ecd-4c1d-8c95-4fe394b85ade.jpg",
-        "fecha": "2026-12-29T20:00:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
@@ -1074,6 +1076,18 @@
         "idioma": "es"
       },
       {
+        "titulo": "3-1: Prestianni le regala el derbi al Benfica",
+        "url": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004268193/3-1-prestianni-le-regala-derbi-benfica.html",
+        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/05/6aed07c91b220.jpeg",
+        "fecha": "2026-12-29T23:27:06.000Z",
+        "fuenteId": "mundo-deportivo",
+        "fuenteTitle": "Mundo Deportivo",
+        "categorias": [
+          "deportes"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "En 1900, Güell encargó a Gaudí una urbanización de lujo de 60 casas y solo se hicieron 2",
         "url": "https://www.mundodeportivo.com/tressesenta/20261230/1004268064/1900-gueell-encargo-gaudi-urbanizacion-lujo-60-casas-hicieron-2-126-anos-fracaso-recibe-4-4-millones-visitas-ano-smd.html",
         "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2024/12/24/676a8e84d4f2f.r_d.517-407-0.jpeg",
@@ -1288,21 +1302,105 @@
           "deportes"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "88-102: Paliza de Xavi Pascual al peor Real Madrid del año",
-        "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004268164/88-102-paliza-xavi-pascual-dubai-real-madrid.html",
-        "imagen": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/29/6b34264859015.jpeg",
-        "fecha": "2026-12-29T21:54:56.000Z",
-        "fuenteId": "mundo-deportivo",
-        "fuenteTitle": "Mundo Deportivo",
-        "categorias": [
-          "deportes"
-        ],
-        "idioma": "es"
       }
     ],
     "economia": [
+      {
+        "titulo": "Nicholas S. Schorsch vende acciones de Global Net Lease por 3,64 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/nicholas-s-schorsch-vende-acciones-de-global-net-lease-por-364-millones-de-dolares-93CH-3975725",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+        "fecha": "2026-12-29T23:47:26.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La directora de operaciones de Oruka Therapeutics vende acciones por 1.053.041 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/la-directora-de-operaciones-de-oruka-therapeutics-vende-acciones-por-1053041-dolares-93CH-3975724",
+        "imagen": "",
+        "fecha": "2026-12-29T23:47:07.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director ejecutivo de Star Equity Holdings vende 11.770 dólares en acciones preferentes",
+        "url": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-star-equity-holdings-vende-11770-dolares-en-acciones-preferentes-93CH-3975723",
+        "imagen": "",
+        "fecha": "2026-12-29T23:47:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Empire Petroleum adquiere 16.542 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-empire-petroleum-adquiere-16542-dolares-en-acciones-93CH-3975722",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-29T23:46:58.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El presidente de Pagaya, Sanjiv Das, vende 205.862 dólares en acciones de la empresa",
+        "url": "https://es.investing.com/news/insider-trading-news/el-presidente-de-pagaya-sanjiv-das-vende-205862-dolares-en-acciones-de-la-empresa-93CH-3975721",
+        "imagen": "https://content-media.investing.com/news/Pagaya_800x533_L_1660804883.jpg",
+        "fecha": "2026-12-29T23:46:46.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Pagaya Technologies vende acciones de clase A por 8.496 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-pagaya-technologies-vende-acciones-de-clase-a-por-8496-dolares-93CH-3975720",
+        "imagen": "https://content-media.investing.com/news/Pagaya_800x533_L_1660804883.jpg",
+        "fecha": "2026-12-29T23:46:45.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Directivo de Pagaya Technologies vende 31.017 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-pagaya-technologies-vende-31017-dolares-en-acciones-93CH-3975719",
+        "imagen": "https://content-media.investing.com/news/Pagaya_800x533_L_1660804883.jpg",
+        "fecha": "2026-12-29T23:46:44.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El CFO de Zscaler, Kevin Rubin, vende 152.211 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-cfo-de-zscaler-kevin-rubin-vende-152211-dolares-en-acciones-93CH-3975718",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+        "fecha": "2026-12-29T23:32:22.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Plato Gold cierra una colocación privada flow-through de 645.000 C$",
         "url": "https://es.investing.com/news/company-news/plato-gold-cierra-una-colocacion-privada-flowthrough-de-645000-c-93CH-3975717",
@@ -1450,105 +1548,60 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El presidente de Vivos compra acciones por 5.000 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-presidente-de-vivos-compra-acciones-por-5000-dolares-93CH-3975708",
-        "imagen": "",
-        "fecha": "2026-12-29T23:01:30.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Dream Finders Homes presenta estados financieros tras adquirir Beazer Homes",
-        "url": "https://es.investing.com/news/sec-filings/dream-finders-homes-presenta-estados-financieros-tras-adquirir-beazer-homes-93CH-3975707",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-29T22:59:28.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Baldwin Insurance Group anuncia el rescate condicional de sus pagarés preferentes al 7,125%",
-        "url": "https://es.investing.com/news/sec-filings/baldwin-insurance-group-anuncia-el-rescate-condicional-de-sus-pagares-preferentes-al-7125-93CH-3975695",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-        "fecha": "2026-12-29T22:42:19.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Colony Bankcorp modifica acuerdo de venta con arrendamiento y completa la venta de su sucursal en Cordele",
-        "url": "https://es.investing.com/news/sec-filings/colony-bankcorp-modifica-acuerdo-de-venta-con-arrendamiento-y-completa-la-venta-de-su-sucursal-en-cordele-93CH-3975694",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "fecha": "2026-12-29T22:38:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La junta de WaFd aprueba acciones aceleradas y pagos anticipados de indemnización vinculados a la fusión con EverBank",
-        "url": "https://es.investing.com/news/sec-filings/la-junta-de-wafd-aprueba-acciones-aceleradas-y-pagos-anticipados-de-indemnizacion-vinculados-a-la-fusion-con-everbank-93CH-3975693",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "fecha": "2026-12-29T22:33:31.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Local Bounti se enfrenta a la exclusión de NYSE y planea cotizar en OTCQB",
-        "url": "https://es.investing.com/news/company-news/local-bounti-se-enfrenta-a-la-exclusion-de-nyse-y-planea-cotizar-en-otcqb-93CH-3975692",
-        "imagen": "",
-        "fecha": "2026-12-29T22:33:27.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Directivo de Becton Dickinson vende acciones por 43.303 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/directivo-de-becton-dickinson-vende-acciones-por-43303-dolares-93CH-3975691",
-        "imagen": "",
-        "fecha": "2026-12-29T22:31:47.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Liberty Media vende acciones serie C por 49.817 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-liberty-media-vende-acciones-serie-c-por-49817-dolares-93CH-3975690",
-        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM4510G_1200_L.jpg",
-        "fecha": "2026-12-29T22:31:44.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Rumor: Este set de LEGO Smart Play Pokémon de Blastoise llegaría en 2027",
+        "url": "https://www.nintenderos.com/2026/12/rumor-este-set-de-lego-smart-play-pokemon-de-blastoise-llegaria-en-2027/",
+        "imagen": "",
+        "fecha": "2026-12-30T00:09:21.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Qué une a Raquel Bollo e Iñaki Urdangarin? Escribir un libro, el objetivo cumplido de los famosos en 2026",
+        "url": "https://www.abc.es/gente/raquel-bollo-inaki-urdangarin-escribir-libro-objetivo-20261230005939-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/21/raquel-urdangarin-REmx6PxpKBTy24sQ67OBGdN-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-29T23:59:40.000Z",
+        "fuenteId": "abc-gente",
+        "fuenteTitle": "ABC - Gente",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El 2026 de los Rivera: la ruptura de Cayetano y Tamara Gorro, el ictus de Kiko y su reconciliación con Isabel Pantoja",
+        "url": "https://www.abc.es/gente/2026-rivera-ruptura-cayetano-tamara-gorro-ictus-20261230005931-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/rivera-2026-R1H1U9NmQebKptFkaPxqaPP-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-29T23:59:31.000Z",
+        "fuenteId": "abc-gente",
+        "fuenteTitle": "ABC - Gente",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes",
+        "url": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
+        "imagen": "https://i.blogs.es/797a6b/the-further-mis-adventures-of-cliff-booth-review/1024_2000.jpeg",
+        "fecha": "2026-12-29T23:44:46.000Z",
+        "fuenteId": "espinof",
+        "fuenteTitle": "Espinof",
+        "categorias": [
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Kate Middleton extiende una rama de olivo a Meghan Markle mientras la Casa Real avisa de no pinchar al oso",
         "url": "https://www.cotilleo.es/2026/12/30/kate-middleton-rama-olivo-meghan-markle-542409/",
@@ -1752,56 +1805,6 @@
         "fuenteTitle": "Cotilleo.es",
         "categorias": [
           "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Portada de EL MUNDO del miércoles 30 de diciembre de 2026",
-        "url": "https://www.elmundo.es/television/medios/2026/12/29/6b33fe9421efa0f20d8b45a5.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985804752615.png",
-        "fecha": "2026-12-29T21:41:47.000Z",
-        "fuenteId": "el-mundo-television",
-        "fuenteTitle": "El Mundo - Televisión",
-        "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
-        "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
-        "imagen": "https://i.blogs.es/22db71/spider1/1024_2000.jpeg",
-        "fecha": "2026-12-29T21:30:00.000Z",
-        "fuenteId": "espinof",
-        "fuenteTitle": "Espinof",
-        "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "España y Francia cierran el caso del Prestige 24 años después de la catástrofe con un acuerdo económico confidencial",
-        "url": "https://www.huffingtonpost.es/sociedad/espana-francia-cierran-caso-prestige-24nos-catastrofe-acuerdo-economico-confidencial-f202612.html",
-        "imagen": "",
-        "fecha": "2026-12-29T21:25:45.000Z",
-        "fuenteId": "huffpost-espana",
-        "fuenteTitle": "HuffPost España",
-        "categorias": [
-          "actualidad",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Billie Lourd recuerda a su madre, Carrie Fisher, diez años después de su muerte: \"No hay límite de tiempo para el duelo\"",
-        "url": "https://www.hobbyconsolas.com/hobbycine/billie-lourd-recuerda-su-madre-carrie-fisher-diez-anos-despues-su-muerte-no-hay-limite-tiempo-para-duelo_7078910_0.html",
-        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2023/12/28/6903d79b90d8a.jpeg",
-        "fecha": "2026-12-29T21:23:47.000Z",
-        "fuenteId": "hobby-consolas",
-        "fuenteTitle": "Hobby Consolas",
-        "categorias": [
-          "tecnologia",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2589,6 +2592,18 @@
     ],
     "local": [
       {
+        "titulo": "Lautaro Martínez: \"Mi gol a Inglaterra será recordado como el de Maradona en 1986\"",
+        "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/lautaro-martinez-mi-gol-inglaterra-sera-recordado-maradona-1986-20261230_3501469.html",
+        "imagen": "https://imagenes.cope.es/files/og_thumbnail/uploads/2026/12/30/6b344300ee68c.jpeg",
+        "fecha": "2026-12-29T23:35:46.000Z",
+        "fuenteId": "cope-extremadura",
+        "fuenteTitle": "COPE Extremadura",
+        "categorias": [
+          "local"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El Dubai de Xavi Pascual asalta Madrid y el Valencia fulmina al Baskonia en Vitoria",
         "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/dubai-xavi-pascual-asalta-madrid-valencia-fulmina-baskonia-vitoria-20261229_3501458.html",
         "imagen": "https://imagenes.cope.es/files/og_thumbnail/uploads/2026/12/29/6b342d0f12276.jpeg",
@@ -2809,18 +2824,6 @@
         "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/increible-premio-espera-antequera-elimina-real-sociedad-reforma-estadio-mauli-20261229_3501125.html",
         "imagen": "https://imagenes.cope.es/files/og_thumbnail/uploads/2026/12/29/6b339baf0e230.jpeg",
         "fecha": "2026-12-29T11:54:15.000Z",
-        "fuenteId": "cope-extremadura",
-        "fuenteTitle": "COPE Extremadura",
-        "categorias": [
-          "local"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Extremadura da luz verde a la Universidad Abierta del Grupo Planeta, de formación online",
-        "url": "https://www.cope.es/emisoras/extremadura/noticias/extremadura-da-luz-verde-universidad-abierta-grupo-planeta-formacion-online-20261229_3501091.html",
-        "imagen": "https://imagenes.cope.es/files/og_thumbnail/uploads/2025/03/19/67daa3d0aaff8.jpeg",
-        "fecha": "2026-12-29T11:28:35.000Z",
         "fuenteId": "cope-extremadura",
         "fuenteTitle": "COPE Extremadura",
         "categorias": [
@@ -4133,6 +4136,45 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Rumor: Este set de LEGO Smart Play Pokémon de Blastoise llegaría en 2027",
+        "url": "https://www.nintenderos.com/2026/12/rumor-este-set-de-lego-smart-play-pokemon-de-blastoise-llegaria-en-2027/",
+        "imagen": "",
+        "fecha": "2026-12-30T00:09:21.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "¿Adiós al cifrado de extremo a extremo? WhatsApp prepara una nueva protección frente a una amenaza que todavía no existe a gran escala",
+        "url": "https://www.elconfidencial.com/tecnologia/2026-12-30/whatsapp-cifrado-post-cuantico-iphone-1qrt_4495560/",
+        "imagen": "https://images.ecestaticos.com/eaHEKRzu9jjM2R0BCvtOXlrUneY=/0x0:2272x1528/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F726%2F3ef%2Fb95%2F7263efb95e860760a34191505edf4ce7.jpg",
+        "fecha": "2026-12-30T00:00:00.000Z",
+        "fuenteId": "el-confidencial-tecnologia",
+        "fuenteTitle": "El Confidencial - Tecnología",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
+        "url": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/QM6IOYGY3ZG7PKV7NZRJQ36AUM.jpg?auth=b404b69f764076e0e422876bb6a7da54d73d69105761845a7d965cd1ec725d96",
+        "fecha": "2026-12-29T23:49:48.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Samsung prepara un pequeño desastre fotográfico con el Galaxy S27 Ultra: su zoom sería incluso peor que el de la generación anterior",
         "url": "https://www.larazon.es/tecnologia-consumo/samsung-galaxy-s/samsung-prepara-pequeno-desastre-fotografico-galaxy-s27-ultra-su-zoom-seria-incluso-peor-generacion-anterior_202612296b343568e379b114e4e841b1.html",
         "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/29/770CA6D3-70C8-44CC-BC08-838787756F66/samsung-galaxy-s27-ultra-filtrado_96.jpg?crop=1431,805,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
@@ -4343,45 +4385,6 @@
           "actualidad",
           "tecnologia",
           "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-        "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/MXLWOYZ3VBNN7FOE7SLV3MY7QU.jpg?auth=ad305915b2c649ac544a7faa42ecb9b3f39400970bc5d215cc3a92815ee2fed3",
-        "fecha": "2026-12-29T20:32:58.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un experto en tecnología recupera un viejo portátil de 11 años para guardar todos sus correos: \"Ahora puedo buscar años de mensajes sin depender de Gmail\"",
-        "url": "https://computerhoy.20minutos.es/software/un-experto-tecnologia-recupera-un-viejo-portatil-11-anos-para-guardar-todos-sus-correos-ahora-puedo-buscar-anos-mensajes-sin-depender-gmail_7078662_0.html",
-        "imagen": "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b3409c320a499-09229003.jpeg",
-        "fecha": "2026-12-29T20:19:18.000Z",
-        "fuenteId": "computer-hoy",
-        "fuenteTitle": "Computer Hoy",
-        "categorias": [
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El creador de Deus Ex asume la culpa de que nunca hayamos tenido un System Shock 3: \"Me obsesioné con una idea\"",
-        "url": "https://www.hobbyconsolas.com/videojuegos/creador-deus-ex-asume-culpa-que-nunca-hayamos-tenido-un-system-shock-3-me-obsesione-con-una-idea_7078888_0.html",
-        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/29/6b341023181254-57516422.jpeg",
-        "fecha": "2026-12-29T20:04:35.000Z",
-        "fuenteId": "hobby-consolas",
-        "fuenteTitle": "Hobby Consolas",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
