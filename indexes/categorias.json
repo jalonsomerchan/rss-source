@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T02:31:23.864Z",
+  "generado": "2026-12-30T02:43:22.645Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump recibe el apoyo de sus aliados en su campaña contra la dictadura cubana",
+        "url": "https://www.abc.es/internacional/trump-recibe-apoyo-aliados-campana-dictadura-cubana-20261228025411-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/28/1522179873-klVH-RqImz2yUcTP0P2oyxy8p9GN-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-30T01:55:25.000Z",
+        "fuenteId": "abc-internacional",
+        "fuenteTitle": "ABC - Internacional",
+        "categorias": [
+          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -234,18 +247,6 @@
         "url": "https://www.abc.es/opinion/editorial-bienvenida-normalidad-democratica-20261229011517-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/29/1522169844-RG8hik5eiOT9GX0zjoFVXYK-1200x840@diario_abc.JPG",
         "fecha": "2026-12-30T00:15:17.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "«Se fabricaban cazuelas y fogones, pero también tenía una importante actividad militar»",
-        "url": "https://www.abc.es/internacional/fabricaban-cazuelas-fogones-importante-actividad-militar-20261230011443-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/30/Alandete%202.00_01_59_07.Imagen%20fija001_20261229205538-RjwUqwSvrsgvxmq7AulUzdI-1200x672@diario_abc.jpg",
-        "fecha": "2026-12-30T00:14:43.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -797,6 +798,18 @@
     ],
     "cultura": [
       {
+        "titulo": "Kevin Bacon, sobre Clint Eastwood en 'Mystic River': \"Se me acercó y me dijo: Equivócate a propósito\"",
+        "url": "https://www.elconfidencial.com/cultura/cine/2026-12-30/kevin-bacon-clint-eastwood-mystic-river-1qrt_4495016/",
+        "imagen": "https://images.ecestaticos.com/oPcMQm0IJ1hNR2fJ_9ea-B30D4Q=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F29b%2Fb7f%2F6c8%2F29bb7f6c83277a4d19b03b57d8f85433.jpg",
+        "fecha": "2026-12-30T02:00:00.000Z",
+        "fuenteId": "el-confidencial-cultura",
+        "fuenteTitle": "El Confidencial - Cultura",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Todos somos filósofos: el alegato de Javier Gomá para devolver la filosofía a la vida cotidiana",
         "url": "https://www.elespanol.com/el-cultural/letras/20261230/filosofos-alegato-javier-goma-devolver-filosofia-vida-cotidiana/1003744509092_0.html",
         "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433458.avif?p=c:2551:1437:nowe:371:550/w:1706/h:960&h=HkKMv3VG",
@@ -1026,19 +1039,6 @@
         "url": "https://www.culturaenserie.com/avance-valle-salvaje-capitulo-555-30-diciembre-video.html",
         "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/03/luisa-valle-salvaje.jpg",
         "fecha": "2026-12-29T18:21:49.000Z",
-        "fuenteId": "cultura-en-serie",
-        "fuenteTitle": "Cultura en Serie",
-        "categorias": [
-          "entretenimiento",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Secuestrada en su propia casa en ‘Sueños de libertad’, avance del capítulo 720 del miércoles 30 de diciembre",
-        "url": "https://www.culturaenserie.com/avance-suenos-de-libertad-capitulo-720-miercoles-30-diciembre-2026-video.html",
-        "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/12/begona-secuestrada-suenos-libertad.jpg",
-        "fecha": "2026-12-29T18:07:29.000Z",
         "fuenteId": "cultura-en-serie",
         "fuenteTitle": "Cultura en Serie",
         "categorias": [
@@ -1292,6 +1292,54 @@
     ],
     "economia": [
       {
+        "titulo": "La HKMA exige un informe a Standard Chartered tras un gran apagón",
+        "url": "https://es.investing.com/news/stock-market-news/la-hkma-exige-un-informe-a-standard-chartered-tras-un-gran-apagon-3975751",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEA8I09H_M.jpg",
+        "fecha": "2026-12-30T01:57:05.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump señala avances en las negociaciones con Cuba y dice que Rubio presenta las condiciones de EE.UU.",
+        "url": "https://es.investing.com/news/economy-news/trump-senala-avances-en-las-negociaciones-con-cuba-y-dice-que-rubio-presenta-las-condiciones-de-eeuu-3975749",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEABT0MT_M.jpg",
+        "fecha": "2026-12-30T01:47:28.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Director de Ceribell vende 766.750 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/director-de-ceribell-vende-766750-dolares-en-acciones-93CH-3975747",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
+        "fecha": "2026-12-30T01:46:51.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Terawulf vende acciones por 5,0 millones de dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-terawulf-vende-acciones-por-50-millones-de-dolares-93CH-3975746",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "fecha": "2026-12-30T01:32:22.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El oro aguanta las pérdidas mientras los inversores esperan las actas de la Fed",
         "url": "https://es.investing.com/news/commodities-news/el-oro-aguanta-las-perdidas-mientras-los-inversores-esperan-las-actas-de-la-fed-3975745",
         "imagen": "https://content-media.investing.com/news/LYNXMPED180L9_M.jpg",
@@ -1476,54 +1524,6 @@
         "url": "https://www.abc.es/economia/informe-hacienda-constata-tipo-irpf-alto-2018-20261230011112-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/29/Maria%20Jesus%20Montero%20Jaime%20Garcia-RVAv1VXaKIKTPYYZh6f3qiJ-1200x840@diario_abc.jpg",
         "fecha": "2026-12-30T00:11:13.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los futuros de EE.UU. caen a la espera de las actas de la Fed",
-        "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-caen-a-la-espera-de-las-actas-de-la-fed-3975728",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg",
-        "fecha": "2026-12-30T00:05:00.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Un abogado alerta sobre la subida del 3,5% en las pensiones de 2027 desde el 1 de enero: «No se les aplica»",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/abogado-alerta-sobre-subida-pensiones-2027-enero-20261230010113-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/30/pensiones-advertencia-abogado-RJStIgZKW83Qw6o2AV4NQ7L-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-30T00:02:35.000Z",
-        "fuenteId": "abc-economia",
-        "fuenteTitle": "ABC - Economía",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Dorman Products Steven L. Berman vende 784.989 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-dorman-products-steven-l-berman-vende-784989-dolares-en-acciones-93CH-3975726",
-        "imagen": "https://content-media.investing.com/news/moved_small-LYNXMPEM4416N_1200_L.jpg",
-        "fecha": "2026-12-30T00:02:08.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El error que te hace perder días de descanso: por qué tus vacaciones nunca deben empezar un viernes",
-        "url": "https://www.abc.es/economia/cuentas-corrientes/error-perder-dias-descanso-tus-vacaciones-nunca-20261230010055-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/30/error-vacaciones-R7WZO6nbljNHo3dfl36CYHN-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-30T00:01:43.000Z",
         "fuenteId": "abc-economia",
         "fuenteTitle": "ABC - Economía",
         "categorias": [
@@ -2314,6 +2314,19 @@
     ],
     "internacional": [
       {
+        "titulo": "Trump recibe el apoyo de sus aliados en su campaña contra la dictadura cubana",
+        "url": "https://www.abc.es/internacional/trump-recibe-apoyo-aliados-campana-dictadura-cubana-20261228025411-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/28/1522179873-klVH-RqImz2yUcTP0P2oyxy8p9GN-1200x840@diario_abc.jpg",
+        "fecha": "2026-12-30T01:55:25.000Z",
+        "fuenteId": "abc-internacional",
+        "fuenteTitle": "ABC - Internacional",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
         "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
         "imagen": "https://s.france24.com/media/display/780aee50-036f-11f2-ab88-59ec80bf33d0/w:1024/p:16x9/8bd759934d15d5aaae34c7c1a8477e1ddaf85c4c.jpg",
@@ -2552,19 +2565,6 @@
         "url": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
         "imagen": "https://s.france24.com/media/display/943c9bea-03cf-11f2-9d8d-c96e65c7c051/w:1024/p:16x9/ES-20261229-150349-150937-CS.jpg",
         "fecha": "2026-12-29T21:39:49.000Z",
-        "fuenteId": "france24-espanol",
-        "fuenteTitle": "France 24 Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia",
-        "url": "https://www.france24.com/es/video/20261229-putin-reconoce-un-fallo-t%C3%A9cnico-tras-el-derribo-de-un-misil-ruso-en-finlandia",
-        "imagen": "https://s.france24.com/media/display/f0a4610a-03cb-11f2-ab2a-dda51d11c6f2/w:1024/p:16x9/ES-20261229-141246-141427-CS.jpg",
-        "fecha": "2026-12-29T21:38:36.000Z",
         "fuenteId": "france24-espanol",
         "fuenteTitle": "France 24 Español",
         "categorias": [
@@ -3859,6 +3859,19 @@
     ],
     "sucesos": [
       {
+        "titulo": "Cientos de opositores cubanos se reúnen en Sol para pedir la intervención de EEUU en Cuba al grito de ¡Gracias, Trump!",
+        "url": "https://www.europapress.es/nacional/noticia-cientos-opositores-cubanos-reunen-sol-pedir-intervencion-eeuu-cuba-grito-gracias-trump-20261229204549.html",
+        "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229204549_120.jpg",
+        "fecha": "2026-12-29T19:45:49.000Z",
+        "fuenteId": "europa-press-sucesos",
+        "fuenteTitle": "Europa Press - Sucesos",
+        "categorias": [
+          "sucesos",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
         "url": "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html",
         "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229200125_120.jpg",
@@ -4104,22 +4117,21 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El Supremo rechaza el recurso de Vox contra los resultados del 29N en Melilla y los declara válidos",
-        "url": "https://www.europapress.es/nacional/noticia-supremo-rechaza-recurso-vox-contra-resultados-29n-melilla-declara-validos-20261229110944.html",
-        "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229110944_120.jpg",
-        "fecha": "2026-12-29T10:09:44.000Z",
-        "fuenteId": "europa-press-sucesos",
-        "fuenteTitle": "Europa Press - Sucesos",
-        "categorias": [
-          "sucesos",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "RTX 40: herramienta gratuita desbloquea núcleos CUDA ocultos",
+        "url": "https://www.profesionalreview.com/2026/12/30/rtx-40-herramienta-desbloquea-nucleos-cuda/",
+        "imagen": "https://www.profesionalreview.com/wp-content/uploads/2026/12/RTX-40_-Herramienta-desbloquea-nucleos-CUDA-sin-tocar-el-VBIOS-002.jpg",
+        "fecha": "2026-12-30T01:54:57.000Z",
+        "fuenteId": "profesional-review",
+        "fuenteTitle": "Profesional Review",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "La intensa resaca de la A-5 con quejas vecinales por los atascos en la superficie: \"Tardamos 20 minutos en un trayecto que antes hacíamos en apenas cinco\"",
         "url": "https://www.elmundo.es/madrid/2026/12/30/6b33fc76fdddff89098b4588.html",
@@ -4363,19 +4375,6 @@
           "actualidad",
           "tecnologia",
           "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Onimusha: Way of the Sword utilizó armas pesadas y estas exigentes sesiones de captura de movimiento para lograr combates realistas",
-        "url": "https://www.nintenderos.com/nintendo-switch-2/onimusha-way-of-the-sword-utilizo-armas-pesadas-y-estas-exigentes-sesiones-de-captura-de-movimiento-para-lograr-combates-realistas/",
-        "imagen": "",
-        "fecha": "2026-12-29T22:02:47.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
         ],
         "idioma": "es"
       }
