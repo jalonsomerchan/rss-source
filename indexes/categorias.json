@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T03:05:22.766Z",
+  "generado": "2026-12-31T03:11:43.578Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El comisario de Almería pone en valor la reestructuración de la Udyco ante los narcos: “Nos están empezando a tener miedo”",
+        "url": "https://www.lavanguardia.com/sucesos/20261231/11720043/comisario-almeria-pone-valor-reestructuracion-udyco-narcos-empezando-miedo.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/31/6b35ba6aea061.jpeg",
+        "fecha": "2026-12-31T02:14:40.000Z",
+        "fuenteId": "la-vanguardia-sucesos",
+        "fuenteTitle": "La Vanguardia - Sucesos",
+        "categorias": [
+          "sucesos",
           "actualidad"
         ],
         "idioma": "es"
@@ -234,18 +247,6 @@
         "fuenteTitle": "ABC - España",
         "categorias": [
           "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Blanca Romero, el personaje del año que no sabíamos que necesitábamos",
-        "url": "https://www.abc.es/gente/blanca-romero-personaje-ano-sabiamos-necesitabamos-20261231005353-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/blanca-romero-RqnVfh5cSsidmBifTueHuHN-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-30T23:53:53.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
           "actualidad"
         ],
         "idioma": "es"
@@ -529,6 +530,110 @@
     ],
     "corazon": [
       {
+        "titulo": "Telecinco fulmina ‘Vamos a ver’: Patricia Pardo confirma la cancelación en directo y admite su mal momento",
+        "url": "https://www.cotilleo.es/2026/12/31/vamos-a-ver-cancelacion-telecinco-542485/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/01/Alejandra-Rubio.webp",
+        "fecha": "2026-12-31T02:44:24.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Irene Rosales y Guillermo anuncian su feliz noticia: el importante paso que dan juntos",
+        "url": "https://www.cotilleo.es/2026/12/31/irene-rosales-guillermo-feliz-noticia-542489/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/04/Irene-Rosales.webp",
+        "fecha": "2026-12-31T02:44:01.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Paula Echevarría look invierno: jersey alpino de mercadillo, pana de Mango y mocasines de Primark",
+        "url": "https://www.cotilleo.es/2026/12/31/paula-echevarria-look-invierno-542490/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Paula-Echevarria-scaled.webp",
+        "fecha": "2026-12-31T02:43:52.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El corte de pelo de Tamara Falcó que recomienda su peluquero: media melena con capas suaves",
+        "url": "https://www.cotilleo.es/2026/12/31/tamara-falco-corte-pelo-capas-542492/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/tamara-falco-corte-pelo-capas-portada-scaled.webp",
+        "fecha": "2026-12-31T02:43:34.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ilia Topuria y Luis Miguel, la pareja empresarial inesperada que ya mira a Estados Unidos",
+        "url": "https://www.cotilleo.es/2026/12/31/ilia-topuria-luis-miguel-mr-ab-542495/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Ilia-Topuria.webp",
+        "fecha": "2026-12-31T02:43:19.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Travis Kelce y Taylor Swift: el regalo de Navidad que no vino de ella",
+        "url": "https://www.cotilleo.es/2026/12/31/travis-kelce-taylor-swift-navidad-542500/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Taylor-Swift-0.webp",
+        "fecha": "2026-12-31T02:42:06.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Clint Eastwood: el certificado de defunción confirma la causa de muerte y quién custodia sus cenizas",
+        "url": "https://www.cotilleo.es/2026/12/31/clint-eastwood-causa-muerte-cenizas-542501/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Eastwood.avif",
+        "fecha": "2026-12-31T02:41:50.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Bella Hadid rescata su abrigo poncho de los 2000 para patinar sobre hielo en Nueva York",
+        "url": "https://www.cotilleo.es/2026/12/31/bella-hadid-abrigo-poncho-hielo-542507/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/bella-hadid-abrigo-poncho-hielo-portada-scaled.webp",
+        "fecha": "2026-12-31T02:40:05.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Cenando con Pablo, youtuber gastronómico: \"Soy una persona que ha tenido que sobrevivir con 500 euros al mes cuando me fui de casa. Mi caché para un restaurante va rondando los 3.000 euros\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/cenando-con-pablo-youtuber-cache-restaurante-3000-euros_4496710/",
         "imagen": "https://images.ecestaticos.com/3O6estVZMqppJXy3-yeYdpw76Vc=/0x0:1706x1040/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F207%2F182%2Fc4d207182f97eef5e3091e4d651ffdcf.jpg",
@@ -685,110 +790,6 @@
         "categorias": [
           "corazon",
           "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Laura Moure y Brian Pérez, de 'La ruleta de la suerte', juntos por Navidad: \"Una imagen vale más que mil palabras\"",
-        "url": "https://www.hola.com/actualidad/20261230943746/laura-moure-brian-perez-ruleta-de-la-suerte-juntos-navidad-plan/",
-        "imagen": "https://www.hola.com/horizon/landscape/9213dff814bc-una-imagen-vale-mas-que-mil-palabras-que-suerte-estar-rodeados-de-personas-con.png",
-        "fecha": "2026-12-30T20:44:20.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cristina Pedroche revela sus últimas pistas del vestido de las Campanadas para despedir 2026: \"Me he sentido poderosa\"",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74819337/cristina-pedroche-ultimas-pistas-vestido-campanadas-2026-2027/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/ff477d58-4961-4948-ab0e-e6fbdaa0a0df.jpg",
-        "fecha": "2026-12-30T20:31:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Amalia de Holanda y la fiebre de los rubíes: cómo la heredera de Orange ha hecho suya la gema más pasional de la realeza",
-        "url": "https://www.hola.com/realeza/casa_holanda/20261230943556/amalia-holanda-fiebre-rubies-heredera-gema-pasional-realeza/",
-        "imagen": "https://www.hola.com/horizon/landscape/15e0ff96e3d7-u580640013.jpg",
-        "fecha": "2026-12-30T20:02:58.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Wyoming se despide para siempre de los platós: así ha sido el último año de uno de los presentadores más emblemáticos de la tele",
-        "url": "https://www.hola.com/actualidad/20261230942568/ultimos-meses-gran-wyoming-television-jubilacion-despedida-programa/",
-        "imagen": "https://www.hola.com/horizon/landscape/f5db7a0e91e3-u254426013.jpg",
-        "fecha": "2026-12-30T20:00:38.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los mejores planes de enero de 2027 para hacer del invierno tu estación favorita",
-        "url": "https://www.cosmopolitan.com/es/consejos-planes/planes-ocio/g74800871/planes-cine-libros-exposicion-madrid-barcelona-enero-2027/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/24ee8ccf-cdac-4b10-807c-eba15aa492ef.jpeg",
-        "fecha": "2026-12-30T20:00:00.000Z",
-        "fuenteId": "cosmopolitan-espana",
-        "fuenteTitle": "Cosmopolitan España",
-        "categorias": [
-          "moda",
-          "corazon"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Nancho Novo adelanta las consecuencias de la enfermedad de Damián en ‘Sueños de libertad’: \"Muchos problemas para la familia\"",
-        "url": "https://www.diezminutos.es/telenovela/espanolas/a74795481/suenos-de-libertad-nancho-novo-damian-enfermedad-ceguera/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/f00d42b3-a372-4d38-82a0-1237c8ee5c94.jpg",
-        "fecha": "2026-12-30T20:00:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¡De 'La isla de las tentaciones' al altar! Dorothy Collado y Jorge Javier Díaz anuncian su compromiso con una pedida de mano de película",
-        "url": "https://www.hola.com/actualidad/20261230943749/dorothy-collado-jorge-javier-diaz-isla-tentaciones-2-anuncian-compromiso-romantica-pedida/",
-        "imagen": "https://www.hola.com/horizon/landscape/669dc1bd2fa6-saveclipapp864889929186469608010072512559758870944535200n.jpg",
-        "fecha": "2026-12-30T19:58:23.000Z",
-        "fuenteId": "hola",
-        "fuenteTitle": "¡Hola!",
-        "categorias": [
-          "corazon",
-          "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Este es el exclusivo menú que el castillo de Carla Bruni y Nicolas Sarkozy tiene preparado para Nochevieja",
-        "url": "https://www.lavanguardia.com/gente/20261230/11719836/exclusivo-menu-castillo-carla-bruni-nicolas-sarkozy-preparado-nochevieja.html",
-        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/07/03/6866c8c9dfaad.jpeg",
-        "fecha": "2026-12-30T19:46:03.000Z",
-        "fuenteId": "la-vanguardia-gente",
-        "fuenteTitle": "La Vanguardia - Gente",
-        "categorias": [
-          "corazon",
-          "actualidad"
         ],
         "idioma": "es"
       }
@@ -1282,6 +1283,18 @@
     ],
     "economia": [
       {
+        "titulo": "Un juez rechaza el desafío de Google, Meta y TikTok a la ley juvenil de California",
+        "url": "https://es.investing.com/news/stock-market-news/un-juez-rechaza-el-desafio-de-google-meta-y-tiktok-a-la-ley-juvenil-de-california-3976401",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB5S0BB_M.jpg",
+        "fecha": "2026-12-31T02:13:25.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El oro se encamina a su cuarta caída mensual por la postura restrictiva de la Fed",
         "url": "https://es.investing.com/news/commodities-news/el-oro-se-encamina-a-su-cuarta-caida-mensual-por-la-postura-restrictiva-de-la-fed-3976399",
         "imagen": "https://content-media.investing.com/news/LYNXNPEB730HT_M.jpg",
@@ -1508,21 +1521,126 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Barfresh Food Group nombra a MaloneBailey como nuevo auditor",
-        "url": "https://es.investing.com/news/sec-filings/barfresh-food-group-nombra-a-malonebailey-como-nuevo-auditor-93CH-3976379",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "fecha": "2026-12-31T00:04:58.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Los 10 giros de guion más impactantes en la historia del anime que nadie vio venir",
+        "url": "https://www.nintenderos.com/2026/12/los-10-giros-de-guion-mas-impactantes-en-la-historia-del-anime-que-nadie-vio-venir/",
+        "imagen": "https://i.ytimg.com/vi/fVP5zq8ehhE/hqdefault.jpg",
+        "fecha": "2026-12-31T02:45:00.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Telecinco fulmina ‘Vamos a ver’: Patricia Pardo confirma la cancelación en directo y admite su mal momento",
+        "url": "https://www.cotilleo.es/2026/12/31/vamos-a-ver-cancelacion-telecinco-542485/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/01/Alejandra-Rubio.webp",
+        "fecha": "2026-12-31T02:44:24.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Irene Rosales y Guillermo anuncian su feliz noticia: el importante paso que dan juntos",
+        "url": "https://www.cotilleo.es/2026/12/31/irene-rosales-guillermo-feliz-noticia-542489/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/04/Irene-Rosales.webp",
+        "fecha": "2026-12-31T02:44:01.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Paula Echevarría look invierno: jersey alpino de mercadillo, pana de Mango y mocasines de Primark",
+        "url": "https://www.cotilleo.es/2026/12/31/paula-echevarria-look-invierno-542490/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Paula-Echevarria-scaled.webp",
+        "fecha": "2026-12-31T02:43:52.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El corte de pelo de Tamara Falcó que recomienda su peluquero: media melena con capas suaves",
+        "url": "https://www.cotilleo.es/2026/12/31/tamara-falco-corte-pelo-capas-542492/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/tamara-falco-corte-pelo-capas-portada-scaled.webp",
+        "fecha": "2026-12-31T02:43:34.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ilia Topuria y Luis Miguel, la pareja empresarial inesperada que ya mira a Estados Unidos",
+        "url": "https://www.cotilleo.es/2026/12/31/ilia-topuria-luis-miguel-mr-ab-542495/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Ilia-Topuria.webp",
+        "fecha": "2026-12-31T02:43:19.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Travis Kelce y Taylor Swift: el regalo de Navidad que no vino de ella",
+        "url": "https://www.cotilleo.es/2026/12/31/travis-kelce-taylor-swift-navidad-542500/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Taylor-Swift-0.webp",
+        "fecha": "2026-12-31T02:42:06.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Clint Eastwood: el certificado de defunción confirma la causa de muerte y quién custodia sus cenizas",
+        "url": "https://www.cotilleo.es/2026/12/31/clint-eastwood-causa-muerte-cenizas-542501/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/Eastwood.avif",
+        "fecha": "2026-12-31T02:41:50.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Bella Hadid rescata su abrigo poncho de los 2000 para patinar sobre hielo en Nueva York",
+        "url": "https://www.cotilleo.es/2026/12/31/bella-hadid-abrigo-poncho-hielo-542507/",
+        "imagen": "https://www.cotilleo.es/wp-content/uploads/2026/12/bella-hadid-abrigo-poncho-hielo-portada-scaled.webp",
+        "fecha": "2026-12-31T02:40:05.000Z",
+        "fuenteId": "cotilleo",
+        "fuenteTitle": "Cotilleo.es",
+        "categorias": [
+          "corazon",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Robert Eggers, director de Werwulf, habla sobre adaptar Berserk al cine: \"Mi compositor se muere de ganas\"",
         "url": "https://areajugones.sport.es/anime/robert-eggers-director-de-werwulf-habla-sobre-adaptar-berserk-al-cine-mi-compositor-se-muere-de-ganas/",
@@ -1530,6 +1648,19 @@
         "fecha": "2026-12-31T02:10:31.000Z",
         "fuenteId": "areajugones",
         "fuenteTitle": "Areajugones",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "12 felicitaciones de Nochevieja y Año Nuevo para enviar por WhatsApp a familia y amigos en 2026 y 2027",
+        "url": "https://www.hobbyconsolas.com/entretenimiento/12-felicitaciones-nochevieja-ano-nuevo-para-enviar-por-whatsapp-familia-amigos-2026-2027_6916296_0.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2025/12/31/6954deaad2d531-78119056.jpeg",
+        "fecha": "2026-12-31T01:55:00.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
         "categorias": [
           "tecnologia",
           "entretenimiento"
@@ -1647,134 +1778,6 @@
         "fuenteTitle": "ABC - Gente",
         "categorias": [
           "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El sorprendente encuentro por Navidad de La Ruleta de la Suerte: Laura Moure y Brian Pérez",
-        "url": "https://www.diezminutos.es/teleprograma/programas-tv/a74820273/encuentro-ruleta-de-la-suerte-laura-moure-y-brian-perez-navidad/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/029334dd-ba6f-4487-9403-2ca0541c5a32.jpg",
-        "fecha": "2026-12-30T22:51:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La madre de Seth Rogen sale a defender a su hijo después de que la autora Joyce Carol Oates se meta con su físico. \"¡No eres una buena persona!\"",
-        "url": "https://www.espinof.com/actores-y-actrices/madre-seth-rogen-sale-a-defender-a-su-hijo-redes-sociales-despues-que-autora-joyce-carol-oates-se-meta-su-fisico-no-eres-buena-persona",
-        "imagen": "https://i.blogs.es/5ae782/seth-rogen-has-a-new-comedy-coming-and-i-was-shook-at-how-good-its-rotten-tomatoes-score-is-cinemablend/1024_2000.jpeg",
-        "fecha": "2026-12-30T22:43:00.000Z",
-        "fuenteId": "espinof",
-        "fuenteTitle": "Espinof",
-        "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una explosión en una vivienda de Madrid deja nueve heridos, entre ellos cuatro policías y dos niños",
-        "url": "https://www.huffingtonpost.es/sociedad/una-explosion-vivienda-madrid-deja-nueve-heridos-cuatro-policias-dosnos-f202612.html",
-        "imagen": "",
-        "fecha": "2026-12-30T22:19:19.000Z",
-        "fuenteId": "huffpost-espana",
-        "fuenteTitle": "HuffPost España",
-        "categorias": [
-          "actualidad",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Descubren el origen de las misteriosas manchas de las paredes de Super Mario 64 tras años de investigación",
-        "url": "https://www.nintenderos.com/2026/12/descubren-el-origen-de-las-misteriosas-manchas-de-las-paredes-de-super-mario-64-tras-anos-de-investigacion/",
-        "imagen": "",
-        "fecha": "2026-12-30T21:50:22.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Makoke bromea con sus sueños para 2027 junto a su marido, Gonzalo: \"Vamos a tener un hijo\"",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74819770/makoke-bromea-metas-2027-vamos-a-tener-un-hijo/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/makoke-gonzalo-detalles-boda-68a4204cb2bbb.jpg",
-        "fecha": "2026-12-30T21:47:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Portada de EL MUNDO del jueves 31 de diciembre de 2026",
-        "url": "https://www.elmundo.es/television/medios/2026/12/30/6b356ae6e4d4d8825a8b4597.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986665553032.png",
-        "fecha": "2026-12-30T21:36:36.000Z",
-        "fuenteId": "el-mundo-television",
-        "fuenteTitle": "El Mundo - Televisión",
-        "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ni Cristóbal, ni Máximo: Nadie puede salvar a Leocadia en ‘La Promesa’: avance de los capítulos 981 y 982 del jueves 31 de diciembre",
-        "url": "https://www.culturaenserie.com/avance-la-promesa-capitulos-981-982-31-diciembre-video.html",
-        "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/12/leocadia-confesion-la-promesa.jpg",
-        "fecha": "2026-12-30T21:27:50.000Z",
-        "fuenteId": "cultura-en-serie",
-        "fuenteTitle": "Cultura en Serie",
-        "categorias": [
-          "entretenimiento",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Francis Ford Coppola elige una de las mejores películas de 2026: \"Es una montaña rusa espiritual\"",
-        "url": "https://www.hobbyconsolas.com/hobbycine/francis-ford-coppola-elige-una-las-mejores-peliculas-2026-es-una-montana-rusa-espiritual_7079325_0.html",
-        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/30/6b357269b86193-01612746.jpeg",
-        "fecha": "2026-12-30T21:08:59.000Z",
-        "fuenteId": "hobby-consolas",
-        "fuenteTitle": "Hobby Consolas",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Serhat tiende una trampa a Berrak y la mantiene secuestrada en ‘El Secreto’, avance del capítulo 18 del domingo 3 de enero en Antena 3",
-        "url": "https://www.culturaenserie.com/el-secreto-capitulo-18-antena-3-3-enero-serhat-secuestro-berrak.html",
-        "imagen": "https://www.culturaenserie.com/wp-content/uploads/2026/12/berrak-el-secreto.jpg",
-        "fecha": "2026-12-30T21:00:00.000Z",
-        "fuenteId": "cultura-en-serie",
-        "fuenteTitle": "Cultura en Serie",
-        "categorias": [
-          "entretenimiento",
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Tres funciones de la app de Digi que probablemente no conoces y que mejorarán tu Smart TV y tu WiFi",
-        "url": "https://www.adslzone.net/noticias/operadores/digi-tres-funciones-app-router-wifi-7-decodificador-digi-tv/",
-        "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/digi-app-pcpal-1212-az-1.jpg",
-        "fecha": "2026-12-30T20:57:55.000Z",
-        "fuenteId": "adslzone",
-        "fuenteTitle": "ADSLZone",
-        "categorias": [
-          "tecnologia",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -3850,6 +3853,19 @@
     ],
     "sucesos": [
       {
+        "titulo": "El comisario de Almería pone en valor la reestructuración de la Udyco ante los narcos: “Nos están empezando a tener miedo”",
+        "url": "https://www.lavanguardia.com/sucesos/20261231/11720043/comisario-almeria-pone-valor-reestructuracion-udyco-narcos-empezando-miedo.html",
+        "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/31/6b35ba6aea061.jpeg",
+        "fecha": "2026-12-31T02:14:40.000Z",
+        "fuenteId": "la-vanguardia-sucesos",
+        "fuenteTitle": "La Vanguardia - Sucesos",
+        "categorias": [
+          "sucesos",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Más de 2.000 personas claman una vez más en Madrid contra el ataque de EEUU a Cuba: \"Trump es la amenaza\"",
         "url": "https://www.europapress.es/nacional/noticia-mas-2000-personas-claman-vez-mas-madrid-contra-ataque-eeuu-cuba-trump-amenaza-20261230210112.html",
         "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230210112_120.jpg",
@@ -4095,22 +4111,22 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Montero ve a Moreno \"muy cómodo en su alianza con Vox\" y sin oponer \"resistencia\" a \"políticas de recorte\" de derechos",
-        "url": "https://www.europapress.es/andalucia/noticia-montero-ve-moreno-muy-comodo-alianza-vox-oponer-resistencia-politicas-recorte-derechos-20261230105953.html",
-        "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230105953_120.jpg",
-        "fecha": "2026-12-30T09:59:53.000Z",
-        "fuenteId": "europa-press-sucesos",
-        "fuenteTitle": "Europa Press - Sucesos",
-        "categorias": [
-          "sucesos",
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "tecnologia": [
+      {
+        "titulo": "Los 10 giros de guion más impactantes en la historia del anime que nadie vio venir",
+        "url": "https://www.nintenderos.com/2026/12/los-10-giros-de-guion-mas-impactantes-en-la-historia-del-anime-que-nadie-vio-venir/",
+        "imagen": "https://i.ytimg.com/vi/fVP5zq8ehhE/hqdefault.jpg",
+        "fecha": "2026-12-31T02:45:00.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Robert Eggers, director de Werwulf, habla sobre adaptar Berserk al cine: \"Mi compositor se muere de ganas\"",
         "url": "https://areajugones.sport.es/anime/robert-eggers-director-de-werwulf-habla-sobre-adaptar-berserk-al-cine-mi-compositor-se-muere-de-ganas/",
@@ -4118,6 +4134,19 @@
         "fecha": "2026-12-31T02:10:31.000Z",
         "fuenteId": "areajugones",
         "fuenteTitle": "Areajugones",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "12 felicitaciones de Nochevieja y Año Nuevo para enviar por WhatsApp a familia y amigos en 2026 y 2027",
+        "url": "https://www.hobbyconsolas.com/entretenimiento/12-felicitaciones-nochevieja-ano-nuevo-para-enviar-por-whatsapp-familia-amigos-2026-2027_6916296_0.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2025/12/31/6954deaad2d531-78119056.jpeg",
+        "fecha": "2026-12-31T01:55:00.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
         "categorias": [
           "tecnologia",
           "entretenimiento"
@@ -4336,34 +4365,6 @@
         "url": "https://elpais.com/mexico/2026-12-30/el-annus-horribilis-para-la-prensa-en-mexico.html",
         "imagen": "https://imagenes.elpais.com/resizer/v2/6B6T4OWWFVDLHAMJUEELPS3HJA.jpg?auth=e289642e697b5a3b26b9e5f5c2fd548cdf2f92bafae8f546b55a6ebaede499cd",
         "fecha": "2026-12-30T22:36:06.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Musetti, un extra de ritmo y un cheque de 5,6 millones",
-        "url": "https://elpais.com/deportes/tenis/2026-12-30/musetti-un-extra-de-ritmo-y-un-cheque-de-56-millones.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/6UUQVNXYMVHPDNM4OQVMNKUPFU.JPG?auth=34e169b0278c6dcdbd5c1f105bc41f2295e46ac0ce1ccc59e0064f717efd27e4",
-        "fecha": "2026-12-30T22:28:26.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Una explosión en una vivienda de Madrid deja nueve intoxicados por humo y una mujer hospitalizada",
-        "url": "https://elpais.com/espana/madrid/2026-12-30/una-explosion-en-una-vivienda-de-madrid-deja-nueve-intoxicados-por-humo-y-una-mujer-hospitalizada.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/3LPON5KIPBFETCBUU5JJLDJYGI.png?auth=42d5d520db049a35d32a91f6dd210ee5aa6a43caa7670df700fc62fc492853f3",
-        "fecha": "2026-12-30T22:11:46.000Z",
         "fuenteId": "el-pais",
         "fuenteTitle": "El País",
         "categorias": [
