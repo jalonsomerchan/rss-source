@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T02:36:51.851Z",
+  "generado": "2026-12-31T03:05:22.766Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -11,6 +11,19 @@
         "fuenteId": "el-confidencial",
         "fuenteTitle": "El Confidencial",
         "categorias": [
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump sopesa reavivar el pulso contra Irán con nuevos ataques, según 'The New York Times'",
+        "url": "https://www.abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/1522180923-kr3-U401127147507vMC-1200x840@diario_abc.JPG",
+        "fecha": "2026-12-31T01:43:37.000Z",
+        "fuenteId": "abc-internacional",
+        "fuenteTitle": "ABC - Internacional",
+        "categorias": [
+          "internacional",
           "actualidad"
         ],
         "idioma": "es"
@@ -230,18 +243,6 @@
         "url": "https://www.abc.es/gente/blanca-romero-personaje-ano-sabiamos-necesitabamos-20261231005353-nt.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/blanca-romero-RqnVfh5cSsidmBifTueHuHN-1200x840@diario_abc.jpg",
         "fecha": "2026-12-30T23:53:53.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La cuarta prórroga y la otra investidura",
-        "url": "https://www.abc.es/economia/cuarta-prorroga-investidura-20261231005223-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/31/1522170201-R3uW9swiO9EvWt7R4x2WVPI-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-30T23:52:23.000Z",
         "fuenteId": "abc",
         "fuenteTitle": "ABC",
         "categorias": [
@@ -528,6 +529,20 @@
     ],
     "corazon": [
       {
+        "titulo": "Cenando con Pablo, youtuber gastronómico: \"Soy una persona que ha tenido que sobrevivir con 500 euros al mes cuando me fui de casa. Mi caché para un restaurante va rondando los 3.000 euros\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/cenando-con-pablo-youtuber-cache-restaurante-3000-euros_4496710/",
+        "imagen": "https://images.ecestaticos.com/3O6estVZMqppJXy3-yeYdpw76Vc=/0x0:1706x1040/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F207%2F182%2Fc4d207182f97eef5e3091e4d651ffdcf.jpg",
+        "fecha": "2026-12-31T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Jacinto Benavente, escritor: \"Los hombres han querido someter todas las cosas a su voluntad, y hoy son esclavos de todas las cosas\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/jacinto-benavente-hombres-someter-cosas-su-voluntad-hoy-esclavos-cosas-1qrt_4488102/",
         "imagen": "https://images.ecestaticos.com/jR7FD1ZKwwKzmlXqOMmg8jt3G6U=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F448%2F81f%2F8fc%2F44881f8fc310f81fda5dfa9e1fdfde47.jpg",
@@ -776,23 +791,21 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Gema Atienza, experta en microbiota: \"Lo que activa nuestro reloj biológico es la entrada de luz por la mañana\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-30/1qrt-gema-atienza-experta-microbiota-reloj-biologico-entrada-luz-manana_4320047/",
-        "imagen": "https://images.ecestaticos.com/ChP4hnF6EiuZhL-Rbr-fjiPih-4=/0x38:688x425/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fc04%2F03c%2F80d%2Fc0403c80d2c09f4c6cd8e07b854af786.png",
-        "fecha": "2026-12-30T19:45:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
-        ],
-        "idioma": "es"
       }
     ],
     "cultura": [
+      {
+        "titulo": "Quentin Tarantino, director de cine, 63 años, sobre su cinta de animación favorita: \"Es una película casi perfecta\"",
+        "url": "https://www.elconfidencial.com/cultura/cine/2026-12-31/quentin-tarantino-pelicula-animacion-favorita-1qrt_4495543/",
+        "imagen": "https://images.ecestaticos.com/mbksbGEtwrsetBFWbwNvXM_0kCI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0a7%2F3e1%2F38c%2F0a73e138c2c7fa374f1cee014e87d76c.jpg",
+        "fecha": "2026-12-31T02:00:00.000Z",
+        "fuenteId": "el-confidencial-cultura",
+        "fuenteTitle": "El Confidencial - Cultura",
+        "categorias": [
+          "cultura"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "'El maestro del amor': Mauricio Wiesenthal combate los fanatismos religiosos con una fábula oriental",
         "url": "https://www.elespanol.com/el-cultural/letras/20261231/maestro-amor-mauricio-wiesenthal-combate-fanatismos-religiosos-fabula-oriental/1003744508757_0.html",
@@ -1019,18 +1032,6 @@
         "fecha": "2026-12-30T21:00:00.000Z",
         "fuenteId": "el-confidencial-cultura",
         "fuenteTitle": "El Confidencial - Cultura",
-        "categorias": [
-          "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Morante y la silla donde se sentó la historia",
-        "url": "https://www.abc.es/cultura/toros/sevilla/morante-silla-sento-historia-20261231181025-nts.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/31/morante-silla-RkNBWKylRwy4ZxYP4h0vuhN-1200x840@diario_abc.jpg",
-        "fecha": "2026-12-30T20:58:32.000Z",
-        "fuenteId": "abc-cultura",
-        "fuenteTitle": "ABC - Cultura",
         "categorias": [
           "cultura"
         ],
@@ -1281,6 +1282,66 @@
     ],
     "economia": [
       {
+        "titulo": "El oro se encamina a su cuarta caída mensual por la postura restrictiva de la Fed",
+        "url": "https://es.investing.com/news/commodities-news/el-oro-se-encamina-a-su-cuarta-caida-mensual-por-la-postura-restrictiva-de-la-fed-3976399",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEB730HT_M.jpg",
+        "fecha": "2026-12-31T02:05:56.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "La actividad fabril de China sigue en contracción por tercer mes consecutivo en diciembre",
+        "url": "https://es.investing.com/news/economic-indicators/la-actividad-fabril-de-china-sigue-en-contraccion-por-tercer-mes-consecutivo-en-diciembre-3976397",
+        "imagen": "https://content-media.investing.com/news/LYNXNPEC2025Y_M.jpg",
+        "fecha": "2026-12-31T01:47:38.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Gran accionista vende 5,9 millones de dólares en acciones de Optimum Communications",
+        "url": "https://es.investing.com/news/insider-trading-news/gran-accionista-vende-59-millones-de-dolares-en-acciones-de-optimum-communications-93CH-3976395",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+        "fecha": "2026-12-31T01:47:07.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El jefe de IA de Microsoft advierte sobre riesgos de IA fuera de control y predice avances médicos en 2027",
+        "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-microsoft-advierte-sobre-riesgos-de-ia-fuera-de-control-y-predice-avances-medicos-en-2027-3976393",
+        "imagen": "https://content-media.investing.com/news/LYNXMPEB3R08Z_M.jpg",
+        "fecha": "2026-12-31T01:45:04.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "El director ejecutivo de Freenome, Aaron Elliott, vende 137.000 dólares en acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-freenome-aaron-elliott-vende-137000-dolares-en-acciones-93CH-3976392",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+        "fecha": "2026-12-31T01:31:45.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "El petróleo cotiza mixto mientras el aumento de reservas en EE.UU. compensa nuevos ataques en Ormuz",
         "url": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391",
         "imagen": "https://content-media.investing.com/news/LYNXMPEA601YK_M.jpg",
@@ -1459,69 +1520,22 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El COO de Meta, Javier Olivan, vende acciones por 1,06 millones de dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-coo-de-meta-javier-olivan-vende-acciones-por-106-millones-de-dolares-93CH-3976376",
-        "imagen": "https://content-media.investing.com/news/LYNXNPEC4Q0CT_M.jpg",
-        "fecha": "2026-12-31T00:03:07.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La inflación del IPC de Corea del Sur se acelera en diciembre",
-        "url": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-corea-del-sur-se-acelera-en-diciembre-3976377",
-        "imagen": "https://content-media.investing.com/news/LYNXMPEB4Q0N9_M.jpg",
-        "fecha": "2026-12-31T00:03:01.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Opportunity Bancorp Kenneth M. Walsh vende 53.115 dólares en acciones",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-opportunity-bancorp-kenneth-m-walsh-vende-53115-dolares-en-acciones-93CH-3976375",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-        "fecha": "2026-12-31T00:02:19.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El director de Landmark Bancorp Jim Lewis vende acciones por 13.470 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-landmark-bancorp-jim-lewis-vende-acciones-por-13470-dolares-93CH-3976374",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fecha": "2026-12-31T00:02:18.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Director de Expensify vende acciones ordinarias por 98.426 dólares",
-        "url": "https://es.investing.com/news/insider-trading-news/director-de-expensify-vende-acciones-ordinarias-por-98426-dolares-93CH-3976373",
-        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "fecha": "2026-12-31T00:02:12.000Z",
-        "fuenteId": "investing-es-noticias",
-        "fuenteTitle": "Investing.com España - Noticias",
-        "categorias": [
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Robert Eggers, director de Werwulf, habla sobre adaptar Berserk al cine: \"Mi compositor se muere de ganas\"",
+        "url": "https://areajugones.sport.es/anime/robert-eggers-director-de-werwulf-habla-sobre-adaptar-berserk-al-cine-mi-compositor-se-muere-de-ganas/",
+        "imagen": "https://areajugones.sport.es/wp-content/uploads/2026/12/berserk-1-1-1024x576.jpg",
+        "fecha": "2026-12-31T02:10:31.000Z",
+        "fuenteId": "areajugones",
+        "fuenteTitle": "Areajugones",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Top 10 mangas increíbles que aún no tienen anime pero merecen adaptación urgente",
         "url": "https://www.nintenderos.com/2026/12/top-10-mangas-increibles-que-aun-no-tienen-anime-pero-merecen-adaptacion-urgente/",
@@ -1761,19 +1775,6 @@
         "fuenteTitle": "ADSLZone",
         "categorias": [
           "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La influencer Abuela de dragones, de 92 años, se defiende de las críticas por hablar de 'Harry Potter': \"Siempre he mostrado mi apoyo al colectivo LGTB\"",
-        "url": "https://www.huffingtonpost.es/virales/la-influencer-abuela-dragones-92nos-defiende-criticas-hablar-harry-potter-siempre-he-mostrado-mi-apoyo-colectivo-lgtb-f202612.html",
-        "imagen": "",
-        "fecha": "2026-12-30T20:55:19.000Z",
-        "fuenteId": "huffpost-espana",
-        "fuenteTitle": "HuffPost España",
-        "categorias": [
-          "actualidad",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2037,6 +2038,20 @@
     ],
     "hogar": [
       {
+        "titulo": "Cenando con Pablo, youtuber gastronómico: \"Soy una persona que ha tenido que sobrevivir con 500 euros al mes cuando me fui de casa. Mi caché para un restaurante va rondando los 3.000 euros\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/cenando-con-pablo-youtuber-cache-restaurante-3000-euros_4496710/",
+        "imagen": "https://images.ecestaticos.com/3O6estVZMqppJXy3-yeYdpw76Vc=/0x0:1706x1040/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F207%2F182%2Fc4d207182f97eef5e3091e4d651ffdcf.jpg",
+        "fecha": "2026-12-31T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Jacinto Benavente, escritor: \"Los hombres han querido someter todas las cosas a su voluntad, y hoy son esclavos de todas las cosas\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/jacinto-benavente-hombres-someter-cosas-su-voluntad-hoy-esclavos-cosas-1qrt_4488102/",
         "imagen": "https://images.ecestaticos.com/jR7FD1ZKwwKzmlXqOMmg8jt3G6U=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F448%2F81f%2F8fc%2F44881f8fc310f81fda5dfa9e1fdfde47.jpg",
@@ -2287,22 +2302,22 @@
           "hogar"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "El Corte Inglés celebra el Súper Jueves en su outlet antes de lo esperado con una liquidación de abrigos Helly Hansen a mitad de precio",
-        "url": "https://www.compradiccion.com/moda-hombre/corte-ingles-celebra-super-jueves-su-outlet-antes-esperado-liquidacion-abrigos-helly-hansen-a-mitad-precio",
-        "imagen": "https://i.blogs.es/aa4de3/outlet-y-detalle-de-chaqueta-hh/1024_2000.jpeg",
-        "fecha": "2026-12-30T09:00:48.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "Trump sopesa reavivar el pulso contra Irán con nuevos ataques, según 'The New York Times'",
+        "url": "https://www.abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html",
+        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/1522180923-kr3-U401127147507vMC-1200x840@diario_abc.JPG",
+        "fecha": "2026-12-31T01:43:37.000Z",
+        "fuenteId": "abc-internacional",
+        "fuenteTitle": "ABC - Internacional",
+        "categorias": [
+          "internacional",
+          "actualidad"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Poderosa tormenta invernal azota California con alertas de evacuación",
         "url": "https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -2544,19 +2559,6 @@
         "fuenteTitle": "Euronews Español",
         "categorias": [
           "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Israel atacó un bus en Líbano alegando que llevaba armas de Hezbolá",
-        "url": "https://www.dw.com/es/israel-atacó-un-bus-en-líbano-alegando-que-llevaba-armas-de-hezbolá/a-80323383?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-30T20:25:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
         ],
         "idioma": "es"
       }
@@ -3584,6 +3586,20 @@
     ],
     "salud": [
       {
+        "titulo": "Cenando con Pablo, youtuber gastronómico: \"Soy una persona que ha tenido que sobrevivir con 500 euros al mes cuando me fui de casa. Mi caché para un restaurante va rondando los 3.000 euros\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/cenando-con-pablo-youtuber-cache-restaurante-3000-euros_4496710/",
+        "imagen": "https://images.ecestaticos.com/3O6estVZMqppJXy3-yeYdpw76Vc=/0x0:1706x1040/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc4d%2F207%2F182%2Fc4d207182f97eef5e3091e4d651ffdcf.jpg",
+        "fecha": "2026-12-31T02:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Jacinto Benavente, escritor: \"Los hombres han querido someter todas las cosas a su voluntad, y hoy son esclavos de todas las cosas\"",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/jacinto-benavente-hombres-someter-cosas-su-voluntad-hoy-esclavos-cosas-1qrt_4488102/",
         "imagen": "https://images.ecestaticos.com/jR7FD1ZKwwKzmlXqOMmg8jt3G6U=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F448%2F81f%2F8fc%2F44881f8fc310f81fda5dfa9e1fdfde47.jpg",
@@ -3823,19 +3839,6 @@
         "url": "https://www.elespanol.com/ciencia/20261230/veterinarios-expertos-recomiendan-acariciar-gato-ninos-practiquen-peluche/1003744506970_0.html",
         "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432285.jpg?p=w:1706/h:960&h=R6qkCD-R",
         "fecha": "2026-12-30T16:26:51.000Z",
-        "fuenteId": "el-espanol-ciencia",
-        "fuenteTitle": "El Español - Ciencia",
-        "categorias": [
-          "ciencia",
-          "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Julián Alonso, pescadero: \"La cena más rica y sabrosa en Nochevieja no tiene gambas ni cigalas, sino rodaballo y lubina\"",
-        "url": "https://www.elespanol.com/ciencia/20261230/julian-alonso-pescadero-cena-rica-sabrosa-nochevieja-no-gambas-cigalas-rodaballo-lubina/1003744503170_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433722.jpg?p=w:1706/h:960&h=ZI1KYPIJ",
-        "fecha": "2026-12-30T16:25:42.000Z",
         "fuenteId": "el-espanol-ciencia",
         "fuenteTitle": "El Español - Ciencia",
         "categorias": [
@@ -4109,6 +4112,19 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Robert Eggers, director de Werwulf, habla sobre adaptar Berserk al cine: \"Mi compositor se muere de ganas\"",
+        "url": "https://areajugones.sport.es/anime/robert-eggers-director-de-werwulf-habla-sobre-adaptar-berserk-al-cine-mi-compositor-se-muere-de-ganas/",
+        "imagen": "https://areajugones.sport.es/wp-content/uploads/2026/12/berserk-1-1-1024x576.jpg",
+        "fecha": "2026-12-31T02:10:31.000Z",
+        "fuenteId": "areajugones",
+        "fuenteTitle": "Areajugones",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "PS6: detectan referencias en nuevos controladores de AMD",
         "url": "https://www.profesionalreview.com/2026/12/31/ps6-detectan-referencias-controladores-amd/",
         "imagen": "https://www.profesionalreview.com/wp-content/uploads/2026/12/PS6_-el-desarrollo-sigue-a-paso-firme-segun-filtraciones.jpg",
@@ -4354,18 +4370,6 @@
           "actualidad",
           "tecnologia",
           "ciencia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ultrahuman desactiva la medición de oxígeno en sangre de sus anillos Ring Air y Ring Pro porque las lecturas no cumplían sus estándares de precisión",
-        "url": "https://www.larazon.es/tecnologia-consumo/ultrahuman-desactiva-medicion-oxigeno-sangre-sus-anillos-ring-air-ring-pro-porque-lecturas-no-cumplian-sus-estandares-precision_202612306b357865e379b114e4e93dfd.html",
-        "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/30/1FCC9395-1231-4996-A578-526624B9D58D/ultrahuman-ring-pro-sus-sensores-salud_96.jpg?crop=1900,1069,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-        "fecha": "2026-12-30T22:00:00.000Z",
-        "fuenteId": "andro4all",
-        "fuenteTitle": "Andro4all",
-        "categorias": [
-          "tecnologia"
         ],
         "idioma": "es"
       }
