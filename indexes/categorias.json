@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T03:21:46.041Z",
+  "generado": "2027-01-01T03:26:52.168Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,19 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los mejores peores momentos de la Nochevieja televisiva: Rodrigo Cuevas, la venganza de La 1, el desasosiego de Pedroche y Chicote, y Cachitos a por todas",
+        "url": "https://www.huffingtonpost.es/life/los-mejores-peores-momentos-nochevieja-televisiva-f202701.html",
+        "imagen": "",
+        "fecha": "2027-01-01T02:51:20.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
         ],
         "idioma": "es"
       },
@@ -234,20 +247,6 @@
         "fuenteTitle": "ABC",
         "categorias": [
           "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
-        "url": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
-        "imagen": "https://imagenes.elpais.com/resizer/v2/WRDJUFXBFBGRNCRHSAPMB56BJA.jpg?auth=ca9fda35d4d708e4d3b9c2c0ce8585a0ef284265679a61e159c89f504da2c376",
-        "fecha": "2027-01-01T00:11:34.000Z",
-        "fuenteId": "el-pais",
-        "fuenteTitle": "El País",
-        "categorias": [
-          "actualidad",
-          "tecnologia",
-          "ciencia"
         ],
         "idioma": "es"
       }
@@ -530,6 +529,20 @@
     ],
     "corazon": [
       {
+        "titulo": "Bertrand Russell, filósofo británico, sobre la vida y la muerte: \"Una existencia humana individual debería ser como un río\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2027-01-01/bertrand-russell-filosofo-existencia-humana-rio-1qrt_4496240/",
+        "imagen": "https://images.ecestaticos.com/uTT7cUfoePlGPgMkob9XOiGyDWs=/0x0:1860x1046/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Faab%2Fdd8%2F41c%2Faabdd841cbd8bb67684c8e9aa0b03891.jpg",
+        "fecha": "2027-01-01T03:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "La indirecta de Jesús Vázquez sobre Cristina Pedroche y el cameo sorpresa de la niña de Shrek en las Campanadas de TVE",
         "url": "https://www.hola.com/actualidad/20270101943935/la-indirecta-de-jesus-vazquez-sobre-cristina-pedroche-y-el-cameo-sorpresa-de-la-nina-de-shrek-en-las-campanadas-de-tve/",
         "imagen": "https://www.hola.com/horizon/landscape/41024eb54ecb-thn.jpg",
@@ -776,19 +789,6 @@
         "categorias": [
           "corazon",
           "moda"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El impresionante detalle que no todo el mundo vio del look de Cristina Pedroche en las Campanadas 2027",
-        "url": "https://www.cosmopolitan.com/es/famosos/estilo-moda/a74817908/detalle-look-cristina-pedroche-campanadas-nochevieja-2027/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/861c5f7d-8d5d-4d26-b6e4-7f252ff1a00e.jpg",
-        "fecha": "2026-12-31T23:01:00.000Z",
-        "fuenteId": "cosmopolitan-espana",
-        "fuenteTitle": "Cosmopolitan España",
-        "categorias": [
-          "moda",
-          "corazon"
         ],
         "idioma": "es"
       }
@@ -1310,6 +1310,30 @@
     ],
     "economia": [
       {
+        "titulo": "El director de DSS, Chan Heng Fai Ambrose, reporta operaciones con acciones",
+        "url": "https://es.investing.com/news/insider-trading-news/el-director-de-dss-chan-heng-fai-ambrose-reporta-operaciones-con-acciones-93CH-3976903",
+        "imagen": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
+        "fecha": "2027-01-01T02:47:08.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Ejecutivo de Walmart vende acciones por 142.600 dólares",
+        "url": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-walmart-vende-acciones-por-142600-dolares-93CH-3976902",
+        "imagen": "https://content-media.investing.com/news/wallmart_M_1440049026.jpg",
+        "fecha": "2027-01-01T02:46:46.000Z",
+        "fuenteId": "investing-es-noticias",
+        "fuenteTitle": "Investing.com España - Noticias",
+        "categorias": [
+          "economia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "ARK de Cathie Wood vende acciones de Amazon y compra Bullish y Coinbase",
         "url": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-amazon-y-compra-bullish-y-coinbase-93CH-3976901",
         "imagen": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg",
@@ -1538,35 +1562,87 @@
           "economia"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Alcaraz y el Six Kings Slam: a dos partidos de ganar seis millones de dólares",
-        "url": "https://palco23.mundodeportivo.com/competiciones/alcaraz-y-el-six-kings-slam-a-dos-partidos-de-ganar-seis-millones-de-dolares",
-        "imagen": "",
-        "fecha": "2027-01-01T00:30:39.073Z",
-        "fuenteId": "palco23",
-        "fuenteTitle": "Palco23",
-        "categorias": [
-          "deportes",
-          "economia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La empresa deportiva de Tiger Woods y Rory McIlroy alcanza un valor de 1.200 millones",
-        "url": "https://palco23.mundodeportivo.com/competiciones/la-empresa-deportiva-de-tiger-woods-y-rory-mcilroy-alcanza-un-valor-de-1200-millones",
-        "imagen": "",
-        "fecha": "2027-01-01T00:30:39.073Z",
-        "fuenteId": "palco23",
-        "fuenteTitle": "Palco23",
-        "categorias": [
-          "deportes",
-          "economia"
-        ],
-        "idioma": "es"
       }
     ],
     "entretenimiento": [
+      {
+        "titulo": "Splatoon 3 y Splatoon Raiders protagonizan una nueva rotación de iconos en Nintendo Switch Online",
+        "url": "https://www.nintenderos.com/2027/01/splatoon-3-y-splatoon-raiders-protagonizan-una-nueva-rotacion-de-iconos-en-nintendo-switch-online/",
+        "imagen": "",
+        "fecha": "2027-01-01T02:55:16.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los mejores peores momentos de la Nochevieja televisiva: Rodrigo Cuevas, la venganza de La 1, el desasosiego de Pedroche y Chicote, y Cachitos a por todas",
+        "url": "https://www.huffingtonpost.es/life/los-mejores-peores-momentos-nochevieja-televisiva-f202701.html",
+        "imagen": "",
+        "fecha": "2027-01-01T02:51:20.000Z",
+        "fuenteId": "huffpost-espana",
+        "fuenteTitle": "HuffPost España",
+        "categorias": [
+          "actualidad",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Películas y series de estreno en Netflix, HBO Max, SkyShowtime, Prime Video y Disney+ en el fin de semana de Año Nuevo",
+        "url": "https://www.hobbyconsolas.com/hobbycine/peliculas-series-estreno-netflix-hbo-max-skyshowtime-prime-video-disney-fin-semana-ano-nuevo_7079104_0.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae8516ed4e492-69547171.jpeg",
+        "fecha": "2027-01-01T02:45:00.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Animal Crossing celebra la llegada de 2027 con una felicitación especial de Año Nuevo",
+        "url": "https://www.nintenderos.com/2027/01/animal-crossing-celebra-la-llegada-de-2027-con-una-felicitacion-especial-de-ano-nuevo/",
+        "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3dd.png",
+        "fecha": "2027-01-01T02:44:28.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los 4 grandes Super Saiyans vencen a Hatchyack, el monstruo creado por el rencor a los saiyans",
+        "url": "https://www.hobbyconsolas.com/hobbycine/los-4-grandes-super-saiyans-vencen-hatchyack-monstruo-creado-por-rencor-los-saiyans_7079586_1.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2027/01/01/6b3711442e81c0-67378699.png",
+        "fecha": "2027-01-01T02:37:21.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los Guerreros Z vencen al Dr. Raichi, el Guerrero Fantasma definitivo",
+        "url": "https://www.hobbyconsolas.com/hobbycine/los-guerreros-z-vencen-dr-raichi-guerrero-fantasma-definitivo_7079585_1.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2027/01/01/6b370f2b072f56-45883510.png",
+        "fecha": "2027-01-01T02:28:13.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "La vivienda, la sanidad, la educación y la propia incertidumbre en RTVE ponen letra a 'Cachitos'",
         "url": "https://www.lavanguardia.com/television/20270101/11720461/vivienda-sanidad-educacion-propia-incertidumbre-rtve-ponen-letra-cachitos.html",
@@ -1738,83 +1814,6 @@
         "fuenteId": "vertele",
         "fuenteTitle": "Vertele",
         "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Treinta años sin Diana de Gales: un aniversario clave marcado por la ruptura de sus hijos y sin homenaje oficial a la vista",
-        "url": "https://www.elespanol.com/corazon/casas-reales/20270101/treinta-anos-sin-diana-gales-aniversario-clave-marcado-ruptura-hijos-homenaje-oficial-vista/1003744491510_0.html",
-        "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426126.png?p=w:1706/h:960&h=s_Ql2-0F",
-        "fecha": "2026-12-31T23:36:42.000Z",
-        "fuenteId": "jaleos",
-        "fuenteTitle": "Jaleos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Five Nights at Freddy’s publica una misteriosa felicitación de Año Nuevo con posibles pistas sobre el futuro de la saga",
-        "url": "https://www.nintenderos.com/2027/01/five-nights-at-freddys-publica-una-misteriosa-felicitacion-de-ano-nuevo-con-posibles-pistas-sobre-el-futuro-de-la-saga/",
-        "imagen": "",
-        "fecha": "2026-12-31T23:36:17.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cristina Pedroche deslumbra con un espectacular vestido que representa \" la dualidad entre la luz y la oscuridad\"",
-        "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74825304/cristina-pedroche-deslumbra-vestido-luces-led/",
-        "imagen": "https://hips.hearstapps.com/hmg-prod/images/7850333f-1c5f-480e-87bf-797611f16b67.png",
-        "fecha": "2026-12-31T23:33:00.000Z",
-        "fuenteId": "diez-minutos",
-        "fuenteTitle": "Diez Minutos",
-        "categorias": [
-          "corazon",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Masiva sentencia de la audiencia a las Campanadas de RTVE por lo que han hecho Silvia Abril, Jesús Vázquez y Manuel Carrasco",
-        "url": "https://eltelevisero.huffingtonpost.es/2027/01/masiva-sentencia-de-la-audiencia-a-las-campanadas-de-rtve-por-lo-que-han-hecho-silvia-abril-jesus-vazquez-y-manuel-carrasco/",
-        "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3b6.png",
-        "fecha": "2026-12-31T23:30:39.000Z",
-        "fuenteId": "el-televisero",
-        "fuenteTitle": "El Televisero",
-        "categorias": [
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Ya está activa la promoción de Reyes de AliExpress: hasta 57 euros de descuento con la Switch 2 por 341 euros",
-        "url": "https://www.avpasion.com/ya-esta-activa-promocion-reyes-aliexpress/",
-        "imagen": "",
-        "fecha": "2026-12-31T23:30:37.000Z",
-        "fuenteId": "avpasion",
-        "fuenteTitle": "AVPasión",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "El luminoso vestido de Cristina Pedroche, la Zendaya de Vallecas, para sus 13ª campanadas",
-        "url": "https://www.huffingtonpost.es/life/moda/el-luminoso-vestido-cristina-pedroche-zendaya-vallecas-f202701.html",
-        "imagen": "",
-        "fecha": "2026-12-31T23:29:18.000Z",
-        "fuenteId": "huffpost-espana",
-        "fuenteTitle": "HuffPost España",
-        "categorias": [
-          "actualidad",
           "entretenimiento"
         ],
         "idioma": "es"
@@ -2070,6 +2069,20 @@
       }
     ],
     "hogar": [
+      {
+        "titulo": "Bertrand Russell, filósofo británico, sobre la vida y la muerte: \"Una existencia humana individual debería ser como un río\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2027-01-01/bertrand-russell-filosofo-existencia-humana-rio-1qrt_4496240/",
+        "imagen": "https://images.ecestaticos.com/uTT7cUfoePlGPgMkob9XOiGyDWs=/0x0:1860x1046/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Faab%2Fdd8%2F41c%2Faabdd841cbd8bb67684c8e9aa0b03891.jpg",
+        "fecha": "2027-01-01T03:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Barbara Fredrickson (62 años), psicóloga: “Una de las formas más fáciles de sentirte mejor es salir de casa y hablar con desconocidos”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2027-01-01/barbara-fredrickson-62-anos-psicologa-1qrt_4495452/",
@@ -2330,22 +2343,22 @@
           "corazon"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Ikea liquida por 9,99 euros el carrito estrecho ideal para los huecos desaprovechados del baño, la cocina o el recibidor",
-        "url": "https://www.compradiccion.com/decoracion-y-muebles/ikea-liquida-9-99-euros-carrito-estrecho-ideal-para-huecos-desaprovechados-bano-cocina-recibidor",
-        "imagen": "https://i.blogs.es/80e122/ikea-10/1024_2000.jpeg",
-        "fecha": "2026-12-31T12:00:46.000Z",
-        "fuenteId": "compradiccion",
-        "fuenteTitle": "Compradicción",
-        "categorias": [
-          "hogar",
-          "tecnologia"
-        ],
-        "idioma": "es"
       }
     ],
     "internacional": [
+      {
+        "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+        "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2027-01-01T02:49:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
         "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -2585,18 +2598,6 @@
         "url": "https://es.euronews.com/2026/12/31/hong-kong-2027-mayor-espectaculo-fuegos-artificiales-historia-drones-ano-nuevo",
         "imagen": "",
         "fecha": "2026-12-31T20:32:27.000Z",
-        "fuenteId": "euronews-espanol",
-        "fuenteTitle": "Euronews Español",
-        "categorias": [
-          "internacional"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Hong Kong recibe 2027 con su mayor espectáculo de fuegos artificiales, según los organizadores",
-        "url": "https://es.euronews.com/video/2026/12/31/hong-kong-recibe-2027-con-su-mayor-espectaculo-de-fuegos-artificiales-segun-los-organizado",
-        "imagen": "",
-        "fecha": "2026-12-31T20:00:25.000Z",
         "fuenteId": "euronews-espanol",
         "fuenteTitle": "Euronews Español",
         "categorias": [
@@ -3365,6 +3366,19 @@
     ],
     "politica": [
       {
+        "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+        "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2027-01-01T02:49:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Muere el torero cordobés Manuel Cano 'El Pireo' a los 83 años",
         "url": "https://www.abc.es/espana/andalucia/cordoba/muere-torero-cordobes-manuel-cano-pireo-anos-20261231145909-nts.html",
         "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/7767454-R1tQYNE99UBOHYSGXajRyGM-1200x840@diario_abc.jpg",
@@ -3610,22 +3624,23 @@
           "politica"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Alemania celebra la llegada del Año Nuevo 2027",
-        "url": "https://www.dw.com/es/alemania-celebra-la-llegada-del-año-nuevo-2027/a-80328337?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2026-12-31T22:05:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
       }
     ],
     "salud": [
+      {
+        "titulo": "Bertrand Russell, filósofo británico, sobre la vida y la muerte: \"Una existencia humana individual debería ser como un río\"",
+        "url": "https://www.elconfidencial.com/alma-corazon-vida/2027-01-01/bertrand-russell-filosofo-existencia-humana-rio-1qrt_4496240/",
+        "imagen": "https://images.ecestaticos.com/uTT7cUfoePlGPgMkob9XOiGyDWs=/0x0:1860x1046/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Faab%2Fdd8%2F41c%2Faabdd841cbd8bb67684c8e9aa0b03891.jpg",
+        "fecha": "2027-01-01T03:00:00.000Z",
+        "fuenteId": "el-confidencial-alma-corazon-vida",
+        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
+        "categorias": [
+          "salud",
+          "hogar",
+          "corazon"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Barbara Fredrickson (62 años), psicóloga: “Una de las formas más fáciles de sentirte mejor es salir de casa y hablar con desconocidos”",
         "url": "https://www.elconfidencial.com/alma-corazon-vida/2027-01-01/barbara-fredrickson-62-anos-psicologa-1qrt_4495452/",
@@ -3876,20 +3891,6 @@
         "categorias": [
           "actualidad",
           "salud"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La filosofía de vida de Einstein: \"No podemos resolver un problema si razonamos de la misma manera en la que lo creamos\"",
-        "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-31/1qrt-filosofia-vida-einstein-no-podemos-resolver-problema_4159556/",
-        "imagen": "https://images.ecestaticos.com/LPsJuS7ExhOZaJ85T0ew7xaNgBI=/0x0:2272x1776/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8ef%2F1c4%2F843%2F8ef1c484337a997271c42b2d77b2ae86.jpg",
-        "fecha": "2026-12-31T13:45:00.000Z",
-        "fuenteId": "el-confidencial-alma-corazon-vida",
-        "fuenteTitle": "El Confidencial - Alma, Corazón y Vida",
-        "categorias": [
-          "salud",
-          "hogar",
-          "corazon"
         ],
         "idioma": "es"
       }
@@ -4158,6 +4159,83 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\"",
+        "url": "https://www.elconfidencial.com/tecnologia/2027-01-01/brad-smith-microsoft-evolucion-ia-tiempo-prestado-1qrt_4494524/",
+        "imagen": "https://images.ecestaticos.com/saFTweKKzIeX0pB5oxHfbx7yJ0o=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc6c%2F665%2Fa30%2Fc6c665a300505792f24e6c5c9e467c4e.jpg",
+        "fecha": "2027-01-01T03:00:00.000Z",
+        "fuenteId": "el-confidencial-tecnologia",
+        "fuenteTitle": "El Confidencial - Tecnología",
+        "categorias": [
+          "tecnologia"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Splatoon 3 y Splatoon Raiders protagonizan una nueva rotación de iconos en Nintendo Switch Online",
+        "url": "https://www.nintenderos.com/2027/01/splatoon-3-y-splatoon-raiders-protagonizan-una-nueva-rotacion-de-iconos-en-nintendo-switch-online/",
+        "imagen": "",
+        "fecha": "2027-01-01T02:55:16.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Películas y series de estreno en Netflix, HBO Max, SkyShowtime, Prime Video y Disney+ en el fin de semana de Año Nuevo",
+        "url": "https://www.hobbyconsolas.com/hobbycine/peliculas-series-estreno-netflix-hbo-max-skyshowtime-prime-video-disney-fin-semana-ano-nuevo_7079104_0.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae8516ed4e492-69547171.jpeg",
+        "fecha": "2027-01-01T02:45:00.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Animal Crossing celebra la llegada de 2027 con una felicitación especial de Año Nuevo",
+        "url": "https://www.nintenderos.com/2027/01/animal-crossing-celebra-la-llegada-de-2027-con-una-felicitacion-especial-de-ano-nuevo/",
+        "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3dd.png",
+        "fecha": "2027-01-01T02:44:28.000Z",
+        "fuenteId": "nintenderos",
+        "fuenteTitle": "Nintenderos",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los 4 grandes Super Saiyans vencen a Hatchyack, el monstruo creado por el rencor a los saiyans",
+        "url": "https://www.hobbyconsolas.com/hobbycine/los-4-grandes-super-saiyans-vencen-hatchyack-monstruo-creado-por-rencor-los-saiyans_7079586_1.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2027/01/01/6b3711442e81c0-67378699.png",
+        "fecha": "2027-01-01T02:37:21.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Los Guerreros Z vencen al Dr. Raichi, el Guerrero Fantasma definitivo",
+        "url": "https://www.hobbyconsolas.com/hobbycine/los-guerreros-z-vencen-dr-raichi-guerrero-fantasma-definitivo_7079585_1.html",
+        "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2027/01/01/6b370f2b072f56-45883510.png",
+        "fecha": "2027-01-01T02:28:13.000Z",
+        "fuenteId": "hobby-consolas",
+        "fuenteTitle": "Hobby Consolas",
+        "categorias": [
+          "tecnologia",
+          "entretenimiento"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
         "url": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
         "imagen": "https://imagenes.elpais.com/resizer/v2/TD6ROQQ5ZND6ZIG2AKRYG64J5I.png?auth=145a53d73837bdc731b45f8dba498750b8b2eaf4207317ac62fc1c8514882fcd",
@@ -4334,84 +4412,6 @@
         "url": "https://www.nintenderos.com/nintendo-switch-2/todos-juegos-gratis-nintendo-switch/",
         "imagen": "https://i.ytimg.com/vi/2rTU8Fej9RA/hqdefault.jpg",
         "fecha": "2026-12-31T23:00:31.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Todos los códigos de Pokémon Champions activos gratis y eventos (enero 2027)",
-        "url": "https://www.nintenderos.com/nintendo-switch-2/codigos-pokemon-champions/",
-        "imagen": "https://pbs.twimg.com/media/HWQTotbW8AAp29q?format=jpg&name=large",
-        "fecha": "2026-12-31T23:00:26.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los detalles del vestido de Cristina Pedroche en las campanadas 2026: 250 metros de fibra óptica, 20 luces led y volúmenes arquitectónicos en un diseño de alta costura de Isabel Sanchís",
-        "url": "https://www.elmundo.es/yodona/moda/2027/01/01/6b361e53fc6c833f638b4585.html",
-        "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987342817658.jpg",
-        "fecha": "2026-12-31T23:00:20.000Z",
-        "fuenteId": "el-mundo",
-        "fuenteTitle": "El Mundo",
-        "categorias": [
-          "actualidad",
-          "tecnologia"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Todos los códigos de Regalo Misterioso y eventos de Pokémon Escarlata y Púrpura (enero 2027)",
-        "url": "https://www.nintenderos.com/2027/01/todos-los-codigos-de-regalo-misterioso-para-pokemon-escarlata-y-purpura-2023/",
-        "imagen": "https://www.nintenderos.com/wp-content/uploads/2022/12/regalo-pokemon-escarlata-misterioso-800x450.jpg",
-        "fecha": "2026-12-31T23:00:20.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Los mejores juegos gratis de Nintendo Switch por género 2027",
-        "url": "https://www.nintenderos.com/2027/01/mejores-juegos-gratis-para-nintendo-switch/",
-        "imagen": "https://i.ytimg.com/vi/-Gb7QqxYS6c/hqdefault.jpg",
-        "fecha": "2026-12-31T23:00:13.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Todos los Códigos de Regalo Misterioso para Pokémon Pokopia (enero 2026)",
-        "url": "https://www.nintenderos.com/nintendo-switch-2/codigos-regalo-misterioso-pokemon-pokopia/",
-        "imagen": "https://www.nintenderos.com/wp-content/uploads/2026/03/HEulfA6WUAAdQS-Cropped.jpg",
-        "fecha": "2026-12-31T23:00:04.000Z",
-        "fuenteId": "nintenderos",
-        "fuenteTitle": "Nintenderos",
-        "categorias": [
-          "tecnologia",
-          "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Shin Megami Tensei presenta su logotipo oficial para celebrar su 35º aniversario en 2027",
-        "url": "https://www.nintenderos.com/2026/12/shin-megami-tensei-presenta-su-logotipo-oficial-para-celebrar-su-35o-aniversario-en-2027/",
-        "imagen": "https://www.nintenderos.com/wp-content/uploads/2026/12/IMG_5911.webp",
-        "fecha": "2026-12-31T22:57:41.000Z",
         "fuenteId": "nintenderos",
         "fuenteTitle": "Nintenderos",
         "categorias": [
