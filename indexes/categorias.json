@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T03:17:27.515Z",
+  "generado": "2027-01-02T03:32:53.807Z",
   "limitePorCategoria": 20,
   "categorias": {
     "actualidad": [
@@ -12,6 +12,20 @@
         "fuenteTitle": "El Confidencial",
         "categorias": [
           "actualidad"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+        "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/OZJGE5U6UBH3FJB37ZNQ56A3LY.JPG?auth=06e8d4071adb30261a137be8fcd5f27de8f3b15c3acd4430ddc3c25fd54e6772",
+        "fecha": "2027-01-02T02:35:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
         ],
         "idioma": "es"
       },
@@ -234,21 +248,23 @@
           "actualidad"
         ],
         "idioma": "es"
-      },
-      {
-        "titulo": "Las famosas con más estilo de 2026",
-        "url": "https://www.abc.es/estilo/moda/famosas-estilo-2026-20270102020837-nt.html",
-        "imagen": "https://s1.abcstatics.com/abc/www/multimedia/estilo/2027/01/02/mujeres-elegantes-Rtn8lPhbWu1IAbfDzl1DVcK-1200x840@diario_abc.jpg",
-        "fecha": "2027-01-02T01:09:41.000Z",
-        "fuenteId": "abc",
-        "fuenteTitle": "ABC",
-        "categorias": [
-          "actualidad"
-        ],
-        "idioma": "es"
       }
     ],
     "ciencia": [
+      {
+        "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+        "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/OZJGE5U6UBH3FJB37ZNQ56A3LY.JPG?auth=06e8d4071adb30261a137be8fcd5f27de8f3b15c3acd4430ddc3c25fd54e6772",
+        "fecha": "2027-01-02T02:35:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
       {
         "titulo": "Los demócratas planean abrir un juicio político a Trump tras el nuevo ataque a Irán",
         "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
@@ -507,19 +523,6 @@
           "ciencia",
           "tecnologia",
           "cultura"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "¿A qué edad empiezan los niños a ser más inteligentes que los monos?",
-        "url": "https://quo.eldiario.es/curiosidades/q2612778605/a-que-edad-empiezan-los-ninos-a-ser-mas-inteligentes-que-los-monos",
-        "imagen": "https://quo.eldiario.es/wp-content/uploads/2026/12/Estrella.mp4",
-        "fecha": "2027-01-01T17:00:51.000Z",
-        "fuenteId": "quo",
-        "fuenteTitle": "Quo",
-        "categorias": [
-          "ciencia",
-          "tecnologia"
         ],
         "idioma": "es"
       }
@@ -2319,6 +2322,32 @@
     ],
     "internacional": [
       {
+        "titulo": "¿Subestimaron EE. UU. e Israel la capacidad de resistencia militar de Irán?",
+        "url": "https://www.france24.com/es/video/20270102-subestimaron-ee-uu-e-israel-la-capacidad-de-resistencia-militar-de-ir%C3%A1n",
+        "imagen": "https://s.france24.com/media/display/be309eda-0657-11f2-9263-595a5dbdf734/w:1024/p:16x9/ES-20270101-200339-200929-CS.jpg",
+        "fecha": "2027-01-02T03:05:34.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Irán lanza primera oleada de misiles y drones a objetivos EEUU-Israel",
+        "url": "https://www.dw.com/es/irán-lanza-primera-oleada-de-misiles-y-drones-a-objetivos-eeuu-israel/a-80334306?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2027-01-02T02:57:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
         "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -2542,32 +2571,6 @@
       {
         "titulo": "Medios de Irán reportan tres explosiones en la ciudad de Mashhad",
         "url": "https://www.dw.com/es/medios-de-irán-reportan-tres-explosiones-en-la-ciudad-de-mashhad/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2027-01-01T22:35:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Medios reportan múltiples explosiones en tres ciudades de Irán",
-        "url": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
-        "imagen": "",
-        "fecha": "2027-01-01T22:35:00.000Z",
-        "fuenteId": "dw-espanol",
-        "fuenteTitle": "DW Español",
-        "categorias": [
-          "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
-        "url": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
         "fecha": "2027-01-01T22:35:00.000Z",
         "fuenteId": "dw-espanol",
@@ -3343,6 +3346,32 @@
     ],
     "politica": [
       {
+        "titulo": "¿Subestimaron EE. UU. e Israel la capacidad de resistencia militar de Irán?",
+        "url": "https://www.france24.com/es/video/20270102-subestimaron-ee-uu-e-israel-la-capacidad-de-resistencia-militar-de-ir%C3%A1n",
+        "imagen": "https://s.france24.com/media/display/be309eda-0657-11f2-9263-595a5dbdf734/w:1024/p:16x9/ES-20270101-200339-200929-CS.jpg",
+        "fecha": "2027-01-02T03:05:34.000Z",
+        "fuenteId": "france24-espanol",
+        "fuenteTitle": "France 24 Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
+        "titulo": "Irán lanza primera oleada de misiles y drones a objetivos EEUU-Israel",
+        "url": "https://www.dw.com/es/irán-lanza-primera-oleada-de-misiles-y-drones-a-objetivos-eeuu-israel/a-80334306?maca=spa-rss-sp-all-1122-xml-mrss",
+        "imagen": "",
+        "fecha": "2027-01-02T02:57:00.000Z",
+        "fuenteId": "dw-espanol",
+        "fuenteTitle": "DW Español",
+        "categorias": [
+          "internacional",
+          "politica"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
         "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
         "imagen": "",
@@ -3572,32 +3601,6 @@
         "fuenteTitle": "El Mundo - Internacional",
         "categorias": [
           "internacional",
-          "politica"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Dura es la Nochevieja madrileña",
-        "url": "https://www.elconfidencial.com/espana/madrid/2027-01-02/dura-es-la-nochevieja-madrilena_4496584/",
-        "imagen": "https://images.ecestaticos.com/tJhqK0rrcb8c8N7VvtIK1HXgyqU=/0x237:2272x1515/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F9d0%2F232%2Fa54%2F9d0232a541f23b5019376ea4cc07d0e0.jpg",
-        "fecha": "2027-01-01T23:00:00.000Z",
-        "fuenteId": "el-confidencial-espana",
-        "fuenteTitle": "El Confidencial - España",
-        "categorias": [
-          "politica",
-          "actualidad"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "La guyanesa Catherine Pollard asume como secretaria general interina de la ONU",
-        "url": "https://theobjective.com/internacional/2027-01-01/la-guyanesa-catherine-pollard-asume-como-secretaria-general-interina-de-la-onu/",
-        "imagen": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/guterres-onu-cuba-eeuu-469x317.jpg",
-        "fecha": "2027-01-01T22:56:26.000Z",
-        "fuenteId": "the-objective",
-        "fuenteTitle": "The Objective",
-        "categorias": [
-          "actualidad",
           "politica"
         ],
         "idioma": "es"
@@ -4134,6 +4137,20 @@
     ],
     "tecnologia": [
       {
+        "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+        "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+        "imagen": "https://imagenes.elpais.com/resizer/v2/OZJGE5U6UBH3FJB37ZNQ56A3LY.JPG?auth=06e8d4071adb30261a137be8fcd5f27de8f3b15c3acd4430ddc3c25fd54e6772",
+        "fecha": "2027-01-02T02:35:20.000Z",
+        "fuenteId": "el-pais",
+        "fuenteTitle": "El País",
+        "categorias": [
+          "actualidad",
+          "tecnologia",
+          "ciencia"
+        ],
+        "idioma": "es"
+      },
+      {
         "titulo": "Cómo configurar Waydroid en Ubuntu Touch y Linux",
         "url": "https://ubunlog.com/como-configurar-waydroid-en-ubuntu-touch-y-linux/",
         "imagen": "https://ubunlog.com/wp-content/uploads/2027/01/configurar-Waydroid-en-Ubuntu-Touch_pex13844013.jpg",
@@ -4379,18 +4396,6 @@
         "categorias": [
           "tecnologia",
           "entretenimiento"
-        ],
-        "idioma": "es"
-      },
-      {
-        "titulo": "Cómo configurar cualquier mando en Steam y optimizar su uso",
-        "url": "https://blog.desdelinux.net/como-configurar-cualquier-mando-en-steam-y-optimizar-su-uso/",
-        "imagen": "https://blog.desdelinux.net/wp-content/uploads/2027/01/configurar-mando-con-Steam-snap_pex3951449.jpg",
-        "fecha": "2027-01-01T22:40:03.000Z",
-        "fuenteId": "desde-linux",
-        "fuenteTitle": "Desde Linux",
-        "categorias": [
-          "tecnologia"
         ],
         "idioma": "es"
       }
